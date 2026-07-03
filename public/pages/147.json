@@ -1,0 +1,26 @@
+[
+  {
+    "headword": "swsf",
+    "copticWord": "ϣⲱϣϤ",
+    "englishTransliteration": "shōshF",
+    "variants": [
+      {
+        "word": "sesf",
+        "copticWord": "ϣⲉϣϤ",
+        "englishTransliteration": "sheshF"
+      },
+      {
+        "word": "sosf=",
+        "copticWord": "ϣⲟϣϤ=",
+        "englishTransliteration": "shoshF="
+      },
+      {
+        "word": "(Q) sosf",
+        "copticWord": "(Ϧ) ϣⲟϣϤ",
+        "englishTransliteration": "(Kh) shoshF"
+      }
+    ],
+    "gloss": "vi. To be despised, humbled",
+    "definition": "---: m. Shame, contempt, scorn."
+  }
+]

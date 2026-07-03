@@ -1,0 +1,195 @@
+[
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "partOfSpeech": "vb",
+    "gloss": "To weep about",
+    "definition": "To weep about"
+  },
+  {
+    "headword": "ejen",
+    "copticWord": "ⲉϫⲉⲛ",
+    "englishTransliteration": "ejen",
+    "partOfSpeech": "vb",
+    "gloss": "To weep about, for",
+    "definition": "To weep about, for"
+  },
+  {
+    "headword": "epswi ha",
+    "copticWord": "ⲉⲡϣⲱⲓ ϩⲁ",
+    "englishTransliteration": "epshōi ha",
+    "partOfSpeech": "vb",
+    "gloss": "To weep toward",
+    "definition": "To weep toward"
+  },
+  {
+    "headword": "n",
+    "copticWord": "ⲛ",
+    "englishTransliteration": "n",
+    "partOfSpeech": "vb",
+    "gloss": "To weep about, for",
+    "definition": "To weep about, for"
+  },
+  {
+    "headword": "nca",
+    "copticWord": "ⲛⲥⲁ",
+    "englishTransliteration": "nsa",
+    "partOfSpeech": "vb",
+    "gloss": "To weep after",
+    "definition": "---: m. Weeping;"
+  },
+  {
+    "headword": "[irimi",
+    "copticWord": "ϭⲓⲣⲓⲙⲓ",
+    "englishTransliteration": "chirimi",
+    "partOfSpeech": "vb",
+    "gloss": "To weep",
+    "definition": "To weep"
+  },
+  {
+    "headword": "erm/",
+    "copticWord": "ⲉⲣⲙ/",
+    "englishTransliteration": "erm/",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "ermwoui & sg as pl",
+        "copticWord": "ⲉⲣⲙⲱⲟⲩⲓ & ϣⲅ ⲁϣ ⲡⲗ",
+        "englishTransliteration": "ermōoui & shg ash pl"
+      }
+    ],
+    "partOfSpeech": "f",
+    "gloss": "Tear",
+    "definition": "Tear"
+  },
+  {
+    "headword": "] erm/",
+    "copticWord": "ϯ ⲉⲣⲙ/",
+    "englishTransliteration": "ti erm/",
+    "partOfSpeech": "vb",
+    "gloss": "To give tears, weep. rir: (299a)",
+    "definition": "m. Swine, pig;"
+  },
+  {
+    "headword": "ntwou",
+    "copticWord": "ⲛⲧⲱⲟⲩ",
+    "englishTransliteration": "ntōou",
+    "gloss": "Mountain, wild swine. rita: (305b)",
+    "definition": "nn. a plant. ritiyi: (306a); m. Zodiacal sign \"Aquarius\" (1)ro, re-, rw=, pl. rwou: (288a) m.",
+    "senses": [
+      {
+        "label": "I",
+        "gloss": "Mouth",
+        "definition": "Mouth"
+      },
+      {
+        "label": "ayrwf",
+        "partOfSpeech": "adj",
+        "gloss": "Mouthless",
+        "definition": "Mouthless"
+      },
+      {
+        "label": "w nrw=",
+        "partOfSpeech": "vb",
+        "gloss": "To place, leave mouth, be silent",
+        "definition": "To place, leave mouth, be silent"
+      },
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To be silent toward, about",
+        "definition": "To be silent toward, about"
+      },
+      {
+        "label": "epswi",
+        "partOfSpeech": "vb",
+        "gloss": "To open mouth upward, lift up voice",
+        "definition": "To open mouth upward, lift up voice"
+      },
+      {
+        "label": "a rwf",
+        "partOfSpeech": "n",
+        "gloss": "Silence",
+        "definition": "Silence"
+      },
+      {
+        "label": "at",
+        "partOfSpeech": "adj",
+        "gloss": "Without leaving mouth shut, never silent",
+        "definition": "Without leaving mouth shut, never silent"
+      },
+      {
+        "label": "] rw=",
+        "partOfSpeech": "vb",
+        "gloss": "To give mouth, word, promise",
+        "definition": "To give mouth, word, promise"
+      },
+      {
+        "label": "ouwn nrw=",
+        "partOfSpeech": "vb",
+        "gloss": "To open mouth",
+        "definition": "To open mouth"
+      },
+      {
+        "label": "[i",
+        "gloss": "rw=: vb. To deprive, prevent, anticipate",
+        "definition": "rw=: vb. To deprive, prevent, anticipate"
+      },
+      {
+        "label": "jek rw=",
+        "partOfSpeech": "vb",
+        "gloss": "To fill mouth, satisfy",
+        "definition": "To fill mouth, satisfy"
+      },
+      {
+        "label": "II",
+        "gloss": "Edge of weapon",
+        "definition": "Edge of weapon"
+      },
+      {
+        "label": "III",
+        "gloss": "Door, gate",
+        "definition": "Door, gate"
+      },
+      {
+        "label": "atro",
+        "partOfSpeech": "adj",
+        "gloss": "Doorless",
+        "definition": "Doorless"
+      },
+      {
+        "label": "va pro",
+        "partOfSpeech": "n",
+        "gloss": "He of the door, door keeper",
+        "definition": "He of the door, door keeper"
+      },
+      {
+        "label": "hanro",
+        "partOfSpeech": "m",
+        "gloss": "Porch",
+        "definition": "re-: m. Part, fraction;"
+      },
+      {
+        "label": "tere",
+        "partOfSpeech": "m",
+        "gloss": "Part, fraction",
+        "definition": "Part, fraction"
+      },
+      {
+        "label": "qaren",
+        "gloss": "Prep. Under mouth of",
+        "definition": "beneath, before; hiren-, hirw=: Prep. At mouth, door of; at, upon; ebol hiren-: From before. (2)ro: (290a); m. Strand, ply of cord. ro v. rw - Indeed. rodon, roton, roldion: (Gk); m. Rose. royb= v. rwteb - To recline. (rokrek) rekrwk (Q): (293a); vi. To become, be putrid or scorched. rokh= v. rwkh - To burn. rokh (Q) v. rwkh - To burn. rokh v. rwkh - Fuel. roldion v. rodon - Rose erw=: Prep. To mouth of; to upon (mostly with verbs of motion;"
+      }
+    ]
+  },
+  {
+    "headword": "rompi",
+    "copticWord": "ⲣⲟⲙⲡⲓ",
+    "englishTransliteration": "rompi",
+    "reference": "296b",
+    "partOfSpeech": "f",
+    "gloss": "Year",
+    "definition": "nourompi: For a year; nyrompi: This year;"
+  }
+]

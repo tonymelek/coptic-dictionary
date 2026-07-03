@@ -1,0 +1,209 @@
+[
+  {
+    "headword": "y",
+    "copticWord": "ⲏ",
+    "englishTransliteration": "i",
+    "reference": "68a",
+    "gloss": "eighth letter of the Coptic Alphabet",
+    "definition": "eighth letter of the Coptic Alphabet",
+    "senses": [
+      {
+        "label": "y",
+        "gloss": "The numeral '9'",
+        "definition": "The numeral '9'"
+      }
+    ]
+  },
+  {
+    "headword": "yal",
+    "copticWord": "ⲏⲁⲗ",
+    "englishTransliteration": "ial",
+    "reference": "408a",
+    "partOfSpeech": "m",
+    "gloss": "Heap, hillock, hill",
+    "definition": "Heap, hillock, hill"
+  },
+  {
+    "headword": "yalacca",
+    "copticWord": "ⲏⲁⲗⲁⲥⲥⲁ",
+    "englishTransliteration": "ialassa",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Sea",
+    "definition": "Sea"
+  },
+  {
+    "headword": "yalihi",
+    "copticWord": "ⲏⲁⲗⲓϩⲓ",
+    "englishTransliteration": "ialihi",
+    "reference": "68b",
+    "partOfSpeech": "m",
+    "gloss": "A fruit tree",
+    "definition": "A fruit tree"
+  },
+  {
+    "headword": "yamio",
+    "copticWord": "ⲏⲁⲙⲓⲟ",
+    "englishTransliteration": "iamio",
+    "variants": [
+      {
+        "word": "yamie",
+        "copticWord": "ⲏⲁⲙⲓⲉ",
+        "englishTransliteration": "iamie"
+      },
+      {
+        "word": "yamio=",
+        "copticWord": "ⲏⲁⲙⲓⲟ=",
+        "englishTransliteration": "iamio="
+      },
+      {
+        "word": "yami/out",
+        "note": "Q",
+        "copticWord": "ⲏⲁⲙⲓ/ⲟⲩⲧ",
+        "englishTransliteration": "iami/out"
+      }
+    ],
+    "reference": "413a",
+    "partOfSpeech": "vb",
+    "gloss": "To make, create",
+    "definition": "---: m. Thing made, creation; refyamio: m. Creator, maker;",
+    "senses": [
+      {
+        "label": "metrefyamie",
+        "partOfSpeech": "f",
+        "gloss": "Act of making",
+        "definition": "jinyamio: m. Making, creation."
+      }
+    ]
+  },
+  {
+    "headword": "yanno",
+    "copticWord": "ⲏⲁⲛⲛⲟ",
+    "englishTransliteration": "ianno",
+    "reference": "69a",
+    "gloss": "vt. To accomplish, perform. yapen: (423a)",
+    "definition": "n. Cumin."
+  },
+  {
+    "headword": "yarmi",
+    "copticWord": "ⲏⲁⲣⲙⲓ",
+    "englishTransliteration": "iarmi",
+    "reference": "69a",
+    "partOfSpeech": "f",
+    "gloss": "Leathern shield, cuirass",
+    "definition": "Leathern shield, cuirass"
+  },
+  {
+    "headword": "yaf",
+    "copticWord": "ⲏⲁϤ",
+    "englishTransliteration": "iaF",
+    "variants": [
+      {
+        "word": "y/f",
+        "copticWord": "ⲏ/Ϥ",
+        "englishTransliteration": "i/F"
+      }
+    ],
+    "reference": "453a",
+    "partOfSpeech": "m",
+    "gloss": "Spittle",
+    "definition": "Spittle"
+  },
+  {
+    "headword": "yaf=",
+    "copticWord": "ⲏⲁϤ=",
+    "englishTransliteration": "iaF=",
+    "reference": "69b",
+    "gloss": "meaning unknown",
+    "definition": "meaning unknown"
+  },
+  {
+    "headword": "yba",
+    "copticWord": "ⲏⲃⲁ",
+    "englishTransliteration": "eeba",
+    "reference": "399a",
+    "partOfSpeech": "m",
+    "gloss": "Ten thousand",
+    "definition": "Ten thousand"
+  },
+  {
+    "headword": "yb/l",
+    "copticWord": "ⲏⲃ/ⲗ",
+    "englishTransliteration": "eeb/l",
+    "reference": "400b",
+    "partOfSpeech": "m",
+    "gloss": "Fold for sheep",
+    "definition": "Fold for sheep"
+  },
+  {
+    "headword": "yeatron",
+    "copticWord": "ⲏⲉⲁⲧⲣⲟⲛ",
+    "englishTransliteration": "ieatron",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Theater, Amphitheater",
+    "definition": "yeatrikoc: adj. Theatrical."
+  },
+  {
+    "headword": "yebio",
+    "copticWord": "ⲏⲉⲃⲓⲟ",
+    "englishTransliteration": "ievio",
+    "variants": [
+      {
+        "word": "yebie",
+        "copticWord": "ⲏⲉⲃⲓⲉ",
+        "englishTransliteration": "ievie"
+      },
+      {
+        "word": "yebio=",
+        "copticWord": "ⲏⲉⲃⲓⲟ=",
+        "englishTransliteration": "ievio="
+      },
+      {
+        "word": "yebi/out",
+        "note": "Q",
+        "copticWord": "ⲏⲉⲃⲓ/ⲟⲩⲧ",
+        "englishTransliteration": "ievi/out"
+      }
+    ],
+    "reference": "457b",
+    "gloss": "vt. To humiliate",
+    "definition": "vi. To be humble, be humbled;",
+    "senses": [
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To humiliate",
+        "definition": "--: m. Humility. yebie: m. Humble person; jinyebio: m. Humiliation."
+      }
+    ]
+  },
+  {
+    "headword": "yekem- v. ywkem - To pluck. yel/l",
+    "copticWord": "ⲏⲉⲕⲉⲙ- ⲫ. ⲏⲱⲕⲉⲙ - Ⲧⲟ ⲡⲗⲩⲥⲕ. ⲏⲉⲗ/ⲗ",
+    "englishTransliteration": "iekem- f. iōkem - To plysk. iel/l",
+    "reference": "410a",
+    "gloss": "vi. To rejoice",
+    "definition": "vi. To rejoice",
+    "senses": [
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To rejoice at",
+        "definition": "---: n. Joy."
+      }
+    ]
+  },
+  {
+    "headword": "yema",
+    "copticWord": "ⲏⲉⲙⲁ",
+    "englishTransliteration": "iema",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "That which is placed or laid down, hence 'necklace'",
+    "definition": "That which is placed or laid down, hence 'necklace'"
+  }
+]

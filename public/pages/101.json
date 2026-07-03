@@ -1,0 +1,50 @@
+[
+  {
+    "headword": "covoc",
+    "copticWord": "ⲥⲟⲫⲟⲥ",
+    "englishTransliteration": "sofos",
+    "variants": [
+      {
+        "word": "-ia",
+        "copticWord": "-ⲓⲁ",
+        "englishTransliteration": "-ia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Wise",
+    "definition": "mf. wise man or woman; covia: f. Wisdom; ercovoc: vb. To be wise."
+  },
+  {
+    "headword": "covroc",
+    "copticWord": "ⲥⲟⲫⲣⲟⲥ",
+    "englishTransliteration": "sofros",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk?",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Pure, clean. cof= v. cwf - To defile. cof (Q) v. cwf - To be defiled. cohi: (380b)",
+    "definition": "vi. To reprove, correct;",
+    "senses": [
+      {
+        "label": "nem",
+        "partOfSpeech": "vb",
+        "gloss": "To dispute with",
+        "definition": "To dispute with"
+      },
+      {
+        "label": "ehr/i ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To reprove for",
+        "definition": "--: m. Reproof, correction; refcohi: m. Reprover; jincohi: m. Reproval;"
+      }
+    ]
+  }
+]

@@ -1,0 +1,216 @@
+[
+  {
+    "headword": "bo]",
+    "copticWord": "ⲃⲟϯ",
+    "englishTransliteration": "voti",
+    "variants": [
+      {
+        "word": "bet",
+        "copticWord": "ⲃⲉⲧ",
+        "englishTransliteration": "vet"
+      },
+      {
+        "word": "bot",
+        "copticWord": "ⲃⲟⲧ",
+        "englishTransliteration": "vot"
+      },
+      {
+        "word": "b/t",
+        "note": "Q",
+        "copticWord": "ⲃ/ⲧ",
+        "englishTransliteration": "v/t"
+      }
+    ],
+    "reference": "45b",
+    "gloss": "All forms often with f for b",
+    "definition": "vt. To pollute, hate, befoul, abominate;",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Hateful thing, abomination",
+        "definition": "oi mbo]: vb. To become, be hateful; [ibo]: vb. To loathe, abominate; labo]: n. Sodomite."
+      }
+    ]
+  },
+  {
+    "headword": "broukoc",
+    "copticWord": "ⲃⲣⲟⲩⲕⲟⲥ",
+    "englishTransliteration": "vroukos",
+    "variants": [
+      {
+        "word": "oc",
+        "copticWord": "ⲟⲥ",
+        "englishTransliteration": "os"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Locust, or its wingless larva",
+    "definition": "Locust, or its wingless larva"
+  },
+  {
+    "headword": "bouhi",
+    "copticWord": "ⲃⲟⲩϩⲓ",
+    "englishTransliteration": "vouhi",
+    "reference": "48a",
+    "partOfSpeech": "m",
+    "gloss": "Eyelid",
+    "definition": "Eyelid"
+  },
+  {
+    "headword": "bw",
+    "copticWord": "ⲃⲱ",
+    "englishTransliteration": "vō",
+    "reference": "28a",
+    "partOfSpeech": "f",
+    "gloss": "Tree where its fruit is specified as opposed to ss/n (tree in general",
+    "definition": "probably wood, plantation of trees)."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "bwk, bak=, b/k (Q): (29a)",
+    "definition": "vb. To go, generally se is used."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "bwk, f. bwki, pl. ebiaik and sg as pl.: (30a)",
+    "definition": "m. Servant, slave; opposite remhe;",
+    "senses": [
+      {
+        "label": "erbwk",
+        "partOfSpeech": "vb",
+        "gloss": "To serve, labor",
+        "definition": "iri mbwk: vb. To enslave; metbwk: f. Servitude, slavery; metbal mbwk: f. Eye service."
+      }
+    ]
+  },
+  {
+    "headword": "bwki v. (2)bwk - Servant girl. bwl",
+    "copticWord": "ⲃⲱⲕⲓ ⲫ. (2)ⲃⲱⲕ - Ϣⲉⲣⲫⲁⲛⲧ ⲅⲓⲣⲗ. ⲃⲱⲗ",
+    "englishTransliteration": "vōki f. (2)vōk - Sherfant girl. vōl",
+    "variants": [
+      {
+        "word": "bel",
+        "copticWord": "ⲃⲉⲗ",
+        "englishTransliteration": "vel"
+      },
+      {
+        "word": "bol=",
+        "copticWord": "ⲃⲟⲗ=",
+        "englishTransliteration": "vol="
+      },
+      {
+        "word": "b/l",
+        "note": "Q",
+        "copticWord": "ⲃ/ⲗ",
+        "englishTransliteration": "v/l"
+      }
+    ],
+    "reference": "32a",
+    "gloss": "vi",
+    "definition": "vi",
+    "senses": [
+      {
+        "gloss": "To loosen, untie",
+        "definition": "melt; interpret, explain; weaken, make faint; nullify (order or deed); dissolve, destroy; be immaterial; pay, remit;"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To loosen, untie",
+        "definition": "be melted; be dispersed, scattered; dissolve, nullify; relax, annul (laws); absolve; destroy; pay (penalty); go to pieces, perish; slacken, grow weak, faint; be wearied; be loosened, paralyzed; be released, die; upset, unhinge; be loose (in conduct); ebol: m. Loosening, slackening, solution; release, pardon; annulling (of magic, demons); weakening, feebleness, collapse; dissolution (death); ebol nem-: vb. To be open, free with; --: m. solution, interpretation;"
+      },
+      {
+        "label": "atbwl",
+        "partOfSpeech": "adj",
+        "gloss": "Indissoluble, unending",
+        "definition": "jinbwl: f. Interpretation;"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "m",
+        "gloss": "Loosening, freeing",
+        "definition": "ebol: adv. Out, forth, outward; menenca ebol: prep. After, beyond, henceforth; same as icjen ebol; mbol: adv. Outside, without; spread abroad, famed; extant, in existance; eb/l: adv. Outside of, except;"
+      }
+    ]
+  },
+  {
+    "headword": "ebol je",
+    "copticWord": "ⲉⲃⲟⲗ ϫⲉ",
+    "englishTransliteration": "evol je",
+    "gloss": "conj. Because, for",
+    "definition": "conj. Because, for"
+  },
+  {
+    "headword": "eb/l je",
+    "copticWord": "ⲉⲃ/ⲗ ϫⲉ",
+    "englishTransliteration": "ev/l je",
+    "gloss": "w/ vb. Introduces conditional",
+    "definition": "w/ vb. Introduces conditional"
+  },
+  {
+    "headword": "cabol",
+    "copticWord": "ⲥⲁⲃⲟⲗ",
+    "englishTransliteration": "savol",
+    "gloss": "prep. (w/e-)",
+    "definition": "Outside of, beyond, away from; adv. outside, without;"
+  },
+  {
+    "headword": "saebol",
+    "copticWord": "ϣⲁⲉⲃⲟⲗ",
+    "englishTransliteration": "shaevol",
+    "gloss": "prep. To the outside of, out of",
+    "definition": "adv. henceforth; to the end, forever, outwards, finally, utterly, at all; erebol: vb. To become loosened, become free, avoid, escape."
+  },
+  {
+    "headword": "bwn",
+    "copticWord": "ⲃⲱⲛ",
+    "englishTransliteration": "vōn",
+    "reference": "39a",
+    "partOfSpeech": "adj",
+    "gloss": "Bad",
+    "definition": "boni: f. Evil, misfortunate; ierboni: f. Evil eye."
+  },
+  {
+    "headword": "(bwct)",
+    "copticWord": "(ⲃⲱⲥⲧ)",
+    "englishTransliteration": "(vōst)",
+    "variants": [
+      {
+        "word": "bact",
+        "copticWord": "ⲃⲁⲥⲧ",
+        "englishTransliteration": "vast"
+      }
+    ],
+    "reference": "45a",
+    "gloss": "vi. To be dry, parched",
+    "definition": "vi. To be dry, parched"
+  },
+  {
+    "headword": "bwtc",
+    "copticWord": "ⲃⲱⲧⲥ",
+    "englishTransliteration": "vōts",
+    "variants": [
+      {
+        "word": "botc=",
+        "copticWord": "ⲃⲟⲧⲥ=",
+        "englishTransliteration": "vots="
+      }
+    ],
+    "reference": "46a",
+    "gloss": "vi. To be drawn up (for battle), fight",
+    "definition": "vi. To be drawn up (for battle), fight",
+    "senses": [
+      {
+        "label": "nem",
+        "gloss": "vb to fight against",
+        "definition": "vb to fight against"
+      }
+    ]
+  }
+]

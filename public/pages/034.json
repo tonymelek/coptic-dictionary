@@ -1,0 +1,88 @@
+[
+  {
+    "headword": "z",
+    "copticWord": "ⲍ",
+    "englishTransliteration": "z",
+    "reference": "65a",
+    "gloss": "Sixth letter of the Coptic",
+    "definition": "Sixth letter of the Coptic"
+  },
+  {
+    "headword": "Alphabet; z",
+    "copticWord": "Ⲁⲗⲡϩⲁⲃⲉⲧⲑ ⲍ",
+    "englishTransliteration": "Alphavetth z",
+    "gloss": "the numeral '7'. zabilon: (Gk?)",
+    "definition": "m. meaning unknown. zabiloc: (Gk); n. The arabic month 'shawal'."
+  },
+  {
+    "headword": "zaz",
+    "copticWord": "ⲍⲁⲍ",
+    "englishTransliteration": "zaz",
+    "reference": "65b",
+    "partOfSpeech": "n",
+    "gloss": "Asphodel",
+    "definition": "Asphodel"
+  },
+  {
+    "headword": "zakroulli",
+    "copticWord": "ⲍⲁⲕⲣⲟⲩⲗⲗⲓ",
+    "englishTransliteration": "zakroulli",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Curled at the tip",
+    "definition": "Curled at the tip"
+  },
+  {
+    "headword": "za",
+    "copticWord": "ⲍⲁ",
+    "englishTransliteration": "za",
+    "variants": [
+      {
+        "word": "ri",
+        "copticWord": "ⲣⲓ",
+        "englishTransliteration": "ri"
+      }
+    ],
+    "reference": "Gk?",
+    "isGreek": true,
+    "gloss": "Sugar",
+    "definition": "Sugar"
+  },
+  {
+    "headword": "zenzen",
+    "copticWord": "ⲍⲉⲛⲍⲉⲛ",
+    "englishTransliteration": "zenzen",
+    "reference": "65b",
+    "partOfSpeech": "m",
+    "gloss": "Lizard, chameleon. zent/cic: (Gk?)",
+    "definition": "n. Fight, debate."
+  },
+  {
+    "headword": "zeuc",
+    "copticWord": "ⲍⲉⲩⲥ",
+    "englishTransliteration": "zevs",
+    "variants": [
+      {
+        "word": "zeu",
+        "copticWord": "ⲍⲉⲩ",
+        "englishTransliteration": "zev"
+      },
+      {
+        "word": "dioc",
+        "copticWord": "ⲇⲓⲟⲥ",
+        "englishTransliteration": "dios"
+      },
+      {
+        "word": "dia",
+        "copticWord": "ⲇⲓⲁ",
+        "englishTransliteration": "dia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Zeus (Roman deity)",
+    "definition": "the planet Jupiter."
+  }
+]

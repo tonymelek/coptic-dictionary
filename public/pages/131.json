@@ -1,0 +1,63 @@
+[
+  {
+    "headword": "'",
+    "copticWord": "ⲯ",
+    "englishTransliteration": "ps",
+    "reference": "517a",
+    "gloss": "The 23rd letter of the alphabet. ': As a numeral = 700",
+    "definition": "The 23rd letter of the alphabet. ': As a numeral = 700"
+  },
+  {
+    "headword": "'alin",
+    "copticWord": "ⲯⲁⲗⲓⲛ",
+    "englishTransliteration": "psalin",
+    "variants": [
+      {
+        "word": "er'alin",
+        "copticWord": "ⲉⲣⲯⲁⲗⲓⲛ",
+        "englishTransliteration": "erpsalin"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To sing praises",
+    "definition": "To sing praises"
+  },
+  {
+    "headword": "'almoc",
+    "copticWord": "ⲯⲁⲗⲙⲟⲥ",
+    "englishTransliteration": "psalmos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Psalm, Christian song of praise",
+    "definition": "Psalm, Christian song of praise"
+  },
+  {
+    "headword": "'alt/rion",
+    "copticWord": "ⲯⲁⲗⲧ/ⲣⲓⲟⲛ",
+    "englishTransliteration": "psalt/rion",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Book of Psalms, psalter",
+    "definition": "Book of Psalms, psalter"
+  },
+  {
+    "headword": "'uvoc",
+    "copticWord": "ⲯⲩⲫⲟⲥ",
+    "englishTransliteration": "psyfos",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Election, nomination. 'u,/: (Gk)",
+    "definition": "f. Soul, earthly life;",
+    "senses": [
+      {
+        "gloss": ": adj. Without soul",
+        "definition": ": adj. Without soul"
+      }
+    ]
+  }
+]

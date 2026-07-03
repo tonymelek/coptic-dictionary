@@ -1,0 +1,33 @@
+[
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "[wlp: (813a)",
+    "definition": "n. Projecting roof, veranda."
+  },
+  {
+    "headword": "[wm",
+    "copticWord": "ϭⲱⲙ",
+    "englishTransliteration": "chōm",
+    "variants": [
+      {
+        "word": "jwm",
+        "copticWord": "ϫⲱⲙ",
+        "englishTransliteration": "jōm"
+      }
+    ],
+    "reference": "817b",
+    "partOfSpeech": "m",
+    "gloss": "Garden, vineyard, property",
+    "definition": "Garden, vineyard, property",
+    "senses": [
+      {
+        "label": "[me",
+        "partOfSpeech": "m",
+        "gloss": "Gardener, vinedresser",
+        "definition": "Gardener, vinedresser"
+      }
+    ]
+  }
+]

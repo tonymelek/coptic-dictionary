@@ -1,0 +1,131 @@
+[
+  {
+    "headword": "anyimoc",
+    "copticWord": "ⲁⲛⲏⲓⲙⲟⲥ",
+    "englishTransliteration": "aniimos",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "1st month of the arabic year",
+    "definition": "1st month of the arabic year"
+  },
+  {
+    "headword": "anyropoc",
+    "copticWord": "ⲁⲛⲏⲣⲟⲡⲟⲥ",
+    "englishTransliteration": "aniropos",
+    "variants": [
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Man, human, body",
+    "definition": "Man, human, body"
+  },
+  {
+    "headword": "anyupatoc",
+    "copticWord": "ⲁⲛⲏⲩⲡⲁⲧⲟⲥ",
+    "englishTransliteration": "anypatos",
+    "variants": [
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Proconsul",
+    "definition": "Proconsul"
+  },
+  {
+    "headword": "anyouc",
+    "copticWord": "ⲁⲛⲏⲟⲩⲥ",
+    "englishTransliteration": "anious",
+    "reference": "11b",
+    "partOfSpeech": "m",
+    "gloss": "A species of `lizard'",
+    "definition": "A species of `lizard'"
+  },
+  {
+    "headword": "anikam",
+    "copticWord": "ⲁⲛⲓⲕⲁⲙ",
+    "englishTransliteration": "anikam",
+    "reference": "12b",
+    "partOfSpeech": "m",
+    "gloss": "A kind of `vitriol', metallic sulfate",
+    "definition": "A kind of `vitriol', metallic sulfate"
+  },
+  {
+    "headword": "anicon",
+    "copticWord": "ⲁⲛⲓⲥⲟⲛ",
+    "englishTransliteration": "anison",
+    "variants": [
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Dill, anise",
+    "definition": "Dill, anise"
+  },
+  {
+    "headword": "anict/",
+    "copticWord": "ⲁⲛⲓⲥⲧ/",
+    "englishTransliteration": "anist/",
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To raise up, set up, wake up",
+    "definition": "to raise from the dead."
+  },
+  {
+    "headword": "ankevaloc",
+    "copticWord": "ⲁⲛⲕⲉⲫⲁⲗⲟⲥ",
+    "englishTransliteration": "ankefalos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Head, brain",
+    "definition": "Head, brain"
+  },
+  {
+    "headword": "ankoki",
+    "copticWord": "ⲁⲛⲕⲟⲕⲓ",
+    "englishTransliteration": "ankoki",
+    "variants": [
+      {
+        "word": "ankouki",
+        "copticWord": "ⲁⲛⲕⲟⲩⲕⲓ",
+        "englishTransliteration": "ankouki"
+      },
+      {
+        "word": "enkoki",
+        "copticWord": "ⲉⲛⲕⲟⲕⲓ",
+        "englishTransliteration": "enkoki"
+      }
+    ],
+    "reference": "12a",
+    "partOfSpeech": "m",
+    "gloss": "3rd (ring) finger",
+    "definition": "3rd (ring) finger"
+  },
+  {
+    "headword": "annoser",
+    "copticWord": "ⲁⲛⲛⲟϣⲉⲣ",
+    "englishTransliteration": "annosher",
+    "reference": "12a",
+    "partOfSpeech": "m",
+    "gloss": "Wild endive, chicory",
+    "definition": "Wild endive, chicory"
+  }
+]

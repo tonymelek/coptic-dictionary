@@ -1,0 +1,23 @@
+[
+  {
+    "headword": "tomt (Q) v. (2)twmt - To be amazed. tomtem",
+    "copticWord": "ⲧⲟⲙⲧ (Ϧ) ⲫ. (2)ⲧⲱⲙⲧ - Ⲧⲟ ⲃⲉ ⲁⲙⲁⲍⲉⲇ. ⲧⲟⲙⲧⲉⲙ",
+    "englishTransliteration": "tomt (Kh) f. (2)tōmt - To ve amazed. tomtem",
+    "variants": [
+      {
+        "word": "yomtem",
+        "copticWord": "ⲏⲟⲙⲧⲉⲙ",
+        "englishTransliteration": "iomtem"
+      },
+      {
+        "word": "temywm",
+        "note": "Q",
+        "copticWord": "ⲧⲉⲙⲏⲱⲙ",
+        "englishTransliteration": "temiōm"
+      }
+    ],
+    "reference": "417a",
+    "gloss": "vi. To be heavy, oppressed",
+    "definition": "vi. To be heavy, oppressed"
+  }
+]

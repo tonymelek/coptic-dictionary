@@ -1,0 +1,297 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "an-: (10b)",
+    "definition": "m. lit. The great one of."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "an-, pl. anan-: (10b)",
+    "definition": "Prfx in collective numerals."
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "an: (10b)",
+    "definition": "neg. part. following subj. and predicate; not."
+  },
+  {
+    "headword": "(4)",
+    "copticWord": "(4)",
+    "englishTransliteration": "(4)",
+    "gloss": "an: (56b)",
+    "definition": "interrog. part., precedes subj."
+  },
+  {
+    "headword": "anabaymoc",
+    "copticWord": "ⲁⲛⲁⲃⲁⲏⲙⲟⲥ",
+    "englishTransliteration": "anavaimos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Flight of steps, stair",
+    "definition": "Flight of steps, stair"
+  },
+  {
+    "headword": "anabat/c",
+    "copticWord": "ⲁⲛⲁⲃⲁⲧ/ⲥ",
+    "englishTransliteration": "anavat/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Horseman, rider (cavalry)",
+    "definition": "Horseman, rider (cavalry)"
+  },
+  {
+    "headword": "angkazin",
+    "copticWord": "ⲁⲛⲅⲕⲁⲍⲓⲛ",
+    "englishTransliteration": "angkazin",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "v. (w/ er-) To force, constrain",
+    "definition": "v. (w/ er-) To force, constrain"
+  },
+  {
+    "headword": "anagkeon",
+    "copticWord": "ⲁⲛⲁⲅⲕⲉⲟⲛ",
+    "englishTransliteration": "anagkeon",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "anagk/",
+    "copticWord": "ⲁⲛⲁⲅⲕ/",
+    "englishTransliteration": "anagk/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Force, constraint, necessity, distress, violence, suffering, compulsion by force",
+    "definition": "Force, constraint, necessity, distress, violence, suffering, compulsion by force"
+  },
+  {
+    "headword": "anagnwcma",
+    "copticWord": "ⲁⲛⲁⲅⲛⲱⲥⲙⲁ",
+    "englishTransliteration": "anagnōsma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A passage read aloud, lecture, reading",
+    "definition": "A passage read aloud, lecture, reading"
+  },
+  {
+    "headword": "anagnwct/c",
+    "copticWord": "ⲁⲛⲁⲅⲛⲱⲥⲧ/ⲥ",
+    "englishTransliteration": "anagnōst/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Reader",
+    "definition": "Reader"
+  },
+  {
+    "headword": "anayema",
+    "copticWord": "ⲁⲛⲁⲏⲉⲙⲁ",
+    "englishTransliteration": "anaiema",
+    "partOfSpeech": "m",
+    "gloss": "An accursed thing, curse, excommunication, a person devoted to the devil",
+    "definition": "An accursed thing, curse, excommunication, a person devoted to the devil"
+  },
+  {
+    "headword": "anay/ma",
+    "copticWord": "ⲁⲛⲁⲏ/ⲙⲁ",
+    "englishTransliteration": "anai/ma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A votive offering (set up in a temple)",
+    "definition": "A votive offering (set up in a temple)"
+  },
+  {
+    "headword": "anai",
+    "copticWord": "ⲁⲛⲁⲓ",
+    "englishTransliteration": "anai",
+    "reference": "11a",
+    "gloss": "vi. To be pleasing, pleasant, grow better",
+    "definition": "vi. To be pleasing, pleasant, grow better",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Beauty",
+        "definition": "Beauty"
+      },
+      {
+        "label": "rana",
+        "gloss": "vi. To be pleased",
+        "definition": "vt. To please; ranaf: m. That which pleases; metranaf: f. Act of pleasing; refrana=: f. One who pleases; metrefrana=: f. Act of pleasing; jinranaf: fm. Meaning as last;"
+      },
+      {
+        "label": "ini",
+        "partOfSpeech": "adj",
+        "gloss": "Pleasant, always with ctoi = perfume",
+        "definition": "Pleasant, always with ctoi = perfume"
+      }
+    ]
+  },
+  {
+    "headword": "anaiw",
+    "copticWord": "ⲁⲛⲁⲓⲱ",
+    "englishTransliteration": "anaiō",
+    "reference": "218b",
+    "partOfSpeech": "f",
+    "gloss": "Peg, stake (for tent ropes or ship hawsers)",
+    "definition": "Peg, stake (for tent ropes or ship hawsers)"
+  },
+  {
+    "headword": "anakl/ton",
+    "copticWord": "ⲁⲛⲁⲕⲗ/ⲧⲟⲛ",
+    "englishTransliteration": "anakl/ton",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "anal/'ic",
+    "copticWord": "ⲁⲛⲁⲗ/ⲯⲓⲥ",
+    "englishTransliteration": "anal/psis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Feast of ascension, ascension",
+    "definition": "Feast of ascension, ascension"
+  },
+  {
+    "headword": "anam/i",
+    "copticWord": "ⲁⲛⲁⲙ/ⲓ",
+    "englishTransliteration": "anam/i",
+    "reference": "524a",
+    "partOfSpeech": "m",
+    "gloss": "Precious stone, jewel. anan- v. an- - prfx in collective numerals. anantwri v. antwri - Minor. analum'ic = anal/'ic - Ascension",
+    "definition": "Precious stone, jewel. anan- v. an- - prfx in collective numerals. anantwri v. antwri - Minor. analum'ic = anal/'ic - Ascension"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "anapai: (12a)",
+    "definition": "f. Hen."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "anapai = ia: (12a)",
+    "definition": "m. Valley. anapaucic: (Gk); f. Repose, rest, ease. anarouhi v. rouhi - Evening"
+  },
+  {
+    "headword": "anar",
+    "copticWord": "ⲁⲛⲁⲣ",
+    "englishTransliteration": "anar",
+    "variants": [
+      {
+        "word": "ia",
+        "copticWord": "ⲓⲁ",
+        "englishTransliteration": "ia"
+      },
+      {
+        "word": "-ac",
+        "copticWord": "-ⲁⲥ",
+        "englishTransliteration": "-as"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Anarchy, lawlessness",
+    "definition": "Anarchy, lawlessness"
+  },
+  {
+    "headword": "anar",
+    "copticWord": "ⲁⲛⲁⲣ",
+    "englishTransliteration": "anar",
+    "variants": [
+      {
+        "word": "oc",
+        "copticWord": "ⲟⲥ",
+        "englishTransliteration": "os"
+      },
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Without head or chief, without beginning",
+    "definition": "Without head or chief, without beginning"
+  },
+  {
+    "headword": "anactacic",
+    "copticWord": "ⲁⲛⲁⲥⲧⲁⲥⲓⲥ",
+    "englishTransliteration": "anastasis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Resurrection, awa-",
+    "definition": "Resurrection, awa-"
+  },
+  {
+    "headword": "kening",
+    "copticWord": "ⲕⲉⲛⲓⲛⲅ",
+    "englishTransliteration": "kening",
+    "variants": [
+      {
+        "word": "standing up; feast of resurrection. anactrov/",
+        "copticWord": "ϣⲧⲁⲛⲇⲓⲛⲅ ⲩⲡⲑ Ϥⲉⲁϣⲧ ⲟϤ ⲣⲉϣⲩⲣⲣⲉⲥⲧⲓⲟⲛ. ⲁⲛⲁⲥⲧⲣⲟⲫ/",
+        "englishTransliteration": "shtanding ypth Feasht oF reshyrrestion. anastrof/"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "anatol/",
+    "copticWord": "ⲁⲛⲁⲧⲟⲗ/",
+    "englishTransliteration": "anatol/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "The rising of the sun or moon",
+    "definition": "east."
+  },
+  {
+    "headword": "anavora",
+    "copticWord": "ⲁⲛⲁⲫⲟⲣⲁ",
+    "englishTransliteration": "anafora",
+    "variants": [
+      {
+        "word": "-ac",
+        "copticWord": "-ⲁⲥ",
+        "englishTransliteration": "-as"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Offering, sacri-fice",
+    "definition": "liturgy."
+  }
+]

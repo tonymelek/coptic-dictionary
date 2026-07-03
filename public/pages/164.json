@@ -1,0 +1,28 @@
+[
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "je: (802b)",
+    "definition": "part. Then, therefore, but; again, once more."
+  },
+  {
+    "headword": "je- v. (2)jw - To say. jebiwou (Q) v. jwb - To be feeble. jebro",
+    "copticWord": "ϫⲉ- ⲫ. (2)ϫⲱ - Ⲧⲟ ϣⲁⲏ. ϫⲉⲃⲓⲱⲟⲩ (Ϧ) ⲫ. ϫⲱⲃ - Ⲧⲟ ⲃⲉ Ϥⲉⲉⲃⲗⲉ. ϫⲉⲃⲣⲟ",
+    "englishTransliteration": "je- f. (2)jō - To shai. jeviōou (Kh) f. jōv - To ve Feevle. jevro",
+    "variants": [
+      {
+        "word": "jevro",
+        "copticWord": "ϫⲉⲫⲣⲟ",
+        "englishTransliteration": "jefro"
+      },
+      {
+        "word": "jepro",
+        "copticWord": "ϫⲉⲡⲣⲟ",
+        "englishTransliteration": "jepro"
+      }
+    ],
+    "reference": "827a",
+    "partOfSpeech": "f"
+  }
+]

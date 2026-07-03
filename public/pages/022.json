@@ -1,0 +1,343 @@
+[
+  {
+    "headword": "g",
+    "copticWord": "ⲅ",
+    "englishTransliteration": "g",
+    "gloss": "3rd letter of the Coptic alphabet",
+    "definition": "g: the numeral 'three'."
+  },
+  {
+    "headword": "gabaya",
+    "copticWord": "ⲅⲁⲃⲁⲏⲁ",
+    "englishTransliteration": "gavaia",
+    "variants": [
+      {
+        "word": "gabay/",
+        "copticWord": "ⲅⲁⲃⲁⲏ/",
+        "englishTransliteration": "gavai/"
+      },
+      {
+        "word": "gabbaya",
+        "copticWord": "ⲅⲁⲃⲃⲁⲏⲁ",
+        "englishTransliteration": "gavaia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Gabbatha, an elevated place or tribunal",
+    "definition": "Gabbatha, an elevated place or tribunal"
+  },
+  {
+    "headword": "gaza",
+    "copticWord": "ⲅⲁⲍⲁ",
+    "englishTransliteration": "gaza",
+    "gloss": "(Persian)",
+    "definition": "f. Treasure, large sum of money."
+  },
+  {
+    "headword": "gazovulakion",
+    "copticWord": "ⲅⲁⲍⲟⲫⲩⲗⲁⲕⲓⲟⲛ",
+    "englishTransliteration": "gazofylakion",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Treasury",
+    "definition": "Treasury"
+  },
+  {
+    "headword": "gala",
+    "copticWord": "ⲅⲁⲗⲁ",
+    "englishTransliteration": "gala",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Milk",
+    "definition": "Milk"
+  },
+  {
+    "headword": "gal/n/",
+    "copticWord": "ⲅⲁⲗ/ⲛ/",
+    "englishTransliteration": "gal/n/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Calm, gentle",
+    "definition": "Calm, gentle"
+  },
+  {
+    "headword": "galileoc",
+    "copticWord": "ⲅⲁⲗⲓⲗⲉⲟⲥ",
+    "englishTransliteration": "galileos",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Galilean",
+    "definition": "Galilean"
+  },
+  {
+    "headword": "gamoc",
+    "copticWord": "ⲅⲁⲙⲟⲥ",
+    "englishTransliteration": "gamos",
+    "variants": [
+      {
+        "word": "gamocun/",
+        "copticWord": "ⲅⲁⲙⲟⲥⲩⲛ/",
+        "englishTransliteration": "gamosyn/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Wedding, marriage, wedlock",
+    "definition": "Wedding, marriage, wedlock"
+  },
+  {
+    "headword": "gar",
+    "copticWord": "ⲅⲁⲣ",
+    "englishTransliteration": "gar",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "conj. For, because",
+    "definition": "conj. For, because"
+  },
+  {
+    "headword": "geenna",
+    "copticWord": "ⲅⲉⲉⲛⲛⲁ",
+    "englishTransliteration": "geenna",
+    "gloss": "(Heb)",
+    "definition": "f. Gehenna, hades."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "genea: (Gk?)",
+    "definition": "f. New, recent."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "genea: (Gk)",
+    "definition": "f. Race, family, generation, offspring, birth-place, age."
+  },
+  {
+    "headword": "genecic",
+    "copticWord": "ⲅⲉⲛⲉⲥⲓⲥ",
+    "englishTransliteration": "genesis",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Origin, source, nativity, generation",
+    "definition": "the biblical book of Genesis. gennaioc v. genneoc - Noble."
+  },
+  {
+    "headword": "genneoc",
+    "copticWord": "ⲅⲉⲛⲛⲉⲟⲥ",
+    "englishTransliteration": "genneos",
+    "variants": [
+      {
+        "word": "-naioc",
+        "copticWord": "-ⲛⲁⲓⲟⲥ",
+        "englishTransliteration": "-naios"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Noble, excel-lent",
+    "definition": "Noble, excel-lent"
+  },
+  {
+    "headword": "genn/ma",
+    "copticWord": "ⲅⲉⲛⲛ/ⲙⲁ",
+    "englishTransliteration": "genn/ma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "That which is produced or born, child, product, fruit",
+    "definition": "That which is produced or born, child, product, fruit"
+  },
+  {
+    "headword": "genn/cic",
+    "copticWord": "ⲅⲉⲛⲛ/ⲥⲓⲥ",
+    "englishTransliteration": "genn/sis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Birth, engendering, producing",
+    "definition": "Birth, engendering, producing"
+  },
+  {
+    "headword": "genn/t/c",
+    "copticWord": "ⲅⲉⲛⲛ/ⲧ/ⲥ",
+    "englishTransliteration": "genn/t/s",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "-tria",
+        "copticWord": "-ⲧⲣⲓⲁ",
+        "englishTransliteration": "-tria"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Begetter, parent, producer",
+    "definition": "Begetter, parent, producer"
+  },
+  {
+    "headword": "genoc",
+    "copticWord": "ⲅⲉⲛⲟⲥ",
+    "englishTransliteration": "genos",
+    "variants": [
+      {
+        "word": "geneoc",
+        "copticWord": "ⲅⲉⲛⲉⲟⲥ",
+        "englishTransliteration": "geneos"
+      },
+      {
+        "word": "genouc",
+        "copticWord": "ⲅⲉⲛⲟⲩⲥ",
+        "englishTransliteration": "genous"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Race, stock, kin, offspring, descendant, family, clan, house",
+    "definition": "Race, stock, kin, offspring, descendant, family, clan, house"
+  },
+  {
+    "headword": "gewgravia",
+    "copticWord": "ⲅⲉⲱⲅⲣⲁⲫⲓⲁ",
+    "englishTransliteration": "geōgrafia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Geography",
+    "definition": "Geography"
+  },
+  {
+    "headword": "gewgravikoc",
+    "copticWord": "ⲅⲉⲱⲅⲣⲁⲫⲓⲕⲟⲥ",
+    "englishTransliteration": "geōgrafikos",
+    "reference": "Gk",
+    "partOfSpeech": "mf",
+    "isGreek": true,
+    "gloss": "Geographical",
+    "definition": "Geographical"
+  },
+  {
+    "headword": "g/",
+    "copticWord": "ⲅ/",
+    "englishTransliteration": "g/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Earth, land, soil",
+    "definition": "Earth, land, soil"
+  },
+  {
+    "headword": "gnovoc",
+    "copticWord": "ⲅⲛⲟⲫⲟⲥ",
+    "englishTransliteration": "gnofos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Darkness",
+    "definition": "Darkness"
+  },
+  {
+    "headword": "gnwm/",
+    "copticWord": "ⲅⲛⲱⲙ/",
+    "englishTransliteration": "gnōm/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Means of knowing, intelligence, thought, judgement, opinion, intention, verdict",
+    "definition": "Means of knowing, intelligence, thought, judgement, opinion, intention, verdict"
+  },
+  {
+    "headword": "gnwcic",
+    "copticWord": "ⲅⲛⲱⲥⲓⲥ",
+    "englishTransliteration": "gnōsis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Knowledge",
+    "definition": "Knowledge"
+  },
+  {
+    "headword": "gnwct/c",
+    "copticWord": "ⲅⲛⲱⲥⲧ/ⲥ",
+    "englishTransliteration": "gnōst/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "The rank of reader in the Coptic Church",
+    "definition": "one who knows, expert witness."
+  },
+  {
+    "headword": "goggul/",
+    "copticWord": "ⲅⲟⲅⲅⲩⲗ/",
+    "englishTransliteration": "gongyl/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Eastern cress",
+    "definition": "Eastern cress"
+  },
+  {
+    "headword": "grammateuc",
+    "copticWord": "ⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ",
+    "englishTransliteration": "grammatevs",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": ": m. Secretary, regis-trar, clerk",
+    "definition": ": m. Secretary, regis-trar, clerk"
+  },
+  {
+    "headword": "grammatik/",
+    "copticWord": "ⲅⲣⲁⲙⲙⲁⲧⲓⲕ/",
+    "englishTransliteration": "grammatik/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Grammar",
+    "definition": "Grammar"
+  },
+  {
+    "headword": "grav/",
+    "copticWord": "ⲅⲣⲁⲫ/",
+    "englishTransliteration": "graf/",
+    "variants": [
+      {
+        "word": "krav/",
+        "copticWord": "ⲕⲣⲁⲫ/",
+        "englishTransliteration": "kraf/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "The Holy 'Scripture', book, writing",
+    "definition": "The Holy 'Scripture', book, writing"
+  },
+  {
+    "headword": "gumnacia",
+    "copticWord": "ⲅⲩⲙⲛⲁⲥⲓⲁ",
+    "englishTransliteration": "gymnasia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Exercise, training, maneuvers",
+    "definition": "gymnastics."
+  }
+]

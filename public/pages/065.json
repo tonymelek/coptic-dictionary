@@ -1,0 +1,199 @@
+[
+  {
+    "headword": "refmou",
+    "copticWord": "ⲣⲉϤⲙⲟⲩ",
+    "englishTransliteration": "reFmou",
+    "partOfSpeech": "adj",
+    "gloss": "Dead mortal",
+    "definition": "metrefmou: f. Mortality;"
+  },
+  {
+    "headword": "refmwout",
+    "copticWord": "ⲣⲉϤⲙⲱⲟⲩⲧ",
+    "englishTransliteration": "reFmōout",
+    "partOfSpeech": "m",
+    "gloss": "Dead person or thing",
+    "definition": "metrefmwout: m. Deadness;"
+  },
+  {
+    "headword": "errefmwout",
+    "copticWord": "ⲉⲣⲣⲉϤⲙⲱⲟⲩⲧ",
+    "englishTransliteration": "erreFmōout",
+    "partOfSpeech": "vb",
+    "gloss": "To become dead",
+    "definition": "jinmou: m. Manner of dying, death; refiri mvmou: adv. Deadly; vasmou: adj. Half dead; aymou: adj. Deathless, undying, immortal;"
+  },
+  {
+    "headword": "metaymou",
+    "copticWord": "ⲙⲉⲧⲁⲏⲙⲟⲩ",
+    "englishTransliteration": "metaimou",
+    "partOfSpeech": "f",
+    "gloss": "Deathlessness, immortality",
+    "definition": "Deathlessness, immortality"
+  },
+  {
+    "headword": "moue",
+    "copticWord": "ⲙⲟⲩⲉ",
+    "englishTransliteration": "moue",
+    "variants": [
+      {
+        "word": "mwoui",
+        "copticWord": "ⲙⲱⲟⲩⲓ",
+        "englishTransliteration": "mōoui"
+      }
+    ],
+    "reference": "160a",
+    "partOfSpeech": "m",
+    "gloss": "Light, brightness",
+    "definition": "]moue: vb. To shine, be bright; jin]moue: m. Shining, brightness."
+  },
+  {
+    "headword": "mouzeoum v. mouceion - Museum. (1)moui",
+    "copticWord": "ⲙⲟⲩⲍⲉⲟⲩⲙ ⲫ. ⲙⲟⲩⲥⲉⲓⲟⲛ - Ⲙⲩϣⲉⲩⲙ. (1)ⲙⲟⲩⲓ",
+    "englishTransliteration": "mouzeoum f. mousion - Myshevm. (1)moui",
+    "reference": "160b",
+    "partOfSpeech": "f",
+    "gloss": "Island",
+    "definition": "Island"
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "moui, pl. mwoui: (160b)",
+    "definition": "m f. Lion; lioness; moui/, mi/, mu/, mie: f. Lioness; mac mmoui: n. Young one of lion, whelp."
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "moui: (161a)",
+    "definition": "m. Ram."
+  },
+  {
+    "headword": "mouki",
+    "copticWord": "ⲙⲟⲩⲕⲓ",
+    "englishTransliteration": "mouki",
+    "reference": "161b",
+    "partOfSpeech": "f",
+    "gloss": "Ladder",
+    "definition": "Ladder"
+  },
+  {
+    "headword": "moulaj",
+    "copticWord": "ⲙⲟⲩⲗⲁϫ",
+    "englishTransliteration": "moulaj",
+    "reference": "166b",
+    "partOfSpeech": "m",
+    "gloss": "Night raven",
+    "definition": "Night raven"
+  },
+  {
+    "headword": "moulwn",
+    "copticWord": "ⲙⲟⲩⲗⲱⲛ",
+    "englishTransliteration": "moulōn",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Mill",
+    "definition": "Mill"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "moulh, molh=, (Q) molh: (165b)",
+    "definition": "vt. To make salt; melh: n. Salt."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "moulh, pl. molh: (166a)",
+    "definition": "m. Wax, honeycomb."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "moulj, molj, molj=, (Q) molj: (166b)",
+    "definition": "vi. To enwrap, embrace; ---: m. Embrace."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "moulj: (166b)",
+    "definition": "m. Branch. moumi v. mwou - Spring."
+  },
+  {
+    "headword": "moun",
+    "copticWord": "ⲙⲟⲩⲛ",
+    "englishTransliteration": "moun",
+    "variants": [
+      {
+        "word": "mouni",
+        "copticWord": "ⲙⲟⲩⲛⲓ",
+        "englishTransliteration": "mouni"
+      },
+      {
+        "word": "(Q) m/n",
+        "copticWord": "(Ϧ) ⲙ/ⲛ",
+        "englishTransliteration": "(Kh) m/n"
+      }
+    ],
+    "reference": "171b",
+    "gloss": "vi. To remain, continue",
+    "definition": "qual. constantly, con-tinuously;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To remain by, waite upon, continue in",
+        "definition": "--: m. Perseverance, continuance; jinmoun: m. Perseverance;"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To remain, continue",
+        "definition": "m. perseverance, continuance;"
+      },
+      {
+        "label": "qen oumoun ebol",
+        "partOfSpeech": "adv",
+        "gloss": "Continually",
+        "definition": "Continually"
+      }
+    ]
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "mounk, monk, menk-, mounk=, (Q) monk, p.c. mank-: (174b)",
+    "definition": "vt., To make, form; qual. to be made, formed, worked;"
+  },
+  {
+    "headword": "mank p.c",
+    "copticWord": "ⲙⲁⲛⲕ ⲡ.ⲥ",
+    "englishTransliteration": "mank p.s",
+    "variants": [
+      {
+        "word": "refmenk",
+        "copticWord": "ⲣⲉϤⲙⲉⲛⲕ",
+        "englishTransliteration": "reFmenk"
+      }
+    ],
+    "partOfSpeech": "n",
+    "gloss": "Maker",
+    "definition": "---: m. Thing made, formation, fashion; mounk njij: m. Things hand-made;"
+  },
+  {
+    "headword": "atmounk njij",
+    "copticWord": "ⲁⲧⲙⲟⲩⲛⲕ ⲛϫⲓϫ",
+    "englishTransliteration": "atmounk njeeg",
+    "partOfSpeech": "adj",
+    "gloss": "Not handmade",
+    "definition": "monkc: pl. Place for making, mould, crucible."
+  }
+]

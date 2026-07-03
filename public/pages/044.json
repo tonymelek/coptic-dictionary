@@ -1,0 +1,434 @@
+[
+  {
+    "headword": "k",
+    "copticWord": "ⲕ",
+    "englishTransliteration": "k",
+    "reference": "90a",
+    "gloss": "Tenth letter of the Coptic Alphabet",
+    "definition": "Tenth letter of the Coptic Alphabet",
+    "senses": [
+      {
+        "label": "k",
+        "gloss": "The numeral '20'",
+        "definition": "The numeral '20'"
+      }
+    ]
+  },
+  {
+    "headword": "kabai",
+    "copticWord": "ⲕⲁⲃⲁⲓ",
+    "englishTransliteration": "kavai",
+    "reference": "99a",
+    "gloss": "pl. Cages, baskets of wicker work",
+    "definition": "pl. Cages, baskets of wicker work",
+    "senses": [
+      {
+        "label": "kabait/c",
+        "partOfSpeech": "n",
+        "gloss": "Maker of baskets",
+        "definition": "Maker of baskets"
+      }
+    ]
+  },
+  {
+    "headword": "kayaroc",
+    "copticWord": "ⲕⲁⲏⲁⲣⲟⲥ",
+    "englishTransliteration": "kaiaros",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Clean, spotless, pure",
+    "definition": "Clean, spotless, pure"
+  },
+  {
+    "headword": "kayartoc",
+    "copticWord": "ⲕⲁⲏⲁⲣⲧⲟⲥ",
+    "englishTransliteration": "kaiartos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Pure, clean, good, righteous",
+    "definition": "akayartoc v. a-section (unclean)."
+  },
+  {
+    "headword": "kayedra",
+    "copticWord": "ⲕⲁⲏⲉⲇⲣⲁ",
+    "englishTransliteration": "kaiedra",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Seat, headquarter",
+    "definition": "Seat, headquarter"
+  },
+  {
+    "headword": "kayiroc",
+    "copticWord": "ⲕⲁⲏⲓⲣⲟⲥ",
+    "englishTransliteration": "kaiiros",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Turtle",
+    "definition": "Turtle"
+  },
+  {
+    "headword": "kayicma",
+    "copticWord": "ⲕⲁⲏⲓⲥⲙⲁ",
+    "englishTransliteration": "kaiisma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Part on which ine sits, seat",
+    "definition": "Part on which ine sits, seat"
+  },
+  {
+    "headword": "kayolikoc",
+    "copticWord": "ⲕⲁⲏⲟⲗⲓⲕⲟⲥ",
+    "englishTransliteration": "kaiolikos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      },
+      {
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Universal, catholic,",
+    "definition": "Universal, catholic,"
+  },
+  {
+    "headword": "kayouriwn = kactorioc - Of castor. kai",
+    "copticWord": "ⲕⲁⲏⲟⲩⲣⲓⲱⲛ = ⲕⲁⲥⲧⲟⲣⲓⲟⲥ - ⲞϤ ⲥⲁϣⲧⲟⲣ. ⲕⲁⲓ",
+    "englishTransliteration": "kaiouriōn = kastorios - OF sashtor. kai",
+    "variants": [
+      {
+        "word": "ke",
+        "copticWord": "ⲕⲉ",
+        "englishTransliteration": "ke"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "conj. And",
+    "definition": "conj. And"
+  },
+  {
+    "headword": "kainoc",
+    "copticWord": "ⲕⲁⲓⲛⲟⲥ",
+    "englishTransliteration": "kainos",
+    "variants": [
+      {
+        "word": "kenoc",
+        "copticWord": "ⲕⲉⲛⲟⲥ",
+        "englishTransliteration": "kenos"
+      },
+      {
+        "word": "kain/",
+        "copticWord": "ⲕⲁⲓⲛ/",
+        "englishTransliteration": "kain/"
+      },
+      {
+        "word": "ken/",
+        "copticWord": "ⲕⲉⲛ/",
+        "englishTransliteration": "ken/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "senses": [
+      {
+        "label": "New",
+        "gloss": "The new Testament",
+        "definition": "The new Testament"
+      }
+    ]
+  },
+  {
+    "headword": "kaitoi",
+    "copticWord": "ⲕⲁⲓⲧⲟⲓ",
+    "englishTransliteration": "kaitoi",
+    "variants": [
+      {
+        "word": "ketoi",
+        "copticWord": "ⲕⲉⲧⲟⲓ",
+        "englishTransliteration": "ketoi"
+      },
+      {
+        "word": "keti",
+        "copticWord": "ⲕⲉⲧⲓ",
+        "englishTransliteration": "keti"
+      },
+      {
+        "word": "kaitoige",
+        "copticWord": "ⲕⲁⲓⲧⲟⲓⲅⲉ",
+        "englishTransliteration": "kaitoige"
+      },
+      {
+        "word": "ketige",
+        "copticWord": "ⲕⲉⲧⲓⲅⲉ",
+        "englishTransliteration": "ketige"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "conj. And indeed, and further, and yet",
+    "definition": "conj. And indeed, and further, and yet"
+  },
+  {
+    "headword": "kakyi",
+    "copticWord": "ⲕⲁⲕⲏⲓ",
+    "englishTransliteration": "kakii",
+    "variants": [
+      {
+        "word": "kakti",
+        "copticWord": "ⲕⲁⲕⲧⲓ",
+        "englishTransliteration": "kakti"
+      },
+      {
+        "word": "akyi",
+        "copticWord": "ⲁⲕⲏⲓ",
+        "englishTransliteration": "akii"
+      }
+    ],
+    "reference": "102a",
+    "partOfSpeech": "f",
+    "gloss": "Louse. kakia v. kakoc - Vice",
+    "definition": "Louse. kakia v. kakoc - Vice"
+  },
+  {
+    "headword": "kakoi",
+    "copticWord": "ⲕⲁⲕⲟⲓ",
+    "englishTransliteration": "kakoi",
+    "variants": [
+      {
+        "word": "kakwi",
+        "copticWord": "ⲕⲁⲕⲱⲓ",
+        "englishTransliteration": "kakōi"
+      }
+    ],
+    "reference": "101b",
+    "partOfSpeech": "m",
+    "gloss": "Mucus of nose",
+    "definition": "Mucus of nose"
+  },
+  {
+    "headword": "kakoc",
+    "copticWord": "ⲕⲁⲕⲟⲥ",
+    "englishTransliteration": "kakos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      },
+      {
+        "word": "-wc",
+        "copticWord": "-ⲱⲥ",
+        "englishTransliteration": "-ōs"
+      },
+      {
+        "word": "-wn",
+        "copticWord": "-ⲱⲛ",
+        "englishTransliteration": "-ōn"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Bad, ugly, base, evil, pernicious",
+    "definition": "kak/: adj. Evil bad;",
+    "senses": [
+      {
+        "label": "kakia",
+        "partOfSpeech": "f",
+        "gloss": "Badness, vice, cowardice, dishonor, ill-repute",
+        "definition": "Badness, vice, cowardice, dishonor, ill-repute"
+      }
+    ]
+  },
+  {
+    "headword": "kakourgoc",
+    "copticWord": "ⲕⲁⲕⲟⲩⲣⲅⲟⲥ",
+    "englishTransliteration": "kakourgos",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Doing ill, mischievous, knavish",
+    "definition": "Doing ill, mischievous, knavish",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Malefactor, criminal",
+        "definition": "Malefactor, criminal"
+      }
+    ]
+  },
+  {
+    "headword": "kal",
+    "copticWord": "ⲕⲁⲗ",
+    "englishTransliteration": "kal",
+    "variants": [
+      {
+        "word": "keli",
+        "copticWord": "ⲕⲉⲗⲓ",
+        "englishTransliteration": "keli"
+      },
+      {
+        "word": "kel",
+        "copticWord": "ⲕⲉⲗ",
+        "englishTransliteration": "kel"
+      },
+      {
+        "word": "kal",
+        "copticWord": "ⲕⲁⲗ",
+        "englishTransliteration": "kal"
+      }
+    ],
+    "reference": "103b",
+    "partOfSpeech": "mf",
+    "gloss": "mostly as pl., Bolt",
+    "definition": "knee; other joints -thighs, ankles; limb, trunk;",
+    "senses": [
+      {
+        "label": "kalankah",
+        "partOfSpeech": "m",
+        "gloss": "Elbow",
+        "definition": "kelouonjf: n. Jawbone;"
+      }
+    ]
+  },
+  {
+    "headword": "hamkalankah",
+    "copticWord": "ϩⲁⲙⲕⲁⲗⲁⲛⲕⲁϩ",
+    "englishTransliteration": "hamkalankah",
+    "partOfSpeech": "n",
+    "gloss": "Bolt-smith, smith. kal- v. kal - Knee",
+    "definition": "Bolt-smith, smith. kal- v. kal - Knee"
+  },
+  {
+    "headword": "kalamickoc",
+    "copticWord": "ⲕⲁⲗⲁⲙⲓⲥⲕⲟⲥ",
+    "englishTransliteration": "kalamiskos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Reed, branch of a candlestick, rod",
+    "definition": "Reed, branch of a candlestick, rod"
+  },
+  {
+    "headword": "kalamoarwmatikoc",
+    "copticWord": "ⲕⲁⲗⲁⲙⲟⲁⲣⲱⲙⲁⲧⲓⲕⲟⲥ",
+    "englishTransliteration": "kalamoarōmatikos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Sweet flag, acorus calamus",
+    "definition": "Sweet flag, acorus calamus"
+  },
+  {
+    "headword": "kalamvo",
+    "copticWord": "ⲕⲁⲗⲁⲙⲫⲟ",
+    "englishTransliteration": "kalamfo",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "-vwou",
+        "copticWord": "-ⲫⲱⲟⲩ",
+        "englishTransliteration": "-fōou"
+      },
+      {
+        "type": "sg as pl"
+      }
+    ],
+    "reference": "105a",
+    "partOfSpeech": "f",
+    "gloss": "Hill",
+    "definition": "Hill"
+  },
+  {
+    "headword": "kalap/i",
+    "copticWord": "ⲕⲁⲗⲁⲡ/ⲓ",
+    "englishTransliteration": "kalap/i",
+    "reference": "105b",
+    "gloss": "pl. Quails",
+    "definition": "pl. Quails"
+  },
+  {
+    "headword": "kalyarioc",
+    "copticWord": "ⲕⲁⲗⲏⲁⲣⲓⲟⲥ",
+    "englishTransliteration": "kaliarios",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Merchant, vendor of cloth",
+    "definition": "Merchant, vendor of cloth"
+  },
+  {
+    "headword": "kalouki",
+    "copticWord": "ⲕⲁⲗⲟⲩⲕⲓ",
+    "englishTransliteration": "kalouki",
+    "reference": "103a",
+    "partOfSpeech": "m",
+    "gloss": "Young camel or ox",
+    "definition": "Young camel or ox"
+  },
+  {
+    "headword": "kalt",
+    "copticWord": "ⲕⲁⲗⲧ",
+    "englishTransliteration": "kalt",
+    "reference": "106a",
+    "gloss": "vb p.c. To be hairless or bald (on front of head)",
+    "definition": "vb p.c. To be hairless or bald (on front of head)"
+  },
+  {
+    "headword": "kalumma",
+    "copticWord": "ⲕⲁⲗⲩⲙⲙⲁ",
+    "englishTransliteration": "kalymma",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Head-cover, hood, veil",
+    "definition": "Head-cover, hood, veil"
+  },
+  {
+    "headword": "kalwc",
+    "copticWord": "ⲕⲁⲗⲱⲥ",
+    "englishTransliteration": "kalōs",
+    "variants": [
+      {
+        "word": "-oc",
+        "copticWord": "-ⲟⲥ",
+        "englishTransliteration": "-os"
+      },
+      {
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      },
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Beautiful, fair, good",
+    "definition": "Beautiful, fair, good"
+  }
+]

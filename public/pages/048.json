@@ -1,0 +1,120 @@
+[
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ki], ref-: (124a)",
+    "definition": "n. Player, gambler."
+  },
+  {
+    "headword": "klaroc",
+    "copticWord": "ⲕⲗⲁⲣⲟⲥ",
+    "englishTransliteration": "klaros",
+    "reference": "Gk?",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Among birds",
+    "definition": "Among birds"
+  },
+  {
+    "headword": "klacma",
+    "copticWord": "ⲕⲗⲁⲥⲙⲁ",
+    "englishTransliteration": "klasma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Fragment, morsel, lesion, rupture",
+    "definition": "Fragment, morsel, lesion, rupture"
+  },
+  {
+    "headword": "klaft",
+    "copticWord": "ⲕⲗⲁϤⲧ",
+    "englishTransliteration": "klaFt",
+    "variants": [
+      {
+        "word": "laft",
+        "copticWord": "ⲗⲁϤⲧ",
+        "englishTransliteration": "laFt"
+      }
+    ],
+    "reference": "106a",
+    "partOfSpeech": "f",
+    "gloss": "Hood, cowl (mostly of monks)",
+    "definition": "Hood, cowl (mostly of monks)"
+  },
+  {
+    "headword": "kl/",
+    "copticWord": "ⲕⲗ/",
+    "englishTransliteration": "kl/",
+    "variants": [
+      {
+        "word": "l/",
+        "copticWord": "ⲗ/",
+        "englishTransliteration": "l/"
+      }
+    ],
+    "reference": "102a",
+    "partOfSpeech": "m",
+    "gloss": "A vessel for liquids",
+    "definition": "A vessel for liquids"
+  },
+  {
+    "headword": "kl/ma",
+    "copticWord": "ⲕⲗ/ⲙⲁ",
+    "englishTransliteration": "kl/ma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Twig or branch, esp. uine-twig, cane",
+    "definition": "Twig or branch, esp. uine-twig, cane"
+  },
+  {
+    "headword": "kl/ronomia",
+    "copticWord": "ⲕⲗ/ⲣⲟⲛⲟⲙⲓⲁ",
+    "englishTransliteration": "kl/ronomia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Inheritance, property, possession",
+    "definition": "kl/ronomoc: m. Heir, esp. heir in possession; erkl/ronomin: vb. To inherit."
+  },
+  {
+    "headword": "kl/roc",
+    "copticWord": "ⲕⲗ/ⲣⲟⲥ",
+    "englishTransliteration": "kl/ros",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "That which is assigned by lot, lot",
+    "definition": "clergy; legacy, inheritance, heritable estate."
+  },
+  {
+    "headword": "kl/cic",
+    "copticWord": "ⲕⲗ/ⲥⲓⲥ",
+    "englishTransliteration": "kl/sis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Calling, summon, invitation, calling in religious sense",
+    "definition": "Calling, summon, invitation, calling in religious sense"
+  },
+  {
+    "headword": "klinate",
+    "copticWord": "ⲕⲗⲓⲛⲁⲧⲉ",
+    "englishTransliteration": "klinate",
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To cause to lean, scope or slant, i.e. bow",
+    "definition": "To cause to lean, scope or slant, i.e. bow"
+  },
+  {
+    "headword": "kliji",
+    "copticWord": "ⲕⲗⲓϫⲓ",
+    "englishTransliteration": "kleegi",
+    "reference": "108a",
+    "partOfSpeech": "m",
+    "gloss": "Part of a bird",
+    "definition": "Part of a bird"
+  }
+]

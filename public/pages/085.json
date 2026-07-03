@@ -1,0 +1,367 @@
+[
+  {
+    "headword": "pragmateut/c",
+    "copticWord": "ⲡⲣⲁⲅⲙⲁⲧⲉⲩⲧ/ⲥ",
+    "englishTransliteration": "pragmatevt/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Business representative",
+    "definition": "agent."
+  },
+  {
+    "headword": "praitwrion",
+    "copticWord": "ⲡⲣⲁⲓⲧⲱⲣⲓⲟⲛ",
+    "englishTransliteration": "praitōrion",
+    "variants": [
+      {
+        "word": "pretwrion",
+        "copticWord": "ⲡⲣⲉⲧⲱⲣⲓⲟⲛ",
+        "englishTransliteration": "pretōrion"
+      }
+    ],
+    "gloss": "(L)",
+    "definition": "m. Official residence of a governor; imperial household."
+  },
+  {
+    "headword": "praktwr",
+    "copticWord": "ⲡⲣⲁⲕⲧⲱⲣ",
+    "englishTransliteration": "praktōr",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Ececuter, governor",
+    "definition": "Ececuter, governor"
+  },
+  {
+    "headword": "praxic",
+    "copticWord": "ⲡⲣⲁⲝⲓⲥ",
+    "englishTransliteration": "praksis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Business, transaction",
+    "definition": "doing; act; practice."
+  },
+  {
+    "headword": "prepi",
+    "copticWord": "ⲡⲣⲉⲡⲓ",
+    "englishTransliteration": "prepi",
+    "variants": [
+      {
+        "word": "prepei; erprepei",
+        "copticWord": "ⲡⲣⲉⲡⲉⲓⲑ ⲉⲣⲡⲣⲉⲡⲉⲓ",
+        "englishTransliteration": "prepith erprepi"
+      },
+      {
+        "word": "-pi",
+        "copticWord": "-ⲡⲓ",
+        "englishTransliteration": "-pi"
+      },
+      {
+        "word": "-pin",
+        "copticWord": "-ⲡⲓⲛ",
+        "englishTransliteration": "-pin"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To be fitting, proper",
+    "definition": "prepoc: adj. Fitting, appropriate, proper."
+  },
+  {
+    "headword": "precbia",
+    "copticWord": "ⲡⲣⲉⲥⲃⲓⲁ",
+    "englishTransliteration": "presvia",
+    "variants": [
+      {
+        "word": "precbeia",
+        "copticWord": "ⲡⲣⲉⲥⲃⲉⲓⲁ",
+        "englishTransliteration": "presvia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Seniority",
+    "definition": "dignity; intercession; mediation; erprecbeuin: vb. To intercess, mediate;"
+  },
+  {
+    "headword": "precbic",
+    "copticWord": "ⲡⲣⲉⲥⲃⲓⲥ",
+    "englishTransliteration": "presvis",
+    "partOfSpeech": "f",
+    "gloss": "Eldress",
+    "definition": "elderly woman. precbic v. precbia - Ederly woman."
+  },
+  {
+    "headword": "precbuteroc",
+    "copticWord": "ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ",
+    "englishTransliteration": "presvyteros",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Priest",
+    "definition": "presbyter; elder; precbuterion: m. Council of elders, presbytery."
+  },
+  {
+    "headword": "prinoc",
+    "copticWord": "ⲡⲣⲓⲛⲟⲥ",
+    "englishTransliteration": "prinos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Holm-oak, kermes-oak",
+    "definition": "Holm-oak, kermes-oak"
+  },
+  {
+    "headword": "probl/ma",
+    "copticWord": "ⲡⲣⲟⲃⲗ/ⲙⲁ",
+    "englishTransliteration": "provl/ma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Obstacle",
+    "definition": "barrier; task; problem."
+  },
+  {
+    "headword": "prodot/c",
+    "copticWord": "ⲡⲣⲟⲇⲟⲧ/ⲥ",
+    "englishTransliteration": "prodot/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Betrayer, traitor",
+    "definition": "Betrayer, traitor"
+  },
+  {
+    "headword": "prodromoc",
+    "copticWord": "ⲡⲣⲟⲇⲣⲟⲙⲟⲥ",
+    "englishTransliteration": "prodromos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Precursor",
+    "definition": "Precursor"
+  },
+  {
+    "headword": "proyecic",
+    "copticWord": "ⲡⲣⲟⲏⲉⲥⲓⲥ",
+    "englishTransliteration": "proiesis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Offering",
+    "definition": "Offering"
+  },
+  {
+    "headword": "pronia v. pronoia - Providence. prokopt/",
+    "copticWord": "ⲡⲣⲟⲛⲓⲁ ⲫ. ⲡⲣⲟⲛⲟⲓⲁ - Ⲡⲣⲟⲫⲓⲇⲉⲛⲥⲉ. ⲡⲣⲟⲕⲟⲡⲧ/",
+    "englishTransliteration": "pronia f. pronoia - Profidense. prokopt/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Advancement, prosperity, improvement, promotion",
+    "definition": "success. erprokoptein, -tin: vb. To prosper, advance, improve."
+  },
+  {
+    "headword": "pronoia",
+    "copticWord": "ⲡⲣⲟⲛⲟⲓⲁ",
+    "englishTransliteration": "pronoia",
+    "variants": [
+      {
+        "word": "-nia",
+        "copticWord": "-ⲛⲓⲁ",
+        "englishTransliteration": "-nia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Foreknowledge, providence",
+    "definition": "Foreknowledge, providence"
+  },
+  {
+    "headword": "prooimion",
+    "copticWord": "ⲡⲣⲟⲟⲓⲙⲓⲟⲛ",
+    "englishTransliteration": "prooimion",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Preamble, preface",
+    "definition": "Preamble, preface"
+  },
+  {
+    "headword": "proceu",
+    "copticWord": "ⲡⲣⲟⲥⲉⲩ",
+    "englishTransliteration": "prosev",
+    "variants": [
+      {
+        "word": "/",
+        "copticWord": "/",
+        "englishTransliteration": "/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Prayer",
+    "definition": "erprocu,ecye: vb. To pray, plead."
+  },
+  {
+    "headword": "proc/lutoc",
+    "copticWord": "ⲡⲣⲟⲥ/ⲗⲩⲧⲟⲥ",
+    "englishTransliteration": "pros/lytos",
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Stranger, sojourner",
+    "definition": "proselyte."
+  },
+  {
+    "headword": "prockun/cic",
+    "copticWord": "ⲡⲣⲟⲥⲕⲩⲛ/ⲥⲓⲥ",
+    "englishTransliteration": "proskyn/sis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Adoration, obeisance, worship",
+    "definition": "Adoration, obeisance, worship"
+  },
+  {
+    "headword": "procopon",
+    "copticWord": "ⲡⲣⲟⲥⲟⲡⲟⲛ",
+    "englishTransliteration": "prosopon",
+    "variants": [
+      {
+        "word": "procwpon",
+        "copticWord": "ⲡⲣⲟⲥⲱⲡⲟⲛ",
+        "englishTransliteration": "prosōpon"
+      }
+    ],
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "face. procouma: (Gk-Co)",
+    "definition": "adv. Of the place. procouc/ou: (Gk-Co); adv. Temporal."
+  },
+  {
+    "headword": "proctagma",
+    "copticWord": "ⲡⲣⲟⲥⲧⲁⲅⲙⲁ",
+    "englishTransliteration": "prostagma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Ordinance, com-mand",
+    "definition": "Ordinance, com-mand"
+  },
+  {
+    "headword": "proctat/c",
+    "copticWord": "ⲡⲣⲟⲥⲧⲁⲧ/ⲥ",
+    "englishTransliteration": "prostat/s",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Patron, guardian, intercessor",
+    "definition": "Patron, guardian, intercessor"
+  },
+  {
+    "headword": "procverin v. procvora - To offer procvora",
+    "copticWord": "ⲡⲣⲟⲥⲫⲉⲣⲓⲛ ⲫ. ⲡⲣⲟⲥⲫⲟⲣⲁ - Ⲧⲟ ⲟϤϤⲉⲣ ⲡⲣⲟⲥⲫⲟⲣⲁ",
+    "englishTransliteration": "prosferin f. prosfora - To oFFer prosfora",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Offering",
+    "definition": "Offering",
+    "senses": [
+      {
+        "label": "erprocverin",
+        "partOfSpeech": "vb",
+        "gloss": "To present an offering, present, offer",
+        "definition": "To present an offering, present, offer"
+      }
+    ]
+  },
+  {
+    "headword": "protom/",
+    "copticWord": "ⲡⲣⲟⲧⲟⲙ/",
+    "englishTransliteration": "protom/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Bust",
+    "definition": "Bust"
+  },
+  {
+    "headword": "proton",
+    "copticWord": "ⲡⲣⲟⲧⲟⲛ",
+    "englishTransliteration": "proton",
+    "variants": [
+      {
+        "word": "prwton",
+        "copticWord": "ⲡⲣⲱⲧⲟⲛ",
+        "englishTransliteration": "prōton"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Beginning, first",
+    "definition": "Beginning, first"
+  },
+  {
+    "headword": "prov/teia",
+    "copticWord": "ⲡⲣⲟⲫ/ⲧⲉⲓⲁ",
+    "englishTransliteration": "prof/tia",
+    "variants": [
+      {
+        "word": "-tia",
+        "copticWord": "-ⲧⲓⲁ",
+        "englishTransliteration": "-tia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Gift of prophecy",
+    "definition": "prophecy; office of a prophet; prov/t/c: m. Prophet, interpretor; teacher;",
+    "senses": [
+      {
+        "label": "'eudoprov/t/c",
+        "partOfSpeech": "m",
+        "gloss": "False, lying prophet",
+        "definition": "False, lying prophet"
+      },
+      {
+        "label": "erprov/teuin",
+        "partOfSpeech": "vb",
+        "gloss": "To interpret, pro-phecise",
+        "definition": "To interpret, pro-phecise"
+      }
+    ]
+  },
+  {
+    "headword": "prov/tikoc",
+    "copticWord": "ⲡⲣⲟⲫ/ⲧⲓⲕⲟⲥ",
+    "englishTransliteration": "prof/tikos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "partOfSpeech": "adj",
+    "gloss": "Prophetic. prov/t/c v. prov/teia - Prophet. prov/tia v. prov/teia - Prophecy. prov/tikoc v. prov/teia - Prophetic. proharecic: (Gk?)",
+    "definition": "m. Motive, desire, intention."
+  }
+]

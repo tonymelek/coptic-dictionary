@@ -1,0 +1,164 @@
+[
+  {
+    "headword": "paroikia",
+    "copticWord": "ⲡⲁⲣⲟⲓⲕⲓⲁ",
+    "englishTransliteration": "paroikia",
+    "variants": [
+      {
+        "word": "parikia",
+        "copticWord": "ⲡⲁⲣⲓⲕⲓⲁ",
+        "englishTransliteration": "parikia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Sojouring in a foreign land",
+    "definition": "Sojouring in a foreign land"
+  },
+  {
+    "headword": "paroimia",
+    "copticWord": "ⲡⲁⲣⲟⲓⲙⲓⲁ",
+    "englishTransliteration": "paroimia",
+    "variants": [
+      {
+        "word": "parimia",
+        "copticWord": "ⲡⲁⲣⲓⲙⲓⲁ",
+        "englishTransliteration": "parimia"
+      },
+      {
+        "word": "parhoimia",
+        "copticWord": "ⲡⲁⲣϩⲟⲓⲙⲓⲁ",
+        "englishTransliteration": "parhoimia"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "senses": [
+      {
+        "label": "f",
+        "gloss": "Proverb",
+        "definition": "figure, comparison; digres-sion."
+      }
+    ]
+  },
+  {
+    "headword": "paro'ic",
+    "copticWord": "ⲡⲁⲣⲟⲯⲓⲥ",
+    "englishTransliteration": "paropsis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Fresh tasted (of misery)",
+    "definition": "disk on which such meals are served."
+  },
+  {
+    "headword": "parr/cia",
+    "copticWord": "ⲡⲁⲣⲣ/ⲥⲓⲁ",
+    "englishTransliteration": "parr/sia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Outspokenness, frankness, freedom of speech,",
+    "definition": "Outspokenness, frankness, freedom of speech,",
+    "senses": [
+      {
+        "label": "erparr/ciazecye",
+        "partOfSpeech": "vb",
+        "gloss": "To be frank",
+        "definition": "declare qen ouparr/cia: adv. Frankly; out-sponkenly."
+      }
+    ]
+  },
+  {
+    "headword": "pat/r",
+    "copticWord": "ⲡⲁⲧ/ⲣ",
+    "englishTransliteration": "pat/r",
+    "variants": [
+      {
+        "word": "patroc",
+        "copticWord": "ⲡⲁⲧⲣⲟⲥ",
+        "englishTransliteration": "patros"
+      },
+      {
+        "word": "patri",
+        "copticWord": "ⲡⲁⲧⲣⲓ",
+        "englishTransliteration": "patri"
+      },
+      {
+        "word": "pateroc",
+        "copticWord": "ⲡⲁⲧⲉⲣⲟⲥ",
+        "englishTransliteration": "pateros"
+      },
+      {
+        "word": "pater",
+        "copticWord": "ⲡⲁⲧⲉⲣ",
+        "englishTransliteration": "pater"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Father",
+    "definition": "paterec: pl. Fathers."
+  },
+  {
+    "headword": "patriar",
+    "copticWord": "ⲡⲁⲧⲣⲓⲁⲣ",
+    "englishTransliteration": "patriar",
+    "variants": [
+      {
+        "word": "/c",
+        "copticWord": "/ⲥ",
+        "englishTransliteration": "/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Father or chief of a race, patriarch",
+    "definition": "title of the bishops of Alexandria. patriar,ikoc: adj. Belonging to the patriarch, patriarchal."
+  },
+  {
+    "headword": "patric",
+    "copticWord": "ⲡⲁⲧⲣⲓⲥ",
+    "englishTransliteration": "patris",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Fatherland, country. hometown, native land",
+    "definition": "Fatherland, country. hometown, native land"
+  },
+  {
+    "headword": "pa",
+    "copticWord": "ⲡⲁ",
+    "englishTransliteration": "pa",
+    "variants": [
+      {
+        "word": "n/",
+        "copticWord": "ⲛ/",
+        "englishTransliteration": "n/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Hoar-frost, rime (frozen rain), ice",
+    "definition": "Hoar-frost, rime (frozen rain), ice"
+  },
+  {
+    "headword": "pawni",
+    "copticWord": "ⲡⲁⲱⲛⲓ",
+    "englishTransliteration": "paōni",
+    "reference": "236b",
+    "gloss": "Paoni, Baunah, name of the 10th month of the Coptic year",
+    "definition": "Paoni, Baunah, name of the 10th month of the Coptic year"
+  },
+  {
+    "headword": "pasonc",
+    "copticWord": "ⲡⲁϣⲟⲛⲥ",
+    "englishTransliteration": "pashons",
+    "reference": "279a",
+    "gloss": "Bashons, name of the 9th month of the Coptic year. pe= v. va- (1) - Belonging to. pedec v. ped/ - Shackles. ped/, ped/c, pedec: (Gk)",
+    "definition": "m. Fetter, shackles; anklet, bangle. peiracmoc, piracmoc: (Gk); m. Test, trial, temptation; erpirazin: vb. To tempt, test, seduce. pelagoc: (Gk); m. High sea, flooded plain. pelepepen, pepwn: (Gk); m. A kind of melon; watermelon. pelma: (Gk); n. The sole of the foot. pent/koct/ v. pent/koctoc - Penta-cost. pent/koctoc, pent/koct/: (Gk); f. Fiftieth, the feast of the Pentacost. pepwn v. pelepepen - Watermelon. peremou v. permou - Lunatic. periodoc: (Gk); f. Cycle of period of time, periodic; orbit of a heavenly body. perickelic: (Gk); f. Leg band i.e. anklet, bangle. permou, peremou: (269a); n. Lunatic; oi mpermou: vb. To be lunatic. perc/c: (Gk); m. Persia, Iran. petaleion, petalon, petalion: (Gk); m. Leaf; crown of leaves. pawpi, paopi, paop/: (266b); Babeh, name of the 2nd month of the Coptic year."
+  }
+]

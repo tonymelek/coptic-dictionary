@@ -1,0 +1,140 @@
+[
+  {
+    "headword": "ouwth",
+    "copticWord": "ⲟⲩⲱⲧϩ",
+    "englishTransliteration": "ouōth",
+    "variants": [
+      {
+        "word": "wth",
+        "copticWord": "ⲱⲧϩ",
+        "englishTransliteration": "ōth"
+      },
+      {
+        "word": "oueth",
+        "copticWord": "ⲟⲩⲉⲧϩ",
+        "englishTransliteration": "oueth"
+      },
+      {
+        "word": "ouwth=",
+        "copticWord": "ⲟⲩⲱⲧϩ=",
+        "englishTransliteration": "ouōth="
+      }
+    ],
+    "reference": "498b",
+    "gloss": "vi. To pour (liquid), cast (in mould), draw water",
+    "definition": "--- e-: vi, To pour, melt for; --- ejen-: vi, To pour for; --- ebol qen: vi, To pour from; ---: m. Thing molten; ma nouwth: m. Melting pot; refouwth: m. He that pours, cup bearer."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ouws, oues-, ouws-, ouas-, ouas=: (500a) vi. To desire, love, want",
+    "definition": "ouws, oues-, ouws-, ouas-, ouas=: (500a) vi. To desire, love, want",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vt. To wish, be ready to",
+        "definition": "--: m. Desire, love; erpouws: vb. To do will; ouws nh/t: m. Heart's desire."
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ouws: (501b)",
+    "definition": "m. Cleft, gap; space, distance; nouesen: Prep. with lack. absence of, without."
+  },
+  {
+    "headword": "ouwsem",
+    "copticWord": "ⲟⲩⲱϣⲉⲙ",
+    "englishTransliteration": "ouōshem",
+    "variants": [
+      {
+        "word": "ouosm=",
+        "copticWord": "ⲟⲩⲟϣⲙ=",
+        "englishTransliteration": "ouoshm="
+      },
+      {
+        "word": "(Q) ouosem",
+        "copticWord": "(Ϧ) ⲟⲩⲟϣⲉⲙ",
+        "englishTransliteration": "(Kh) ouoshem"
+      }
+    ],
+    "reference": "503a",
+    "gloss": "vt. To knead, bruise",
+    "definition": "(Q) kneaded, compounded;",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "What is kneaded, dough",
+        "definition": "ma nouwsem: m. Kneading place."
+      }
+    ]
+  },
+  {
+    "headword": "ouwsc",
+    "copticWord": "ⲟⲩⲱϣⲥ",
+    "englishTransliteration": "ouōshs",
+    "variants": [
+      {
+        "word": "ouesc",
+        "copticWord": "ⲟⲩⲉϣⲥ",
+        "englishTransliteration": "oueshs"
+      },
+      {
+        "word": "(Q) ouosc",
+        "copticWord": "(Ϧ) ⲟⲩⲟϣⲥ",
+        "englishTransliteration": "(Kh) ouoshs"
+      }
+    ],
+    "reference": "503b",
+    "gloss": "vi. To become, be broad, at ease",
+    "definition": "vt. to make broad; ---: m. Breadth;",
+    "senses": [
+      {
+        "label": "ebol",
+        "gloss": "vi. To spread forth",
+        "definition": "--: m. Breadth, extent, ease; ou/sci, ouesci: f. Breadth."
+      }
+    ]
+  },
+  {
+    "headword": "ouwst",
+    "copticWord": "ⲟⲩⲱϣⲧ",
+    "englishTransliteration": "ouōsht",
+    "reference": "504a",
+    "gloss": "vi. To worship, greet",
+    "definition": "vi. To worship, greet",
+    "senses": [
+      {
+        "label": "ejen",
+        "gloss": "vi To do obeisance upon",
+        "definition": "vi To do obeisance upon"
+      },
+      {
+        "label": "hijen",
+        "gloss": "vi. To do obeisance upon",
+        "definition": "vi. To do obeisance upon"
+      },
+      {
+        "label": "nahren",
+        "gloss": "vi. To worship before, in presence of",
+        "definition": "vi. To worship before, in presence of"
+      },
+      {
+        "label": "qa",
+        "gloss": "vi. To worship below, at",
+        "definition": "vi. To worship below, at"
+      }
+    ]
+  },
+  {
+    "headword": "refouwst",
+    "copticWord": "ⲣⲉϤⲟⲩⲱϣⲧ",
+    "englishTransliteration": "reFouōsht",
+    "partOfSpeech": "m",
+    "gloss": "Worshipper",
+    "definition": "jinouwst: m. Worship. ouwsf, ouosf=, (Q) ouosf: (505a); vi."
+  }
+]

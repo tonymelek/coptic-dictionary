@@ -1,0 +1,305 @@
+[
+  {
+    "headword": "pinax",
+    "copticWord": "ⲡⲓⲛⲁⲝ",
+    "englishTransliteration": "pinaks",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Index, index of authors",
+    "definition": "board, platter, table, tablet."
+  },
+  {
+    "headword": "pictic",
+    "copticWord": "ⲡⲓⲥⲧⲓⲥ",
+    "englishTransliteration": "pistis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Trust, faith",
+    "definition": "Trust, faith",
+    "senses": [
+      {
+        "label": "pictoc",
+        "partOfSpeech": "adj",
+        "gloss": "Faithful, trustworthy",
+        "definition": "m. faithful person;"
+      },
+      {
+        "label": "erpicteuin",
+        "partOfSpeech": "vb",
+        "gloss": "To believe, be faithful, be trustworthy",
+        "definition": "pictik/: adj. Faithful."
+      }
+    ]
+  },
+  {
+    "headword": "plan/",
+    "copticWord": "ⲡⲗⲁⲛ/",
+    "englishTransliteration": "plan/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Wandering, roaming",
+    "definition": "going astray, illusion; deceit, imposture planoc: m. Vagabond, tramp, impos-tor, deceiver; erplanin, [iplan/: vb. To go astray."
+  },
+  {
+    "headword": "plax",
+    "copticWord": "ⲡⲗⲁⲝ",
+    "englishTransliteration": "plaks",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Flat stone, tablet",
+    "definition": "photographic plate; refhiplax: m. Floor tile."
+  },
+  {
+    "headword": "plax plax",
+    "copticWord": "ⲡⲗⲁⲝ ⲡⲗⲁⲝ",
+    "englishTransliteration": "plaks plaks",
+    "reference": "Gk?",
+    "partOfSpeech": "adv",
+    "isGreek": true,
+    "gloss": "Little by little",
+    "definition": "Little by little"
+  },
+  {
+    "headword": "placma",
+    "copticWord": "ⲡⲗⲁⲥⲙⲁ",
+    "englishTransliteration": "plasma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Image, figure",
+    "definition": "body; erpilazin: vb. To create, form, produce an image."
+  },
+  {
+    "headword": "placton",
+    "copticWord": "ⲡⲗⲁⲥⲧⲟⲛ",
+    "englishTransliteration": "plaston",
+    "variants": [
+      {
+        "word": "-oc",
+        "copticWord": "-ⲟⲥ",
+        "englishTransliteration": "-os"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Fabricated, forged, counterfeit",
+    "definition": "Fabricated, forged, counterfeit"
+  },
+  {
+    "headword": "plateia",
+    "copticWord": "ⲡⲗⲁⲧⲉⲓⲁ",
+    "englishTransliteration": "platia",
+    "variants": [
+      {
+        "word": "platia",
+        "copticWord": "ⲡⲗⲁⲧⲓⲁ",
+        "englishTransliteration": "platia"
+      }
+    ],
+    "reference": "Gk?",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Street",
+    "definition": "Street"
+  },
+  {
+    "headword": "platoc",
+    "copticWord": "ⲡⲗⲁⲧⲟⲥ",
+    "englishTransliteration": "platos",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Breadth, width",
+    "definition": "range."
+  },
+  {
+    "headword": "pl/g/",
+    "copticWord": "ⲡⲗ/ⲅ/",
+    "englishTransliteration": "pl/g/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Blow, stroke",
+    "definition": "stroke of calamity; plague."
+  },
+  {
+    "headword": "pl/n",
+    "copticWord": "ⲡⲗ/ⲛ",
+    "englishTransliteration": "pl/n",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "prep. Except, save",
+    "definition": "besides, in addition; but."
+  },
+  {
+    "headword": "pneuma",
+    "copticWord": "ⲡⲛⲉⲩⲙⲁ",
+    "englishTransliteration": "pnevma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Spirit",
+    "definition": "respiration; wind; pipneuma eyouab: m. The Holy Spirit;",
+    "senses": [
+      {
+        "label": "pneumatikon",
+        "partOfSpeech": "adj",
+        "gloss": "Spiritual",
+        "definition": "pneumatovoroc: Bearing the spirit, inspired."
+      }
+    ]
+  },
+  {
+    "headword": "pneumatovoroc v. pneuma - Inspired. pod/r/",
+    "copticWord": "ⲡⲛⲉⲩⲙⲁⲧⲟⲫⲟⲣⲟⲥ ⲫ. ⲡⲛⲉⲩⲙⲁ - Ⲓⲛϣⲡⲓⲣⲉⲇ. ⲡⲟⲇ/ⲣ/",
+    "englishTransliteration": "pnevmatoforos f. pnevma - Inshpired. pod/r/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Robe that falls over the feet",
+    "definition": "parts about the feet, feet. pneumatikon v. pneuma - Spiritual"
+  },
+  {
+    "headword": "poi/t/c",
+    "copticWord": "ⲡⲟⲓ/ⲧ/ⲥ",
+    "englishTransliteration": "poi/t/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Poet, inventor, composer",
+    "definition": "Poet, inventor, composer"
+  },
+  {
+    "headword": "poikoltoc",
+    "copticWord": "ⲡⲟⲓⲕⲟⲗⲧⲟⲥ",
+    "englishTransliteration": "poikoltos",
+    "variants": [
+      {
+        "word": "pikoltoc",
+        "copticWord": "ⲡⲓⲕⲟⲗⲧⲟⲥ",
+        "englishTransliteration": "pikoltos"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Variegated, broidered",
+    "definition": "Variegated, broidered"
+  },
+  {
+    "headword": "polemict/c v. polemoc - Warrior. polemoc",
+    "copticWord": "ⲡⲟⲗⲉⲙⲓⲥⲧ/ⲥ ⲫ. ⲡⲟⲗⲉⲙⲟⲥ - Ⲱⲁⲣⲣⲓⲟⲣ. ⲡⲟⲗⲉⲙⲟⲥ",
+    "englishTransliteration": "polemist/s f. polemos - Ōarrior. polemos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "War, battle, fight",
+    "definition": "War, battle, fight",
+    "senses": [
+      {
+        "label": "erpoliteuecye",
+        "partOfSpeech": "vb",
+        "gloss": "To fight, make war",
+        "definition": "polemict/c: m. Warrior; poluma,oc, polima,oc: adj. Much fighting."
+      }
+    ]
+  },
+  {
+    "headword": "pol/tia v. politeia - Virtue. polima",
+    "copticWord": "ⲡⲟⲗ/ⲧⲓⲁ ⲫ. ⲡⲟⲗⲓⲧⲉⲓⲁ - Ⲫⲓⲣⲧⲩⲉ. ⲡⲟⲗⲓⲙⲁ",
+    "englishTransliteration": "pol/tia f. politia - Firtye. polima",
+    "variants": [
+      {
+        "word": "oc v. polemoc - Much fighting. polic",
+        "copticWord": "ⲟⲥ ⲫ. ⲡⲟⲗⲉⲙⲟⲥ - Ⲙⲩⲥϩ Ϥⲓⲅϩⲧⲓⲛⲅ. ⲡⲟⲗⲓⲥ",
+        "englishTransliteration": "os f. polemos - Mysh Fighting. polis"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "City, country, community. politeia, pol/tia, politia: (Gk)",
+    "definition": "City, country, community. politeia, pol/tia, politia: (Gk)",
+    "senses": [
+      {
+        "gloss": "Virtue",
+        "definition": "life, living, the daily life of a citizen."
+      }
+    ]
+  },
+  {
+    "headword": "pon/ria",
+    "copticWord": "ⲡⲟⲛ/ⲣⲓⲁ",
+    "englishTransliteration": "pon/ria",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Bad state or condition",
+    "definition": "wickedness, vice, knavery; baseness, cowardice;",
+    "senses": [
+      {
+        "label": "pon/roc",
+        "partOfSpeech": "m",
+        "gloss": "Worthless, knavish, wicked, malicious, base , coward, adulterer",
+        "definition": "Worthless, knavish, wicked, malicious, base , coward, adulterer"
+      }
+    ]
+  },
+  {
+    "headword": "porneia",
+    "copticWord": "ⲡⲟⲣⲛⲉⲓⲁ",
+    "englishTransliteration": "pornia",
+    "variants": [
+      {
+        "word": "pornia",
+        "copticWord": "ⲡⲟⲣⲛⲓⲁ",
+        "englishTransliteration": "pornia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Prostitution",
+    "definition": "fornication, unchastity; pornoc: m. Fornicator, sodomite; erporneuin: vb. To fornicate."
+  },
+  {
+    "headword": "pornia v. porneia - fornication. ponobockoc",
+    "copticWord": "ⲡⲟⲣⲛⲓⲁ ⲫ. ⲡⲟⲣⲛⲉⲓⲁ - Ϥⲟⲣⲛⲓⲥⲁⲧⲓⲟⲛ. ⲡⲟⲛⲟⲃⲟⲥⲕⲟⲥ",
+    "englishTransliteration": "pornia f. pornia - Fornisation. ponovoskos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Brothel keeper. pornoc v. porneia - Fornicator",
+    "definition": "Brothel keeper. pornoc v. porneia - Fornicator"
+  },
+  {
+    "headword": "pot/rion",
+    "copticWord": "ⲡⲟⲧ/ⲣⲓⲟⲛ",
+    "englishTransliteration": "pot/rion",
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Drinking cup",
+    "definition": "jar; receptacle."
+  },
+  {
+    "headword": "pouni",
+    "copticWord": "ⲡⲟⲩⲛⲓ",
+    "englishTransliteration": "pouni",
+    "reference": "263b",
+    "partOfSpeech": "f",
+    "gloss": "Anus",
+    "definition": "Anus"
+  }
+]

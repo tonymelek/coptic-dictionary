@@ -1,0 +1,432 @@
+[
+  {
+    "headword": "agiacmoc",
+    "copticWord": "ⲁⲅⲓⲁⲥⲙⲟⲥ",
+    "englishTransliteration": "agiasmos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Consecration sanctification, holiness",
+    "definition": "Consecration sanctification, holiness"
+  },
+  {
+    "headword": "agioc",
+    "copticWord": "ⲁⲅⲓⲟⲥ",
+    "englishTransliteration": "agios",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      },
+      {
+        "type": "f.",
+        "word": "-a",
+        "copticWord": "-ⲁ",
+        "englishTransliteration": "-a"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Saint",
+    "definition": "adj. sacred, holy."
+  },
+  {
+    "headword": "agiocun/",
+    "copticWord": "ⲁⲅⲓⲟⲥⲩⲛ/",
+    "englishTransliteration": "agiosyn/",
+    "variants": [
+      {
+        "word": "-ot/c",
+        "copticWord": "-ⲟⲧ/ⲥ",
+        "englishTransliteration": "-ot/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Holiness, purity",
+    "definition": "Holiness, purity"
+  },
+  {
+    "headword": "agm/",
+    "copticWord": "ⲁⲅⲙ/",
+    "englishTransliteration": "agm/",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Eruption (on the face), acne",
+    "definition": "Eruption (on the face), acne"
+  },
+  {
+    "headword": "agnia",
+    "copticWord": "ⲁⲅⲛⲓⲁ",
+    "englishTransliteration": "agnia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Purity, chastity, celibacy",
+    "definition": "Purity, chastity, celibacy"
+  },
+  {
+    "headword": "agnoc",
+    "copticWord": "ⲁⲅⲛⲟⲥ",
+    "englishTransliteration": "agnos",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "-n/",
+        "copticWord": "-ⲛ/",
+        "englishTransliteration": "-n/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Pure, upright, chaste",
+    "definition": "Pure, upright, chaste"
+  },
+  {
+    "headword": "agoreoc",
+    "copticWord": "ⲁⲅⲟⲣⲉⲟⲥ",
+    "englishTransliteration": "agoreos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Lawyer, advocate",
+    "definition": "f. court."
+  },
+  {
+    "headword": "agrammatoc",
+    "copticWord": "ⲁⲅⲣⲁⲙⲙⲁⲧⲟⲥ",
+    "englishTransliteration": "agrammatos",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Illiterate",
+    "definition": "n. uneducated or unlearned person."
+  },
+  {
+    "headword": "agrioc",
+    "copticWord": "ⲁⲅⲣⲓⲟⲥ",
+    "englishTransliteration": "agrios",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      },
+      {
+        "type": "f.",
+        "word": "-ia",
+        "copticWord": "-ⲓⲁ",
+        "englishTransliteration": "-ia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Wild, fierce, savage, vehement, harsh",
+    "definition": "agriolakonon: m. Wild gourd."
+  },
+  {
+    "headword": "agwn",
+    "copticWord": "ⲁⲅⲱⲛ",
+    "englishTransliteration": "agōn",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Agony, struggle, trial, battle",
+    "definition": "Agony, struggle, trial, battle",
+    "senses": [
+      {
+        "label": "eragwnizecye",
+        "partOfSpeech": "vb",
+        "gloss": "To agonize, fight, struggle",
+        "definition": "To agonize, fight, struggle"
+      }
+    ]
+  },
+  {
+    "headword": "agwnict/c",
+    "copticWord": "ⲁⲅⲱⲛⲓⲥⲧ/ⲥ",
+    "englishTransliteration": "agōnist/s",
+    "variants": [
+      {
+        "word": "agwniz/t/c",
+        "copticWord": "ⲁⲅⲱⲛⲓⲍ/ⲧ/ⲥ",
+        "englishTransliteration": "agōniz/t/s"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "agwnoyet/c",
+    "copticWord": "ⲁⲅⲱⲛⲟⲏⲉⲧ/ⲥ",
+    "englishTransliteration": "agōnoiet/s",
+    "variants": [
+      {
+        "word": "agwn/yet/c",
+        "copticWord": "ⲁⲅⲱⲛ/ⲏⲉⲧ/ⲥ",
+        "englishTransliteration": "agōn/iet/s"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "agwra",
+    "copticWord": "ⲁⲅⲱⲣⲁ",
+    "englishTransliteration": "agōra",
+    "variants": [
+      {
+        "word": "agora",
+        "copticWord": "ⲁⲅⲟⲣⲁ",
+        "englishTransliteration": "agora"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Marketplace, place of commerce",
+    "definition": "Marketplace, place of commerce",
+    "senses": [
+      {
+        "label": "agwreuc",
+        "partOfSpeech": "m",
+        "gloss": "Vendor",
+        "definition": "Vendor"
+      }
+    ]
+  },
+  {
+    "headword": "adamac",
+    "copticWord": "ⲁⲇⲁⲙⲁⲥ",
+    "englishTransliteration": "adamas",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Diamond",
+    "definition": "Diamond"
+  },
+  {
+    "headword": "adikoc",
+    "copticWord": "ⲁⲇⲓⲕⲟⲥ",
+    "englishTransliteration": "adikos",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Unrighteous, unjust",
+    "definition": "Unrighteous, unjust"
+  },
+  {
+    "headword": "adikia",
+    "copticWord": "ⲁⲇⲓⲕⲓⲁ",
+    "englishTransliteration": "adikia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Wrong offence, treason, injustice",
+    "definition": "Wrong offence, treason, injustice"
+  },
+  {
+    "headword": "aetoc",
+    "copticWord": "ⲁⲉⲧⲟⲥ",
+    "englishTransliteration": "aetos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Eagle",
+    "definition": "Eagle"
+  },
+  {
+    "headword": "a/r",
+    "copticWord": "ⲁ/ⲣ",
+    "englishTransliteration": "a/r",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Air, atmosphere",
+    "definition": "Air, atmosphere"
+  },
+  {
+    "headword": "ayanatoc",
+    "copticWord": "ⲁⲏⲁⲛⲁⲧⲟⲥ",
+    "englishTransliteration": "aianatos",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "everlasting, immortal",
+    "definition": "everlasting, immortal"
+  },
+  {
+    "headword": "ayetin",
+    "copticWord": "ⲁⲏⲉⲧⲓⲛ",
+    "englishTransliteration": "aietin",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "(w/ er-) vb. To set aside, disregard",
+    "definition": "(w/ er-) vb. To set aside, disregard"
+  },
+  {
+    "headword": "ay/neoc",
+    "copticWord": "ⲁⲏ/ⲛⲉⲟⲥ",
+    "englishTransliteration": "ai/neos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Athenian",
+    "definition": "Athenian"
+  },
+  {
+    "headword": "ayl/cic",
+    "copticWord": "ⲁⲏⲗ/ⲥⲓⲥ",
+    "englishTransliteration": "ail/sis",
+    "variants": [
+      {
+        "word": "aylucic",
+        "copticWord": "ⲁⲏⲗⲩⲥⲓⲥ",
+        "englishTransliteration": "ailysis"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Conflict, combat, struggle, contest",
+    "definition": "Conflict, combat, struggle, contest"
+  },
+  {
+    "headword": "ayl/t/c",
+    "copticWord": "ⲁⲏⲗ/ⲧ/ⲥ",
+    "englishTransliteration": "ail/t/s",
+    "variants": [
+      {
+        "word": "aylit/c",
+        "copticWord": "ⲁⲏⲗⲓⲧ/ⲥ",
+        "englishTransliteration": "ailit/s"
+      },
+      {
+        "word": "aylut/c",
+        "copticWord": "ⲁⲏⲗⲩⲧ/ⲥ",
+        "englishTransliteration": "ailyt/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "One who struggles, athelete, strong person",
+    "definition": "One who struggles, athelete, strong person"
+  },
+  {
+    "headword": "aylit/c = ayl/t/c - Strong person. aylon",
+    "copticWord": "ⲁⲏⲗⲓⲧ/ⲥ = ⲁⲏⲗ/ⲧ/ⲥ - Ϣⲧⲣⲟⲛⲅ ⲡⲉⲣϣⲟⲛ. ⲁⲏⲗⲟⲛ",
+    "englishTransliteration": "ailit/s = ail/t/s - Shtrong pershon. ailon",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "aylovoroc",
+    "copticWord": "ⲁⲏⲗⲟⲫⲟⲣⲟⲥ",
+    "englishTransliteration": "ailoforos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Endurer of struugle. aylut/c = ayl/t/c - Strong person",
+    "definition": "Endurer of struugle. aylut/c = ayl/t/c - Strong person"
+  },
+  {
+    "headword": "ayrioc",
+    "copticWord": "ⲁⲏⲣⲓⲟⲥ",
+    "englishTransliteration": "airios",
+    "reference": "Gk?",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Thou al-qaada, the 11th month of the Arabic lunar calendar",
+    "definition": "Thou al-qaada, the 11th month of the Arabic lunar calendar"
+  },
+  {
+    "headword": "aywr",
+    "copticWord": "ⲁⲏⲱⲣ",
+    "englishTransliteration": "aiōr",
+    "reference": "728a",
+    "partOfSpeech": "n",
+    "gloss": "Hatur, the 3rd month of the Coptic calendar",
+    "definition": "Hatur, the 3rd month of the Coptic calendar"
+  },
+  {
+    "headword": "aiai",
+    "copticWord": "ⲁⲓⲁⲓ",
+    "englishTransliteration": "aiai",
+    "variants": [
+      {
+        "word": "oi",
+        "note": "Q",
+        "copticWord": "ⲟⲓ",
+        "englishTransliteration": "oi"
+      }
+    ],
+    "reference": "1b",
+    "gloss": "vi. To increase, advance in age",
+    "definition": "(Q) great, honored;",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Increase, growth",
+        "definition": "Increase, growth"
+      }
+    ]
+  },
+  {
+    "headword": "aiguptia v. aiguptioc - Egyptian. aiguptiazecye",
+    "copticWord": "ⲁⲓⲅⲩⲡⲧⲓⲁ ⲫ. ⲁⲓⲅⲩⲡⲧⲓⲟⲥ - Ⲉⲅⲏⲡⲧⲓⲁⲛ. ⲁⲓⲅⲩⲡⲧⲓⲁⲍⲉⲥⲏⲉ",
+    "englishTransliteration": "aigyptia f. aigyptios - Egiptian. aigyptiazesie",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "(w/ er-) vb. To be like an Egyptian, to follow the Egyptians, to speak like an Egyptian",
+    "definition": "(w/ er-) vb. To be like an Egyptian, to follow the Egyptians, to speak like an Egyptian"
+  },
+  {
+    "headword": "aiguptioc",
+    "copticWord": "ⲁⲓⲅⲩⲡⲧⲓⲟⲥ",
+    "englishTransliteration": "aigyptios",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "-ia",
+        "copticWord": "-ⲓⲁ",
+        "englishTransliteration": "-ia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Egyptian",
+    "definition": "aiguptogen/c: of Egyptian race; aiguptoc: m. Egypt, the Nile. aiguptogen/c v. aiguptioc - Of"
+  },
+  {
+    "headword": "Egyptian race. aiguptoc v. aiguptioc - Egypt. aik",
+    "copticWord": "Ⲉⲅⲏⲡⲧⲓⲁⲛ ⲣⲁⲥⲉ. ⲁⲓⲅⲩⲡⲧⲟⲥ ⲫ. ⲁⲓⲅⲩⲡⲧⲓⲟⲥ - Ⲉⲅⲏⲡⲧ. ⲁⲓⲕ",
+    "englishTransliteration": "Egiptian rase. aigyptos f. aigyptios - Egipt. aik",
+    "reference": "3a",
+    "partOfSpeech": "m",
+    "gloss": "Consecration of a place",
+    "definition": "Consecration of a place",
+    "senses": [
+      {
+        "label": "eraik",
+        "gloss": "v. To consecrate",
+        "definition": "v. To consecrate"
+      },
+      {
+        "label": "[iaik",
+        "gloss": "v. To consecrate",
+        "definition": "v. To consecrate"
+      }
+    ]
+  }
+]

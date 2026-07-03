@@ -1,0 +1,426 @@
+[
+  {
+    "headword": "aligwn",
+    "copticWord": "ⲁⲗⲓⲅⲱⲛ",
+    "englishTransliteration": "aligōn",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A kind of candy or sweets",
+    "definition": "A kind of candy or sweets"
+  },
+  {
+    "headword": "alil",
+    "copticWord": "ⲁⲗⲓⲗ",
+    "englishTransliteration": "alil",
+    "variants": [
+      {
+        "word": "alili",
+        "copticWord": "ⲁⲗⲓⲗⲓ",
+        "englishTransliteration": "alili"
+      }
+    ],
+    "reference": "6a",
+    "partOfSpeech": "m",
+    "gloss": "Field mouse",
+    "definition": "Field mouse"
+  },
+  {
+    "headword": "aliji",
+    "copticWord": "ⲁⲗⲓϫⲓ",
+    "englishTransliteration": "aleegi",
+    "reference": "6b",
+    "partOfSpeech": "m",
+    "gloss": "Fuller's earth",
+    "definition": "Fuller's earth"
+  },
+  {
+    "headword": "alke",
+    "copticWord": "ⲁⲗⲕⲉ",
+    "englishTransliteration": "alke",
+    "variants": [
+      {
+        "word": "alk/",
+        "copticWord": "ⲁⲗⲕ/",
+        "englishTransliteration": "alk/"
+      }
+    ],
+    "reference": "5b",
+    "partOfSpeech": "m",
+    "gloss": "Last day of the month",
+    "definition": "Last day of the month"
+  },
+  {
+    "headword": "alkoproc",
+    "copticWord": "ⲁⲗⲕⲟⲡⲣⲟⲥ",
+    "englishTransliteration": "alkopros",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A brittle metal used in making red ink",
+    "definition": "A brittle metal used in making red ink"
+  },
+  {
+    "headword": "alkou",
+    "copticWord": "ⲁⲗⲕⲟⲩ",
+    "englishTransliteration": "alkou",
+    "reference": "5b",
+    "partOfSpeech": "f",
+    "gloss": "Flask",
+    "definition": "Flask"
+  },
+  {
+    "headword": "alla",
+    "copticWord": "ⲁⲗⲗⲁ",
+    "englishTransliteration": "alla",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "conj. But",
+    "definition": "conj. But",
+    "senses": [
+      {
+        "label": "allakai",
+        "gloss": "But also",
+        "definition": "But also"
+      }
+    ]
+  },
+  {
+    "headword": "allenoc",
+    "copticWord": "ⲁⲗⲗⲉⲛⲟⲥ",
+    "englishTransliteration": "allenos",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A certain kind of trees",
+    "definition": "A certain kind of trees"
+  },
+  {
+    "headword": "all/goria",
+    "copticWord": "ⲁⲗⲗ/ⲅⲟⲣⲓⲁ",
+    "englishTransliteration": "all/goria",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Allegory",
+    "definition": "Allegory"
+  },
+  {
+    "headword": "all/louia",
+    "copticWord": "ⲁⲗⲗ/ⲗⲟⲩⲓⲁ",
+    "englishTransliteration": "all/louia",
+    "gloss": "(heb)",
+    "definition": "Hallelujah, praise God."
+  },
+  {
+    "headword": "allogen/c",
+    "copticWord": "ⲁⲗⲗⲟⲅⲉⲛ/ⲥ",
+    "englishTransliteration": "allogen/s",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Stranger, of another race",
+    "definition": "Stranger, of another race"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "allo/: (6a)",
+    "definition": "m. Salamandar; an eastern bird."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "allo/: (Gk?)",
+    "definition": "m. A plant."
+  },
+  {
+    "headword": "allou",
+    "copticWord": "ⲁⲗⲗⲟⲩ",
+    "englishTransliteration": "allou",
+    "reference": "5a",
+    "partOfSpeech": "f",
+    "gloss": "Eye's pupil",
+    "definition": "Eye's pupil"
+  },
+  {
+    "headword": "allotrion",
+    "copticWord": "ⲁⲗⲗⲟⲧⲣⲓⲟⲛ",
+    "englishTransliteration": "allotrion",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "allovuloc",
+    "copticWord": "ⲁⲗⲗⲟⲫⲩⲗⲟⲥ",
+    "englishTransliteration": "allofylos",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Of another tribe, foreign, strange",
+    "definition": "of a different kind."
+  },
+  {
+    "headword": "allwki",
+    "copticWord": "ⲁⲗⲗⲱⲕⲓ",
+    "englishTransliteration": "allōki",
+    "variants": [
+      {
+        "word": "-wk/",
+        "copticWord": "-ⲱⲕ/",
+        "englishTransliteration": "-ōk/"
+      },
+      {
+        "word": "-oki",
+        "copticWord": "-ⲟⲕⲓ",
+        "englishTransliteration": "-oki"
+      }
+    ],
+    "reference": "6a",
+    "partOfSpeech": "m",
+    "gloss": "Banana",
+    "definition": "Banana"
+  },
+  {
+    "headword": "alogoc",
+    "copticWord": "ⲁⲗⲟⲅⲟⲥ",
+    "englishTransliteration": "alogos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Speechless, unutterable, irrational, absurd",
+    "definition": "Speechless, unutterable, irrational, absurd"
+  },
+  {
+    "headword": "alo/",
+    "copticWord": "ⲁⲗⲟ/",
+    "englishTransliteration": "alo/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "The aloe",
+    "definition": "The aloe"
+  },
+  {
+    "headword": "alok",
+    "copticWord": "ⲁⲗⲟⲕ",
+    "englishTransliteration": "alok",
+    "reference": "5b",
+    "partOfSpeech": "m",
+    "gloss": "Corner, angle",
+    "definition": "Corner, angle"
+  },
+  {
+    "headword": "aloli",
+    "copticWord": "ⲁⲗⲟⲗⲓ",
+    "englishTransliteration": "aloli",
+    "variants": [
+      {
+        "word": "al",
+        "copticWord": "ⲁⲗ",
+        "englishTransliteration": "al"
+      },
+      {
+        "word": "el",
+        "copticWord": "ⲉⲗ",
+        "englishTransliteration": "el"
+      },
+      {
+        "word": "leli",
+        "copticWord": "ⲗⲉⲗⲓ",
+        "englishTransliteration": "leli"
+      }
+    ],
+    "reference": "54b",
+    "partOfSpeech": "m",
+    "gloss": "& sg as pl. Grape, vine",
+    "definition": "& sg as pl. Grape, vine",
+    "senses": [
+      {
+        "label": "alswou",
+        "partOfSpeech": "m",
+        "gloss": "Raisen",
+        "definition": "Raisen"
+      },
+      {
+        "label": "bw naloli",
+        "partOfSpeech": "f",
+        "gloss": "Vine",
+        "definition": "Vine"
+      },
+      {
+        "label": "lele",
+        "partOfSpeech": "m",
+        "gloss": "Bruise",
+        "definition": "Bruise"
+      },
+      {
+        "label": "ma naloli",
+        "partOfSpeech": "m",
+        "gloss": "Vineyard",
+        "definition": "Vineyard"
+      }
+    ]
+  },
+  {
+    "headword": "aloj",
+    "copticWord": "ⲁⲗⲟϫ",
+    "englishTransliteration": "aloj",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "alwj",
+        "copticWord": "ⲁⲗⲱϫ",
+        "englishTransliteration": "alōj"
+      }
+    ],
+    "reference": "7a",
+    "partOfSpeech": "m",
+    "gloss": "Arms (pl)",
+    "definition": "knees (pl); shoulder (pl); thigh."
+  },
+  {
+    "headword": "alou",
+    "copticWord": "ⲁⲗⲟⲩ",
+    "englishTransliteration": "alou",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "alwoui",
+        "copticWord": "ⲁⲗⲱⲟⲩⲓ",
+        "englishTransliteration": "alōoui"
+      }
+    ],
+    "reference": "5a",
+    "partOfSpeech": "mf",
+    "gloss": "Youth, boy, girl, maiden, servant",
+    "definition": "Youth, boy, girl, maiden, servant",
+    "senses": [
+      {
+        "label": "metalou",
+        "partOfSpeech": "f",
+        "gloss": "Time of youth, youthfulness",
+        "definition": "metrefqatebalou: m. Child-slaying;"
+      },
+      {
+        "label": "eralou",
+        "partOfSpeech": "vb",
+        "gloss": "To be young",
+        "definition": "To be young"
+      }
+    ]
+  },
+  {
+    "headword": "aloubeh",
+    "copticWord": "ⲁⲗⲟⲩⲃⲉϩ",
+    "englishTransliteration": "alouveh",
+    "reference": "3b",
+    "partOfSpeech": "n",
+    "gloss": "A white shining spot",
+    "definition": "A white shining spot"
+  },
+  {
+    "headword": "alva",
+    "copticWord": "ⲁⲗⲫⲁ",
+    "englishTransliteration": "alfa",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "1st letter of the alphabet",
+    "definition": "alvab/toc, -on: m. The alphabet; alvab/tarion: m. Pronunciation book, elementary reading book."
+  },
+  {
+    "headword": "alwm",
+    "copticWord": "ⲁⲗⲱⲙ",
+    "englishTransliteration": "alōm",
+    "reference": "670a",
+    "partOfSpeech": "m",
+    "gloss": "Cheese",
+    "definition": "Cheese"
+  },
+  {
+    "headword": "alwou",
+    "copticWord": "ⲁⲗⲱⲟⲩ",
+    "englishTransliteration": "alōou",
+    "variants": [
+      {
+        "word": "-oui",
+        "copticWord": "-ⲟⲩⲓ",
+        "englishTransliteration": "-oui"
+      }
+    ],
+    "reference": "6b",
+    "gloss": "pl. Bunch (of grapes)",
+    "definition": "pl. Bunch (of grapes)"
+  },
+  {
+    "headword": "alaji",
+    "copticWord": "ⲁⲗⲁϫⲓ",
+    "englishTransliteration": "alaji",
+    "reference": "6b",
+    "gloss": "pl. Whales",
+    "definition": "pl. Whales"
+  },
+  {
+    "headword": "amal/j",
+    "copticWord": "ⲁⲙⲁⲗ/ϫ",
+    "englishTransliteration": "amal/j",
+    "reference": "7b",
+    "gloss": "vi. Embrace",
+    "definition": "vi. Embrace",
+    "senses": [
+      {
+        "label": "jineramal/j",
+        "partOfSpeech": "m",
+        "gloss": "Act of embracing",
+        "definition": "Act of embracing"
+      }
+    ]
+  },
+  {
+    "headword": "amahi",
+    "copticWord": "ⲁⲙⲁϩⲓ",
+    "englishTransliteration": "amahi",
+    "reference": "9a",
+    "gloss": "vi. To prevail, rule, be in possession, lay hold on, restrain",
+    "definition": "vt. To grasp, embrace, possess, restrict, detain;",
+    "senses": [
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To rule have power over",
+        "definition": "To rule have power over"
+      },
+      {
+        "label": "nem",
+        "partOfSpeech": "vb",
+        "gloss": "To hold with, support",
+        "definition": "To hold with, support"
+      },
+      {
+        "label": "hijen",
+        "partOfSpeech": "vb",
+        "gloss": "To hold back, detain",
+        "definition": "To hold back, detain"
+      }
+    ]
+  }
+]

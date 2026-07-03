@@ -1,0 +1,61 @@
+[
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "partOfSpeech": "vb",
+    "gloss": "To fight for, fight bravely",
+    "definition": "fight against, attack;"
+  },
+  {
+    "headword": "ejen",
+    "copticWord": "ⲉϫⲉⲛ",
+    "englishTransliteration": "ejen",
+    "partOfSpeech": "vb",
+    "gloss": "To fight for, on behalf of, strike upon",
+    "definition": "To fight for, on behalf of, strike upon"
+  },
+  {
+    "headword": "ehr/i ejen",
+    "copticWord": "ⲉϩⲣ/ⲓ ⲉϫⲉⲛ",
+    "englishTransliteration": "ehr/i ejen",
+    "partOfSpeech": "vb",
+    "gloss": "to fight for",
+    "definition": "--- nem-: vb. To fight with, against;"
+  },
+  {
+    "headword": "hijen",
+    "copticWord": "ϩⲓϫⲉⲛ",
+    "englishTransliteration": "heegen",
+    "partOfSpeech": "vb",
+    "gloss": "To fight on behalf of",
+    "definition": "To fight on behalf of"
+  },
+  {
+    "headword": "ebol",
+    "copticWord": "ⲉⲃⲟⲗ",
+    "englishTransliteration": "evol",
+    "partOfSpeech": "vb",
+    "gloss": "To strike",
+    "definition": "To strike",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Fight, quarrel",
+        "definition": "Fight, quarrel"
+      },
+      {
+        "label": "atmisi",
+        "partOfSpeech": "adj",
+        "gloss": "Not attacked, unhurt",
+        "definition": "refmisi: m. Fighter;"
+      },
+      {
+        "label": "errefmisi",
+        "partOfSpeech": "vb",
+        "gloss": "To be quarrelsome, hostile",
+        "definition": "To be quarrelsome, hostile"
+      }
+    ]
+  }
+]

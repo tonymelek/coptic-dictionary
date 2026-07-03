@@ -1,0 +1,275 @@
+[
+  {
+    "headword": "hra",
+    "copticWord": "ϩⲣⲁ",
+    "englishTransliteration": "hra",
+    "variants": [
+      {
+        "word": "hrw=",
+        "copticWord": "ϩⲣⲱ=",
+        "englishTransliteration": "hrō="
+      }
+    ],
+    "reference": "698a",
+    "partOfSpeech": "vb",
+    "gloss": "It is fitting",
+    "definition": "It is fitting"
+  },
+  {
+    "headword": "href",
+    "copticWord": "ϩⲣⲉϤ",
+    "englishTransliteration": "hreF",
+    "reference": "702a",
+    "partOfSpeech": "m",
+    "gloss": "Chisel",
+    "definition": "Chisel"
+  },
+  {
+    "headword": "hr/i",
+    "copticWord": "ϩⲣ/ⲓ",
+    "englishTransliteration": "hr/i",
+    "variants": [
+      {
+        "word": "hre",
+        "copticWord": "ϩⲣⲉ",
+        "englishTransliteration": "hre"
+      }
+    ],
+    "reference": "698a",
+    "partOfSpeech": "m",
+    "gloss": "Upper part",
+    "definition": "Upper part",
+    "senses": [
+      {
+        "label": "ehr/i",
+        "gloss": "prep. To, above, upward",
+        "definition": "prep. To, above, upward"
+      },
+      {
+        "partOfSpeech": "n",
+        "gloss": "Person above, superior, magnate",
+        "definition": "ha: prep. Up to; qen: prep. Up from;"
+      },
+      {
+        "label": "nhr/i",
+        "partOfSpeech": "adv",
+        "gloss": "Upward, above",
+        "definition": "Upward, above"
+      },
+      {
+        "label": "hi",
+        "partOfSpeech": "adv",
+        "gloss": "(w/emphasis) on, in",
+        "definition": "saehr/i: adv. Upward; e-: adv. Up to."
+      }
+    ]
+  },
+  {
+    "headword": "hr/ri",
+    "copticWord": "ϩⲣ/ⲣⲓ",
+    "englishTransliteration": "hr/ri",
+    "variants": [
+      {
+        "word": "ehr/ri",
+        "copticWord": "ⲉϩⲣ/ⲣⲓ",
+        "englishTransliteration": "ehr/ri"
+      }
+    ],
+    "reference": "704a",
+    "partOfSpeech": "f",
+    "gloss": "Flower",
+    "definition": "Flower"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "hrim: (703a)",
+    "definition": "m. Pelican;",
+    "senses": [
+      {
+        "label": "qrim",
+        "gloss": "Bird's claw",
+        "definition": "Bird's claw"
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "hrim: (703b)",
+    "definition": "m. a plant (artemisia)."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "hros, ehros, (Q) hors: (706a)",
+    "definition": "vi. To be heavy, slow, difficult; vt. To make heavy;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To be difficult for, beyond",
+        "definition": "To be difficult for, beyond"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To be difficult upon",
+        "definition": "To be difficult upon"
+      },
+      {
+        "label": "n",
+        "partOfSpeech": "vb",
+        "gloss": "To be difficult with, in",
+        "definition": "--- qen: vb. To be difficult in; ---: m. Weight, burden;"
+      }
+    ]
+  },
+  {
+    "headword": "hr/si",
+    "copticWord": "ϩⲣ/ϣⲓ",
+    "englishTransliteration": "hr/shi",
+    "variants": [
+      {
+        "word": "ehr/si",
+        "copticWord": "ⲉϩⲣ/ϣⲓ",
+        "englishTransliteration": "ehr/shi"
+      },
+      {
+        "word": "hresi",
+        "copticWord": "ϩⲣⲉϣⲓ",
+        "englishTransliteration": "hreshi"
+      }
+    ],
+    "partOfSpeech": "f",
+    "gloss": "Weight. (2)hros, (Q) hors: (530a)",
+    "definition": "vi. To become cold; ---: m. Cold"
+  },
+  {
+    "headword": "hroub v. hfour - Young fish. hrour",
+    "copticWord": "ϩⲣⲟⲩⲃ ⲫ. ϩϤⲟⲩⲣ - Ⲏⲟⲩⲛⲅ Ϥⲓϣϩ. ϩⲣⲟⲩⲣ",
+    "englishTransliteration": "hrouv f. hFour - Ioung Fishh. hrour",
+    "reference": "705b",
+    "gloss": "vi. To be quiet, cease. hrw, ehrw: (701b)",
+    "definition": "f. Oven, furnace. hrw= v. hra- - It is fitting. hrwt, ehrwt: (704b); f. Wine press. htop: (725b); m. Fall, destruction. hou- la v. la - To slander. houa] v. houit - First ones."
+  },
+  {
+    "headword": "hou/ou",
+    "copticWord": "ϩⲟⲩ/ⲟⲩ",
+    "englishTransliteration": "hou/ou",
+    "reference": "739b",
+    "gloss": "Q. prob. = ou/ou houit, f. houi], pl. houa]: (738a)",
+    "definition": "m. First; f. Beginning, first;"
+  },
+  {
+    "headword": "er",
+    "copticWord": "ⲉⲣ",
+    "englishTransliteration": "er",
+    "variants": [
+      {
+        "word": "oi nhouit",
+        "copticWord": "ⲟⲓ ⲛϩⲟⲩⲓⲧ",
+        "englishTransliteration": "oi nhouit"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To be first. houi] v. houit - First one",
+    "definition": "To be first. houi] v. houit - First one"
+  },
+  {
+    "headword": "hum/ v. hm/ - Pelican. houo",
+    "copticWord": "ϩⲩⲙ/ ⲫ. ϩⲙ/ - Ⲡⲉⲗⲓⲥⲁⲛ. ϩⲟⲩⲟ",
+    "englishTransliteration": "hym/ f. hm/ - Pelisan. houo",
+    "variants": [
+      {
+        "word": "ouho",
+        "copticWord": "ⲟⲩϩⲟ",
+        "englishTransliteration": "ouho"
+      }
+    ],
+    "reference": "735a",
+    "partOfSpeech": "m",
+    "gloss": "Greater part, greatness",
+    "definition": "adj. Greater, more;",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "Beyond, more than",
+        "definition": "nhouo: adv. Greatly, very, more; methouo: f. Abundance, superfluity; erhouo: vb. To be, have more; exceed;"
+      },
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To be, have more than",
+        "definition": "---: vb. (+obj. n. or vb. immediately following) To be the more, do greatly."
+      }
+    ]
+  },
+  {
+    "headword": "hourw=",
+    "copticWord": "ϩⲟⲩⲣⲱ=",
+    "englishTransliteration": "hourō=",
+    "reference": "737b",
+    "gloss": "vt. To deprive",
+    "definition": "vt. To deprive"
+  },
+  {
+    "headword": "hourwou (Q) v. heri - To be ceased. houf",
+    "copticWord": "ϩⲟⲩⲣⲱⲟⲩ (Ϧ) ⲫ. ϩⲉⲣⲓ - Ⲧⲟ ⲃⲉ ⲥⲉⲁϣⲉⲇ. ϩⲟⲩϤ",
+    "englishTransliteration": "hourōou (Kh) f. heri - To ve seashed. houF",
+    "reference": "741a",
+    "partOfSpeech": "m",
+    "gloss": "Vetch, pulse",
+    "definition": "Vetch, pulse"
+  },
+  {
+    "headword": "hw",
+    "copticWord": "ϩⲱ",
+    "englishTransliteration": "hō",
+    "reference": "651a",
+    "partOfSpeech": "vb",
+    "gloss": "mostly impers., To suffice, be enough",
+    "definition": "mostly impers., To suffice, be enough",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To be satisfied with",
+        "definition": "To be satisfied with"
+      }
+    ]
+  },
+  {
+    "headword": "hw=",
+    "copticWord": "ϩⲱ=",
+    "englishTransliteration": "hō=",
+    "reference": "651b",
+    "gloss": "Pron. of emphasis or contrast. Self, also, for (+pron.) part",
+    "definition": "But, on the other hand."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "hwb: (652b)",
+    "definition": "vt. To send; remnhwb: m. Man sent, messenger."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "hwb, heb-, pl. hb/oui: (653a)",
+    "definition": "m. Thing, work, matter, event; mmon hwb: There is not a matter, is no business; hwb njij: m. Handiwork; erhwb: vb. To do work;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To do work at, on",
+        "definition": "--- ha: vb. To do work for;"
+      }
+    ]
+  }
+]

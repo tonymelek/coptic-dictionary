@@ -1,0 +1,221 @@
+[
+  {
+    "headword": "noutf",
+    "copticWord": "ⲛⲟⲩⲧϤ",
+    "englishTransliteration": "noutF",
+    "variants": [
+      {
+        "word": "nouft",
+        "copticWord": "ⲛⲟⲩϤⲧ",
+        "englishTransliteration": "nouFt"
+      },
+      {
+        "word": "netf",
+        "copticWord": "ⲛⲉⲧϤ",
+        "englishTransliteration": "netF"
+      },
+      {
+        "word": "netb",
+        "copticWord": "ⲛⲉⲧⲃ",
+        "englishTransliteration": "netv"
+      },
+      {
+        "word": "netft",
+        "copticWord": "ⲛⲉⲧϤⲧ",
+        "englishTransliteration": "netFt"
+      },
+      {
+        "word": "noft=",
+        "copticWord": "ⲛⲟϤⲧ=",
+        "englishTransliteration": "noFt="
+      }
+    ],
+    "reference": "232a",
+    "gloss": "vt. To loosen, dis-solve, settle, make terms for",
+    "definition": "vi. to be relaxed, released; ---: n. Relaxation; jinneft rw=: n. Act of smiling."
+  },
+  {
+    "headword": "nousp",
+    "copticWord": "ⲛⲟⲩϣⲡ",
+    "englishTransliteration": "noushp",
+    "variants": [
+      {
+        "word": "nesp",
+        "copticWord": "ⲛⲉϣⲡ",
+        "englishTransliteration": "neshp"
+      },
+      {
+        "word": "nosp=",
+        "copticWord": "ⲛⲟϣⲡ=",
+        "englishTransliteration": "noshp="
+      },
+      {
+        "word": "(Q) nosp",
+        "copticWord": "(Ϧ) ⲛⲟϣⲡ",
+        "englishTransliteration": "(Kh) noshp"
+      },
+      {
+        "word": "p.c. nasp",
+        "copticWord": "ⲡ.ⲥ. ⲛⲁϣⲡ",
+        "englishTransliteration": "p.s. nashp"
+      }
+    ],
+    "reference": "236a",
+    "gloss": "vt. To blow (of wind)",
+    "definition": "agitate, frighten, overawe; vi. be frightened;",
+    "senses": [
+      {
+        "label": "ebol ha",
+        "partOfSpeech": "vb",
+        "gloss": "To scare from, off",
+        "definition": "To scare from, off"
+      },
+      {
+        "label": "qa",
+        "partOfSpeech": "vb",
+        "gloss": "To be scared away from",
+        "definition": "To be scared away from"
+      },
+      {
+        "label": "qen",
+        "partOfSpeech": "vb",
+        "gloss": "to awake from",
+        "definition": "to awake from"
+      },
+      {
+        "label": "ebol qen",
+        "partOfSpeech": "vb",
+        "gloss": "to be scared from",
+        "definition": "to be scared from"
+      },
+      {
+        "label": "qajen",
+        "partOfSpeech": "vb",
+        "gloss": "To be scared by, at",
+        "definition": "--- ebol: vi. To be scared away; tr. scare away;"
+      },
+      {
+        "label": "evahou",
+        "gloss": "vi. To be scared back",
+        "definition": "m. fight;"
+      },
+      {
+        "label": "nasp/ri= nasp p/ri",
+        "partOfSpeech": "m",
+        "gloss": "Scare-quail, scarecrow",
+        "definition": "Scare-quail, scarecrow"
+      }
+    ]
+  },
+  {
+    "headword": "noufi v. (Q) nofer - Good. nouft v. noutf - To loosen. nouft",
+    "copticWord": "ⲛⲟⲩϤⲓ ⲫ. (Ϧ) ⲛⲟϤⲉⲣ - Ⲅⲟⲟⲇ. ⲛⲟⲩϤⲧ ⲫ. ⲛⲟⲩⲧϤ - Ⲧⲟ ⲗⲟⲟϣⲉⲛ. ⲛⲟⲩϤⲧ",
+    "englishTransliteration": "nouFi f. (Kh) noFer - Good. nouFt f. noutF - To looshen. nouFt",
+    "reference": "240a",
+    "gloss": "vi. To swell, be distended",
+    "definition": "vi. To swell, be distended"
+  },
+  {
+    "headword": "nouh",
+    "copticWord": "ⲛⲟⲩϩ",
+    "englishTransliteration": "nouh",
+    "variants": [
+      {
+        "word": "noh",
+        "copticWord": "ⲛⲟϩ",
+        "englishTransliteration": "noh"
+      },
+      {
+        "word": "neh",
+        "copticWord": "ⲛⲉϩ",
+        "englishTransliteration": "neh"
+      },
+      {
+        "word": "nah=",
+        "copticWord": "ⲛⲁϩ=",
+        "englishTransliteration": "nah="
+      },
+      {
+        "word": "neh=",
+        "copticWord": "ⲛⲉϩ=",
+        "englishTransliteration": "neh="
+      },
+      {
+        "word": "(Q) n/h",
+        "copticWord": "(Ϧ) ⲛ/ϩ",
+        "englishTransliteration": "(Kh) n/h"
+      },
+      {
+        "word": "(Q) neh",
+        "copticWord": "(Ϧ) ⲛⲉϩ",
+        "englishTransliteration": "(Kh) neh"
+      }
+    ],
+    "reference": "241b",
+    "gloss": "vt. To shake, cast off, set apart, separate",
+    "definition": "vi. jump;",
+    "senses": [
+      {
+        "label": "ebol",
+        "gloss": "vt. To shake off, cast out, set apart, assign",
+        "definition": "vi. come apart, be loosed;"
+      },
+      {
+        "label": "ebol qen",
+        "gloss": "vt. To separate from, out of",
+        "definition": "vt. To separate from, out of"
+      },
+      {
+        "label": "nehf",
+        "partOfSpeech": "m",
+        "gloss": "What is shaken, or that wherewith is shaken",
+        "definition": "What is shaken, or that wherewith is shaken"
+      }
+    ]
+  },
+  {
+    "headword": "nouhi",
+    "copticWord": "ⲛⲟⲩϩⲓ",
+    "englishTransliteration": "nouhi",
+    "reference": "242b",
+    "partOfSpeech": "f",
+    "gloss": "Sycamore, fig-mulberry",
+    "definition": "Sycamore, fig-mulberry"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "nouj: (246b)",
+    "definition": "adj. Lying, false; adv. falsely; meynouj: f. Lie, falsity; jemeynouj: vb. To say falsehood;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To say falsehood against",
+        "definition": "To say falsehood against"
+      },
+      {
+        "label": "refjemeynouj",
+        "partOfSpeech": "m",
+        "gloss": "Liar",
+        "definition": "aymeynouj: adj. Without lie; cameynouj: n. Dealer in, maker of lies."
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "nouj, nej-, noj=, (Q) n/j: (247a)",
+    "definition": "vt. To throw, cast; --- nca-: vb. To throw after, cast upon;",
+    "senses": [
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To cast forth, discard",
+        "definition": "nouj v. nis] - Great."
+      }
+    ]
+  }
+]

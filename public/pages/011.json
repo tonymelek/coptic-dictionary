@@ -1,0 +1,410 @@
+[
+  {
+    "headword": "apay/c",
+    "copticWord": "ⲁⲡⲁⲏ/ⲥ",
+    "englishTransliteration": "apai/s",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Not suffering, without passion or feeling, apathetic",
+    "definition": "Not suffering, without passion or feeling, apathetic"
+  },
+  {
+    "headword": "apantan",
+    "copticWord": "ⲁⲡⲁⲛⲧⲁⲛ",
+    "englishTransliteration": "apantan",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "v. (w/ er-) To meet, encounter, face",
+    "definition": "v. (w/ er-) To meet, encounter, face"
+  },
+  {
+    "headword": "apant/ma",
+    "copticWord": "ⲁⲡⲁⲛⲧ/ⲙⲁ",
+    "englishTransliteration": "apant/ma",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Meeting, chance",
+    "definition": "Meeting, chance"
+  },
+  {
+    "headword": "apax",
+    "copticWord": "ⲁⲡⲁⲝ",
+    "englishTransliteration": "apaks",
+    "reference": "Gk",
+    "partOfSpeech": "adv",
+    "isGreek": true,
+    "gloss": "Once for all, once, once only",
+    "definition": "Once for all, once, once only"
+  },
+  {
+    "headword": "apax aplwc",
+    "copticWord": "ⲁⲡⲁⲝ ⲁⲡⲗⲱⲥ",
+    "englishTransliteration": "apaks aplōs",
+    "reference": "Gk",
+    "partOfSpeech": "adv",
+    "isGreek": true,
+    "gloss": "In general",
+    "definition": "In general"
+  },
+  {
+    "headword": "apar",
+    "copticWord": "ⲁⲡⲁⲣ",
+    "englishTransliteration": "apar",
+    "variants": [
+      {
+        "word": "/",
+        "copticWord": "/",
+        "englishTransliteration": "/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Beginning of a sacrifice, primal offering, first fruits",
+    "definition": "Beginning of a sacrifice, primal offering, first fruits"
+  },
+  {
+    "headword": "apac",
+    "copticWord": "ⲁⲡⲁⲥ",
+    "englishTransliteration": "apas",
+    "reference": "17a",
+    "partOfSpeech": "adj",
+    "gloss": "Old",
+    "definition": "metapac: f. Oldness; erapac: vb. To become old; jinerapac: m. The process of growing old, aging."
+  },
+  {
+    "headword": "apat/",
+    "copticWord": "ⲁⲡⲁⲧ/",
+    "englishTransliteration": "apat/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Trick, fraud, guile, treachery, Deceit",
+    "definition": "Trick, fraud, guile, treachery, Deceit"
+  },
+  {
+    "headword": "apelpizin",
+    "copticWord": "ⲁⲡⲉⲗⲡⲓⲍⲓⲛ",
+    "englishTransliteration": "apelpizin",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "v. (w/ er-) To be despaired",
+    "definition": "v. (w/ er-) To be despaired"
+  },
+  {
+    "headword": "aperantoc",
+    "copticWord": "ⲁⲡⲉⲣⲁⲛⲧⲟⲥ",
+    "englishTransliteration": "aperantos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Boundless, infinite, countless, unlimited, endless",
+    "definition": "Boundless, infinite, countless, unlimited, endless"
+  },
+  {
+    "headword": "aperaton",
+    "copticWord": "ⲁⲡⲉⲣⲁⲧⲟⲛ",
+    "englishTransliteration": "aperaton",
+    "variants": [
+      {
+        "word": "-reton",
+        "copticWord": "-ⲣⲉⲧⲟⲛ",
+        "englishTransliteration": "-reton"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "apioc",
+    "copticWord": "ⲁⲡⲓⲟⲥ",
+    "englishTransliteration": "apios",
+    "variants": [
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Pear tree",
+    "definition": "Pear tree"
+  },
+  {
+    "headword": "apiroc",
+    "copticWord": "ⲁⲡⲓⲣⲟⲥ",
+    "englishTransliteration": "apiros",
+    "variants": [
+      {
+        "word": "apeiroc",
+        "copticWord": "ⲁⲡⲉⲓⲣⲟⲥ",
+        "englishTransliteration": "apiros"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Inexperienced, ignorant",
+    "definition": "Inexperienced, ignorant"
+  },
+  {
+    "headword": "apictoc",
+    "copticWord": "ⲁⲡⲓⲥⲧⲟⲥ",
+    "englishTransliteration": "apistos",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Not to be trusted, disloyal, faithless, disobedient, unbelieving, suspicious",
+    "definition": "Not to be trusted, disloyal, faithless, disobedient, unbelieving, suspicious"
+  },
+  {
+    "headword": "aplwc",
+    "copticWord": "ⲁⲡⲗⲱⲥ",
+    "englishTransliteration": "aplōs",
+    "reference": "Gk",
+    "partOfSpeech": "adv",
+    "isGreek": true,
+    "gloss": "Singly, in one way, simply, absolutely, plainly, frankly, generally",
+    "definition": "Singly, in one way, simply, absolutely, plainly, frankly, generally"
+  },
+  {
+    "headword": "apograv/",
+    "copticWord": "ⲁⲡⲟⲅⲣⲁⲫ/",
+    "englishTransliteration": "apograf/",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "apodazecye",
+    "copticWord": "ⲁⲡⲟⲇⲁⲍⲉⲥⲏⲉ",
+    "englishTransliteration": "apodazesie",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "v. (w/ er-) To bid farewell",
+    "definition": "v. (w/ er-) To bid farewell"
+  },
+  {
+    "headword": "apodexic v. apodeixic - Proof. apodeixic",
+    "copticWord": "ⲁⲡⲟⲇⲉⲝⲓⲥ ⲫ. ⲁⲡⲟⲇⲉⲓⲝⲓⲥ - ⲠⲣⲟⲟϤ. ⲁⲡⲟⲇⲉⲓⲝⲓⲥ",
+    "englishTransliteration": "apodeksis f. apodiksis - ProoF. apodiksis",
+    "variants": [
+      {
+        "word": "-dexic",
+        "copticWord": "-ⲇⲉⲝⲓⲥ",
+        "englishTransliteration": "-deksis"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Demonstration, showing forth, making known, exhibition, publication, proof",
+    "definition": "Demonstration, showing forth, making known, exhibition, publication, proof"
+  },
+  {
+    "headword": "apod/mon",
+    "copticWord": "ⲁⲡⲟⲇ/ⲙⲟⲛ",
+    "englishTransliteration": "apod/mon",
+    "variants": [
+      {
+        "word": "-oc",
+        "copticWord": "-ⲟⲥ",
+        "englishTransliteration": "-os"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Away from one's country",
+    "definition": "m. traveler, tourist."
+  },
+  {
+    "headword": "apoy/k/",
+    "copticWord": "ⲁⲡⲟⲏ/ⲕ/",
+    "englishTransliteration": "apoi/k/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "partOfSpeech": "f",
+    "gloss": "Magazine storehouse, refuge",
+    "definition": "Magazine storehouse, refuge"
+  },
+  {
+    "headword": "apokalu'ic",
+    "copticWord": "ⲁⲡⲟⲕⲁⲗⲩⲯⲓⲥ",
+    "englishTransliteration": "apokalypsis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Disclosing (of hidden springs), uncovering (of the head), revelation (esp. of divine mysteries), manifestation",
+    "definition": "biblical book of Apocalypse."
+  },
+  {
+    "headword": "apokricic",
+    "copticWord": "ⲁⲡⲟⲕⲣⲓⲥⲓⲥ",
+    "englishTransliteration": "apokrisis",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown. apolabin = apolauin - Pleasure",
+    "definition": "Unknown. apolabin = apolauin - Pleasure"
+  },
+  {
+    "headword": "apolauin",
+    "copticWord": "ⲁⲡⲟⲗⲁⲩⲓⲛ",
+    "englishTransliteration": "apolavin",
+    "variants": [
+      {
+        "word": "-aucic",
+        "copticWord": "-ⲁⲩⲥⲓⲥ",
+        "englishTransliteration": "-avsis"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Act of enjoying, pleasure",
+    "definition": "Act of enjoying, pleasure"
+  },
+  {
+    "headword": "apolaucic v. apolauin - Pleasure. apoleuyeroc",
+    "copticWord": "ⲁⲡⲟⲗⲁⲩⲥⲓⲥ ⲫ. ⲁⲡⲟⲗⲁⲩⲓⲛ - Ⲡⲗⲉⲁϣⲩⲣⲉ. ⲁⲡⲟⲗⲉⲩⲏⲉⲣⲟⲥ",
+    "englishTransliteration": "apolavsis f. apolavin - Pleashyre. apolevieros",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Slave, bondman. apolle: (Gk?)",
+    "definition": "mf. Youth."
+  },
+  {
+    "headword": "apollwn",
+    "copticWord": "ⲁⲡⲟⲗⲗⲱⲛ",
+    "englishTransliteration": "apollōn",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "The god \"Apollo\"",
+    "definition": "The god \"Apollo\""
+  },
+  {
+    "headword": "apologia",
+    "copticWord": "ⲁⲡⲟⲗⲟⲅⲓⲁ",
+    "englishTransliteration": "apologia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Apology",
+    "definition": "Apology"
+  },
+  {
+    "headword": "apomeroc",
+    "copticWord": "ⲁⲡⲟⲙⲉⲣⲟⲥ",
+    "englishTransliteration": "apomeros",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "vb (w/ er-) To divide off, separate",
+    "definition": "vb (w/ er-) To divide off, separate"
+  },
+  {
+    "headword": "aponoia",
+    "copticWord": "ⲁⲡⲟⲛⲟⲓⲁ",
+    "englishTransliteration": "aponoia",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "aporin",
+    "copticWord": "ⲁⲡⲟⲣⲓⲛ",
+    "englishTransliteration": "aporin",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "apoctat/c",
+    "copticWord": "ⲁⲡⲟⲥⲧⲁⲧ/ⲥ",
+    "englishTransliteration": "apostat/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Apostate",
+    "definition": "deserter, rebel, seceder."
+  },
+  {
+    "headword": "apoctolikoc",
+    "copticWord": "ⲁⲡⲟⲥⲧⲟⲗⲓⲕⲟⲥ",
+    "englishTransliteration": "apostolikos",
+    "variants": [
+      {
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      },
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Apostolic",
+    "definition": "Apostolic"
+  },
+  {
+    "headword": "apoctoloc",
+    "copticWord": "ⲁⲡⲟⲥⲧⲟⲗⲟⲥ",
+    "englishTransliteration": "apostolos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Apostle, messenger, messenger from God, ambassador, envoy",
+    "definition": "Apostle, messenger, messenger from God, ambassador, envoy"
+  },
+  {
+    "headword": "apocunagwgoc",
+    "copticWord": "ⲁⲡⲟⲥⲩⲛⲁⲅⲱⲅⲟⲥ",
+    "englishTransliteration": "aposynagōgos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "One expelled from the synagogue",
+    "definition": "One expelled from the synagogue"
+  },
+  {
+    "headword": "aprokr/cic = apokricic - Unknown. apul/",
+    "copticWord": "ⲁⲡⲣⲟⲕⲣ/ⲥⲓⲥ = ⲁⲡⲟⲕⲣⲓⲥⲓⲥ - Ⲩⲛⲕⲛⲟⲱⲛ. ⲁⲡⲩⲗ/",
+    "englishTransliteration": "aprokr/sis = apokrisis - Ynknoōn. apyl/",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  }
+]

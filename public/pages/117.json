@@ -1,0 +1,106 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ouon, ouonte-, ouonta=: (481a) vb. To be, have",
+    "definition": "--- mmo=: Of person or thing having."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ouon: (482a) pron. Someone, something, some",
+    "definition": "ouon: (482a) pron. Someone, something, some",
+    "senses": [
+      {
+        "label": "keouon",
+        "gloss": "pl. Other ones",
+        "definition": "pl. Other ones"
+      },
+      {
+        "label": "ouon niben",
+        "partOfSpeech": "n",
+        "gloss": "Everyone",
+        "definition": "oun ouon: vb. (rare), There is one, are some;"
+      },
+      {
+        "label": "mmon ouon",
+        "gloss": "There is not one, any",
+        "definition": "ouon nca ouon: One after another."
+      }
+    ]
+  },
+  {
+    "headword": "ouonhf",
+    "copticWord": "ⲟⲩⲟⲛϩϤ",
+    "englishTransliteration": "ouonhF",
+    "reference": "480a",
+    "partOfSpeech": "m",
+    "gloss": "Manager",
+    "definition": "Manager"
+  },
+  {
+    "headword": "ouocer",
+    "copticWord": "ⲟⲩⲟⲥⲉⲣ",
+    "englishTransliteration": "ouoser",
+    "variants": [
+      {
+        "word": "bocer",
+        "copticWord": "ⲃⲟⲥⲉⲣ",
+        "englishTransliteration": "voser"
+      }
+    ],
+    "reference": "492a",
+    "partOfSpeech": "m",
+    "gloss": "Oar",
+    "definition": "Oar"
+  },
+  {
+    "headword": "ouocyen",
+    "copticWord": "ⲟⲩⲟⲥⲏⲉⲛ",
+    "englishTransliteration": "ouosien",
+    "variants": [
+      {
+        "word": "ouecyen",
+        "copticWord": "ⲟⲩⲉⲥⲏⲉⲛ",
+        "englishTransliteration": "ouesien"
+      },
+      {
+        "word": "ouecywn=; (Q) ouecywn",
+        "copticWord": "ⲟⲩⲉⲥⲏⲱⲛ=ⲑ (Ϧ) ⲟⲩⲉⲥⲏⲱⲛ",
+        "englishTransliteration": "ouesiōn=th (Kh) ouesiōn"
+      },
+      {
+        "word": "becywn",
+        "copticWord": "ⲃⲉⲥⲏⲱⲛ",
+        "englishTransliteration": "vesiōn"
+      }
+    ],
+    "reference": "492b",
+    "gloss": "vi. To become, make broad",
+    "definition": "vt. to broaden; ---: m. Breadth;",
+    "senses": [
+      {
+        "label": "ebol",
+        "gloss": "vi. To be broad, well provided",
+        "definition": "vt. to enlarge."
+      }
+    ]
+  },
+  {
+    "headword": "ouosf (Q) v. ouwsf - To be worn down. ouoh",
+    "copticWord": "ⲟⲩⲟϣϤ (Ϧ) ⲫ. ⲟⲩⲱϣϤ - Ⲧⲟ ⲃⲉ ⲱⲟⲣⲛ ⲇⲟⲱⲛ. ⲟⲩⲟϩ",
+    "englishTransliteration": "ouoshF (Kh) f. ouōshF - To ve ōorn doōn. ouoh",
+    "reference": "19b",
+    "gloss": "conj.",
+    "definition": "And; ouosf= v. ouwsf - To perish.",
+    "senses": [
+      {
+        "label": "on",
+        "gloss": "conj.",
+        "definition": "moreover, further."
+      }
+    ]
+  }
+]

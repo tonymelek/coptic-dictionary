@@ -1,0 +1,80 @@
+[
+  {
+    "headword": "nh/t",
+    "copticWord": "ⲛϩ/ⲧ",
+    "englishTransliteration": "nh/t",
+    "partOfSpeech": "n",
+    "gloss": "Rest, satisfaction",
+    "definition": "---: m. Rest, ease, relief;"
+  },
+  {
+    "headword": "qen oumton",
+    "copticWord": "ϧⲉⲛ ⲟⲩⲙⲧⲟⲛ",
+    "englishTransliteration": "khen oumton",
+    "partOfSpeech": "adv",
+    "gloss": "Easily",
+    "definition": "atemton: adj. Unquiet; ma nmton: m. Place of resting; ermton: vb. To be, set at rest, ease; ]mton: vb. To set at ease, content, set a pause;"
+  },
+  {
+    "headword": "[imton",
+    "copticWord": "ϭⲓⲙⲧⲟⲛ",
+    "englishTransliteration": "chimton",
+    "partOfSpeech": "vb",
+    "gloss": "To get rest, be at ease",
+    "definition": "metmoten: f. Ease; moynec: f. Ease, contentment; facility, opportunity;"
+  },
+  {
+    "headword": "[imoynec",
+    "copticWord": "ϭⲓⲙⲟⲏⲛⲉⲥ",
+    "englishTransliteration": "chimoines",
+    "partOfSpeech": "vb",
+    "gloss": "To get relief, satisfaction",
+    "definition": "To get relief, satisfaction",
+    "senses": [
+      {
+        "label": "qen oumoynec",
+        "partOfSpeech": "adv",
+        "gloss": "Easily",
+        "definition": "Easily"
+      },
+      {
+        "label": "mtotf",
+        "reference": "196a",
+        "partOfSpeech": "m",
+        "gloss": "Wild rue. mulion v. milion - Mile",
+        "definition": "Wild rue. mulion v. milion - Mile"
+      },
+      {
+        "gloss": "mullion v. milion - Mile",
+        "definition": "mullion v. milion - Mile"
+      },
+      {
+        "label": "muron",
+        "reference": "Gk",
+        "partOfSpeech": "m",
+        "gloss": "Sweet oil, chrism oil, perfume",
+        "definition": "a sacrament of the Coptic Church. mucywt/c: (Gk?); n. Hireling.",
+        "isGreek": true
+      },
+      {
+        "label": "muctagwgia",
+        "reference": "Gk",
+        "partOfSpeech": "f",
+        "gloss": "Initiation into the mysteries, mystical doctrine",
+        "definition": "Initiation into the mysteries, mystical doctrine",
+        "isGreek": true
+      },
+      {
+        "label": "muct/rion",
+        "reference": "Gk",
+        "gloss": "Mystery, sacrament, secret, hidden",
+        "definition": "Mystery, sacrament, secret, hidden",
+        "isGreek": true
+      },
+      {
+        "gloss": "mv/ v. mpe- - Part. of denial",
+        "definition": "mv/ v. mpe- - Part. of denial"
+      }
+    ]
+  }
+]

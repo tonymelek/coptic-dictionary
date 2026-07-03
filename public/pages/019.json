@@ -1,0 +1,252 @@
+[
+  {
+    "headword": "]be",
+    "copticWord": "ϯⲃⲉ",
+    "englishTransliteration": "tive",
+    "variants": [
+      {
+        "word": "e",
+        "copticWord": "ⲉ",
+        "englishTransliteration": "e"
+      },
+      {
+        "word": "]mpibe",
+        "copticWord": "ϯⲙⲡⲓⲃⲉ",
+        "englishTransliteration": "timpeebe"
+      },
+      {
+        "word": "e",
+        "copticWord": "ⲉ",
+        "englishTransliteration": "e"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To pay wage, reward",
+    "definition": "To pay wage, reward",
+    "senses": [
+      {
+        "label": "ref]be",
+        "partOfSpeech": "m",
+        "gloss": "Wage-giver, hirer",
+        "definition": "Wage-giver, hirer"
+      }
+    ]
+  },
+  {
+    "headword": "[ibe",
+    "copticWord": "ϭⲓⲃⲉ",
+    "englishTransliteration": "cheebe",
+    "variants": [
+      {
+        "word": "e",
+        "copticWord": "ⲉ",
+        "englishTransliteration": "e"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To receive wage",
+    "definition": "To receive wage",
+    "senses": [
+      {
+        "label": "[iebe",
+        "partOfSpeech": "vb",
+        "gloss": "To take at a wage,",
+        "definition": "To take at a wage,"
+      }
+    ]
+  },
+  {
+    "headword": "hire; rembe",
+    "copticWord": "ϩⲓⲣⲉⲑ ⲣⲉⲙⲃⲉ",
+    "englishTransliteration": "hireth remve",
+    "variants": [
+      {
+        "word": "e",
+        "copticWord": "ⲉ",
+        "englishTransliteration": "e"
+      }
+    ],
+    "partOfSpeech": "m",
+    "gloss": "Wage-man, hireling",
+    "definition": "atbe,e: adj. Wageless; sebiebe,e: m. Recompense."
+  },
+  {
+    "headword": "bes",
+    "copticWord": "ⲃⲉϣ",
+    "englishTransliteration": "vesh",
+    "variants": [
+      {
+        "word": "b/s",
+        "copticWord": "ⲃ/ϣ",
+        "englishTransliteration": "v/sh"
+      }
+    ],
+    "reference": "46b",
+    "partOfSpeech": "n",
+    "gloss": "Unripe fruit of fig tree. besswi v. bws - Naked",
+    "definition": "Unripe fruit of fig tree. besswi v. bws - Naked"
+  },
+  {
+    "headword": "behbeh",
+    "copticWord": "ⲃⲉϩⲃⲉϩ",
+    "englishTransliteration": "vehveh",
+    "reference": "48a",
+    "partOfSpeech": "m",
+    "gloss": "Howling, barking. behi: (47b)",
+    "definition": "m. File (iron)."
+  },
+  {
+    "headword": "be[/n",
+    "copticWord": "ⲃⲉϭ/ⲛ",
+    "englishTransliteration": "vech/n",
+    "variants": [
+      {
+        "word": "-j/n",
+        "copticWord": "-ϫ/ⲛ",
+        "englishTransliteration": "-j/n"
+      }
+    ],
+    "reference": "48b",
+    "partOfSpeech": "n",
+    "gloss": "A rush. b/: (28a)",
+    "definition": "f. Grave."
+  },
+  {
+    "headword": "b/b",
+    "copticWord": "ⲃ/ⲃ",
+    "englishTransliteration": "v/v",
+    "reference": "28b",
+    "partOfSpeech": "m",
+    "gloss": "Cave, hole, den, nest",
+    "definition": "Cave, hole, den, nest"
+  },
+  {
+    "headword": "b/k",
+    "copticWord": "ⲃ/ⲕ",
+    "englishTransliteration": "v/k",
+    "gloss": "(Q) v. bwk - Gone",
+    "definition": "(Q) v. bwk - Gone"
+  },
+  {
+    "headword": "b/l",
+    "copticWord": "ⲃ/ⲗ",
+    "englishTransliteration": "v/l",
+    "gloss": "(Q) v. bwl - To loosen",
+    "definition": "(Q) v. bwl - To loosen"
+  },
+  {
+    "headword": "b/ma",
+    "copticWord": "ⲃ/ⲙⲁ",
+    "englishTransliteration": "v/ma",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Step, pace",
+    "definition": "raised place or tribune, tribunal of a magistrate."
+  },
+  {
+    "headword": "b/ni",
+    "copticWord": "ⲃ/ⲛⲓ",
+    "englishTransliteration": "v/ni",
+    "variants": [
+      {
+        "word": "beni",
+        "copticWord": "ⲃⲉⲛⲓ",
+        "englishTransliteration": "veni"
+      }
+    ],
+    "reference": "40a",
+    "partOfSpeech": "m",
+    "gloss": "Swallow (a bird)",
+    "definition": "Swallow (a bird)"
+  },
+  {
+    "headword": "b/t",
+    "copticWord": "ⲃ/ⲧ",
+    "englishTransliteration": "v/t",
+    "reference": "45a",
+    "partOfSpeech": "m",
+    "gloss": "Palm-leaf",
+    "definition": "f. rib."
+  },
+  {
+    "headword": "b/s",
+    "copticWord": "ⲃ/ϣ",
+    "englishTransliteration": "v/sh",
+    "gloss": "v. bes - Unripe fruit",
+    "definition": "v. bes - Unripe fruit"
+  },
+  {
+    "headword": "b/s",
+    "copticWord": "ⲃ/ϣ",
+    "englishTransliteration": "v/sh",
+    "gloss": "(Q) v. bws - To strip",
+    "definition": "(Q) v. bws - To strip"
+  },
+  {
+    "headword": "b/j",
+    "copticWord": "ⲃ/ϫ",
+    "englishTransliteration": "v/j",
+    "variants": [
+      {
+        "word": "beji",
+        "copticWord": "ⲃⲉϫⲓ",
+        "englishTransliteration": "veji"
+      }
+    ],
+    "reference": "48b",
+    "partOfSpeech": "m",
+    "gloss": "Falcon",
+    "definition": "Falcon"
+  },
+  {
+    "headword": "biki",
+    "copticWord": "ⲃⲓⲕⲓ",
+    "englishTransliteration": "viki",
+    "reference": "31a",
+    "partOfSpeech": "n",
+    "gloss": "Horse's strap, girth, nose ring",
+    "definition": "Horse's strap, girth, nose ring"
+  },
+  {
+    "headword": "bik",
+    "copticWord": "ⲃⲓⲕ",
+    "englishTransliteration": "vik",
+    "variants": [
+      {
+        "word": "i",
+        "copticWord": "ⲓ",
+        "englishTransliteration": "i"
+      },
+      {
+        "word": "buk",
+        "copticWord": "ⲃⲩⲕ",
+        "englishTransliteration": "vyk"
+      },
+      {
+        "word": "i",
+        "copticWord": "ⲓ",
+        "englishTransliteration": "i"
+      },
+      {
+        "word": "bi",
+        "copticWord": "ⲃⲓ",
+        "englishTransliteration": "vi"
+      },
+      {
+        "word": "ki",
+        "copticWord": "ⲕⲓ",
+        "englishTransliteration": "ki"
+      },
+      {
+        "word": "bukki",
+        "copticWord": "ⲃⲩⲕⲕⲓ",
+        "englishTransliteration": "vykki"
+      }
+    ],
+    "reference": "31a",
+    "partOfSpeech": "n",
+    "gloss": "A plant or fruit, cyperus esculentus",
+    "definition": "colt's foot."
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "headword": "themco",
+    "copticWord": "ⲧϩⲉⲙⲥⲟ",
+    "englishTransliteration": "themso",
+    "variants": [
+      {
+        "word": "themce",
+        "copticWord": "ⲧϩⲉⲙⲥⲉ",
+        "englishTransliteration": "themse"
+      },
+      {
+        "word": "themco=",
+        "copticWord": "ⲧϩⲉⲙⲥⲟ=",
+        "englishTransliteration": "themso="
+      },
+      {
+        "word": "them-c/out",
+        "note": "Q",
+        "copticWord": "ⲧϩⲉⲙ-ⲥ/ⲟⲩⲧ",
+        "englishTransliteration": "them-s/out"
+      }
+    ],
+    "reference": "460a",
+    "gloss": "vt. To make to sit, seat",
+    "definition": "--- e-: vt. To set in place; --- ejen-: vt. To seat upon;"
+  }
+]

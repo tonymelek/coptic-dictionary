@@ -1,0 +1,230 @@
+[
+  {
+    "headword": "elbiji",
+    "copticWord": "ⲉⲗⲃⲓϫⲓ",
+    "englishTransliteration": "elveegi",
+    "reference": "54b",
+    "partOfSpeech": "m",
+    "gloss": "An implement of irrigation",
+    "definition": "central shaft of a water wheel or its circulating cable."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "eleoc, -on: (Gk)",
+    "definition": "m. Pity, mercy, compassion."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "eleoc, elewc: (Gk?)",
+    "definition": "Do not!"
+  },
+  {
+    "headword": "eleuyeria",
+    "copticWord": "ⲉⲗⲉⲩⲏⲉⲣⲓⲁ",
+    "englishTransliteration": "elevieria",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Freedom, frankness, independence",
+    "definition": "Freedom, frankness, independence",
+    "senses": [
+      {
+        "label": "eleuyerioc",
+        "partOfSpeech": "m",
+        "gloss": "Freeman, liberal",
+        "definition": "Freeman, liberal"
+      }
+    ]
+  },
+  {
+    "headword": "elevantinoc",
+    "copticWord": "ⲉⲗⲉⲫⲁⲛⲧⲓⲛⲟⲥ",
+    "englishTransliteration": "elefantinos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Ivory",
+    "definition": "Ivory"
+  },
+  {
+    "headword": "elko",
+    "copticWord": "ⲉⲗⲕⲟ",
+    "englishTransliteration": "elko",
+    "variants": [
+      {
+        "word": "elkou",
+        "copticWord": "ⲉⲗⲕⲟⲩ",
+        "englishTransliteration": "elkou"
+      },
+      {
+        "word": "alkou",
+        "copticWord": "ⲁⲗⲕⲟⲩ",
+        "englishTransliteration": "alkou"
+      }
+    ],
+    "reference": "54b",
+    "partOfSpeech": "m",
+    "gloss": "Fruit of sycamore",
+    "definition": "Fruit of sycamore"
+  },
+  {
+    "headword": "ell/n",
+    "copticWord": "ⲉⲗⲗ/ⲛ",
+    "englishTransliteration": "ell/n",
+    "variants": [
+      {
+        "word": "-/noc",
+        "copticWord": "-/ⲛⲟⲥ",
+        "englishTransliteration": "-/nos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Greek, heathen, the ancient name for ancient greece",
+    "definition": "Greek, heathen, the ancient name for ancient greece"
+  },
+  {
+    "headword": "ellogimoc",
+    "copticWord": "ⲉⲗⲗⲟⲅⲓⲙⲟⲥ",
+    "englishTransliteration": "ellogimos",
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "One held in account or regard, in high repute",
+    "definition": "eloquent person."
+  },
+  {
+    "headword": "elhem",
+    "copticWord": "ⲉⲗϩⲉⲙ",
+    "englishTransliteration": "elhem",
+    "reference": "150a",
+    "gloss": "vi. To roar (esp. of lions)",
+    "definition": "jinelhem: f. Roaring."
+  },
+  {
+    "headword": "elh/c",
+    "copticWord": "ⲉⲗϩ/ⲥ",
+    "englishTransliteration": "elh/s",
+    "reference": "769b",
+    "gloss": "Exhaustion, panting",
+    "definition": "Exhaustion, panting"
+  },
+  {
+    "headword": "elhwb",
+    "copticWord": "ⲉⲗϩⲱⲃ",
+    "englishTransliteration": "elhōv",
+    "variants": [
+      {
+        "word": "elhwp",
+        "copticWord": "ⲉⲗϩⲱⲡ",
+        "englishTransliteration": "elhōp"
+      }
+    ],
+    "reference": "149b",
+    "gloss": "Steam vapor",
+    "definition": "Steam vapor"
+  },
+  {
+    "headword": "eljwb",
+    "copticWord": "ⲉⲗϫⲱⲃ",
+    "englishTransliteration": "eljōv",
+    "reference": "55b",
+    "partOfSpeech": "m",
+    "gloss": "Heron",
+    "definition": "Heron"
+  },
+  {
+    "headword": "embric",
+    "copticWord": "ⲉⲙⲃⲣⲓⲥ",
+    "englishTransliteration": "emvris",
+    "reference": "183a",
+    "partOfSpeech": "m",
+    "gloss": "New wine, must",
+    "definition": "New wine, must"
+  },
+  {
+    "headword": "embrw",
+    "copticWord": "ⲉⲙⲃⲣⲱ",
+    "englishTransliteration": "emvrō",
+    "reference": "183a",
+    "partOfSpeech": "f",
+    "gloss": "Harbor, landing stage on sea or river",
+    "definition": "Harbor, landing stage on sea or river"
+  },
+  {
+    "headword": "ement",
+    "copticWord": "ⲉⲙⲉⲛⲧ",
+    "englishTransliteration": "ement",
+    "reference": "56a",
+    "partOfSpeech": "m",
+    "gloss": "The west",
+    "definition": "The west"
+  },
+  {
+    "headword": "emyw",
+    "copticWord": "ⲉⲙⲏⲱ",
+    "englishTransliteration": "emiō",
+    "reference": "193a",
+    "partOfSpeech": "f",
+    "gloss": "Shipwreck",
+    "definition": "Shipwreck"
+  },
+  {
+    "headword": "emi",
+    "copticWord": "ⲉⲙⲓ",
+    "englishTransliteration": "emi",
+    "reference": "77b",
+    "gloss": "vi. To know, understand",
+    "definition": "vi. To know, understand",
+    "senses": [
+      {
+        "label": "atemi",
+        "partOfSpeech": "adj",
+        "gloss": "Ignorant, innocent --: m. Knowledge",
+        "definition": "Ignorant, innocent --: m. Knowledge"
+      }
+    ]
+  },
+  {
+    "headword": "eratemi",
+    "copticWord": "ⲉⲣⲁⲧⲉⲙⲓ",
+    "englishTransliteration": "eratemi",
+    "variants": [
+      {
+        "word": "oi natemi",
+        "copticWord": "ⲟⲓ ⲛⲁⲧⲉⲙⲓ",
+        "englishTransliteration": "oi natemi"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To be",
+    "definition": "To be"
+  },
+  {
+    "headword": "ignorant",
+    "copticWord": "ⲓⲅⲛⲟⲣⲁⲛⲧ",
+    "englishTransliteration": "ignorant",
+    "variants": [
+      {
+        "word": "unconscious; metatemi",
+        "copticWord": "ⲩⲛⲥⲟⲛϣⲥⲓⲟⲩϣⲑ ⲙⲉⲧⲁⲧⲉⲙⲓ",
+        "englishTransliteration": "ynsonshsioushth metatemi"
+      }
+    ],
+    "partOfSpeech": "f",
+    "gloss": "Ignorant, innocence",
+    "definition": "refemi: m. One that knows."
+  }
+]

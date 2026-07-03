@@ -1,0 +1,174 @@
+[
+  {
+    "headword": "v/n(Q) v. vwn - To be poured. v/rs",
+    "copticWord": "ⲫ/ⲛ(Ϧ) ⲫ. ⲫⲱⲛ - Ⲧⲟ ⲃⲉ ⲡⲟⲩⲣⲉⲇ. ⲫ/ⲣϣ",
+    "englishTransliteration": "f/n(Kh) f. fōn - To ve poured. f/rsh",
+    "reference": "269b",
+    "partOfSpeech": "m",
+    "gloss": "red-colored substance. v/oui v. ve - Heavens",
+    "definition": "red-colored substance. v/oui v. ve - Heavens"
+  },
+  {
+    "headword": "v/s(Q) v. vws - To be divided. v/q(Q) v. vwq - To be broken. v/qi v. vwq - Fragment. vyonoc",
+    "copticWord": "ⲫ/ϣ(Ϧ) ⲫ. ⲫⲱϣ - Ⲧⲟ ⲃⲉ ⲇⲓⲫⲓⲇⲉⲇ. ⲫ/ϧ(Ϧ) ⲫ. ⲫⲱϧ - Ⲧⲟ ⲃⲉ ⲃⲣⲟⲕⲉⲛ. ⲫ/ϧⲓ ⲫ. ⲫⲱϧ - ϥⲣⲁⲅⲙⲉⲛⲧ. ⲫⲏⲟⲛⲟⲥ",
+    "englishTransliteration": "f/sh(Kh) f. fōsh - To ve difided. f/kh(Kh) f. fōkh - To ve vroken. f/khi f. fōkh - fragment. fionos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "envy jealousy, spite. vi: (260a)",
+    "definition": "f. Kiss;",
+    "senses": [
+      {
+        "label": "]vi",
+        "partOfSpeech": "vb",
+        "gloss": "To give a kiss, kiss",
+        "definition": "To give a kiss, kiss"
+      }
+    ]
+  },
+  {
+    "headword": "vi/",
+    "copticWord": "ⲫⲓ/",
+    "englishTransliteration": "fi/",
+    "reference": "514a",
+    "partOfSpeech": "f",
+    "gloss": "Sprout, blossom",
+    "definition": "Sprout, blossom"
+  },
+  {
+    "headword": "vin",
+    "copticWord": "ⲫⲓⲛ",
+    "englishTransliteration": "fin",
+    "reference": "263a",
+    "partOfSpeech": "m",
+    "gloss": "Mouse",
+    "definition": "aouan mvin: m. Mouse-colored."
+  },
+  {
+    "headword": "viri",
+    "copticWord": "ⲫⲓⲣⲓ",
+    "englishTransliteration": "firi",
+    "variants": [
+      {
+        "word": "ver",
+        "copticWord": "ⲫⲉⲣ",
+        "englishTransliteration": "fer"
+      },
+      {
+        "word": "(Q)vori",
+        "copticWord": "(Ϧ)ⲫⲟⲣⲓ",
+        "englishTransliteration": "(Kh)fori"
+      },
+      {
+        "word": "(Q)veriwou",
+        "copticWord": "(Ϧ)ⲫⲉⲣⲓⲱⲟⲩ",
+        "englishTransliteration": "(Kh)feriōou"
+      }
+    ],
+    "reference": "267a",
+    "gloss": "I. vi. To come forth (light, blossom &c)",
+    "definition": "I. vi. To come forth (light, blossom &c)",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vi. To put forth, announce, tell",
+        "definition": "vi. To put forth, announce, tell"
+      },
+      {
+        "label": "eybe",
+        "gloss": "vi. To tell of, talk of",
+        "definition": "vi. To tell of, talk of"
+      },
+      {
+        "label": "ejen",
+        "gloss": "vi: To come forth, shine upon",
+        "definition": "vi: To come forth, shine upon"
+      },
+      {
+        "label": "n",
+        "gloss": "vi. To come forth, shine for",
+        "definition": "vi. To come forth, shine for"
+      },
+      {
+        "label": "qaten",
+        "gloss": "vi. To tell to",
+        "definition": "vi. To tell to"
+      },
+      {
+        "label": "ebol",
+        "gloss": "vi. To come come forth, blossom forth",
+        "definition": "vi. To come come forth, blossom forth"
+      },
+      {
+        "label": "II",
+        "gloss": "ebol e-: vi. To come forth for",
+        "definition": "--- ebol qen: vi. To come forth from; vt. To put forth, proclaim; ---: m. Coming, shining forth, tale; jinviri: m. Coming, showing forth."
+      }
+    ]
+  },
+  {
+    "headword": "vi]",
+    "copticWord": "ⲫⲓϯ",
+    "englishTransliteration": "fiti",
+    "gloss": ": (276a)",
+    "definition": "f. Bow (arcus)."
+  },
+  {
+    "headword": "voboc",
+    "copticWord": "ⲫⲟⲃⲟⲥ",
+    "englishTransliteration": "fovos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Fear",
+    "definition": "Fear"
+  },
+  {
+    "headword": "voi",
+    "copticWord": "ⲫⲟⲓ",
+    "englishTransliteration": "foi",
+    "reference": "260b",
+    "partOfSpeech": "f",
+    "gloss": "Bench",
+    "definition": "Bench"
+  },
+  {
+    "headword": "vonven v. vonpen - To overflow. vonh= v. vwnh - To turn. vonh (Q) v. vwnh - To be turned. vonhc v. vwnh - Change. vonj= v. vwnj - To overthrow. vonj (Q) v. vwnj - To be overthrown. vori",
+    "copticWord": "ⲫⲟⲛⲫⲉⲛ ⲫ. ⲫⲟⲛⲡⲉⲛ - Ⲧⲟ ⲟⲫⲉⲣϤⲗⲟⲱ. ⲫⲟⲛϩ= ⲫ. ⲫⲱⲛϩ - Ⲧⲟ ⲧⲩⲣⲛ. ⲫⲟⲛϩ (Ϧ) ⲫ. ⲫⲱⲛϩ - Ⲧⲟ ⲃⲉ ⲧⲩⲣⲛⲉⲇ. ⲫⲟⲛϩⲥ ⲫ. ⲫⲱⲛϩ - Ⲥϩⲁⲛⲅⲉ. ⲫⲟⲛϫ= ⲫ. ⲫⲱⲛϫ - Ⲧⲟ ⲟⲫⲉⲣⲧϩⲣⲟⲱ. ⲫⲟⲛϫ (Ϧ) ⲫ. ⲫⲱⲛϫ - Ⲧⲟ ⲃⲉ ⲟⲫⲉⲣⲧϩⲣⲟⲱⲛ. ⲫⲟⲣⲓ",
+    "englishTransliteration": "fonfen f. fonpen - To oferFloō. fonh= f. fōnh - To tyrn. fonh (Kh) f. fōnh - To ve tyrned. fonhs f. fōnh - Shange. fonj= f. fōnj - To oferthroō. fonj (Kh) f. fōnj - To ve oferthroōn. fori",
+    "variants": [
+      {
+        "word": "fori",
+        "copticWord": "Ϥⲟⲣⲓ",
+        "englishTransliteration": "Fori"
+      }
+    ],
+    "reference": "42a",
+    "partOfSpeech": "m",
+    "gloss": "Fish (bouri). vori (Q) v. viri - To be proclaimed. vorin, ervorin: (Gk)",
+    "definition": "To wear, bear constantly. vonk(Q) v. vwnk - To be transferred. vonpen, vonven, (Q) venvwn: (514a); vi. To overflow."
+  },
+  {
+    "headword": "vorper",
+    "copticWord": "ⲫⲟⲣⲡⲉⲣ",
+    "englishTransliteration": "forper",
+    "variants": [
+      {
+        "word": "vervwr=",
+        "copticWord": "ⲫⲉⲣⲫⲱⲣ=",
+        "englishTransliteration": "ferfōr="
+      },
+      {
+        "word": "(Q) vervwr; p.c. varver",
+        "copticWord": "(Ϧ) ⲫⲉⲣⲫⲱⲣⲑ ⲡ.ⲥ. ⲫⲁⲣⲫⲉⲣ",
+        "englishTransliteration": "(Kh) ferfōrth p.s. farfer"
+      },
+      {
+        "word": "varper",
+        "copticWord": "ⲫⲁⲣⲡⲉⲣ",
+        "englishTransliteration": "farper"
+      }
+    ],
+    "reference": "515b"
+  }
+]

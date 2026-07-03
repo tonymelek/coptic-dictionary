@@ -1,0 +1,109 @@
+[
+  {
+    "headword": "[",
+    "copticWord": "ϭ",
+    "englishTransliteration": "ch",
+    "reference": "801a",
+    "gloss": "30th lettere of the Coptic Alphabet",
+    "definition": "30th lettere of the Coptic Alphabet"
+  },
+  {
+    "headword": "[abwt",
+    "copticWord": "ϭⲁⲃⲱⲧ",
+    "englishTransliteration": "chavōt",
+    "reference": "806a",
+    "partOfSpeech": "n",
+    "gloss": "Material or instrument used in cleansing sheep",
+    "definition": "Material or instrument used in cleansing sheep"
+  },
+  {
+    "headword": "[ak",
+    "copticWord": "ϭⲁⲕ",
+    "englishTransliteration": "chak",
+    "reference": "760b",
+    "gloss": "vi. To clap (hands), flap wings",
+    "definition": "---: plam of hand, clapping, flapping; ref[ak: m. Clapper (of hands)."
+  },
+  {
+    "headword": "[ale",
+    "copticWord": "ϭⲁⲗⲉ",
+    "englishTransliteration": "chale",
+    "variants": [
+      {
+        "word": "sale",
+        "copticWord": "ϣⲁⲗⲉ",
+        "englishTransliteration": "shale"
+      },
+      {
+        "type": "pl.",
+        "word": "[aleu",
+        "copticWord": "ϭⲁⲗⲉⲩ",
+        "englishTransliteration": "chalev"
+      }
+    ],
+    "reference": "807b",
+    "partOfSpeech": "n",
+    "gloss": "Lame, crippled person",
+    "definition": "Lame, crippled person"
+  },
+  {
+    "headword": "[aloj",
+    "copticWord": "ϭⲁⲗⲟϫ",
+    "englishTransliteration": "chaloj",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "[alauj",
+        "copticWord": "ϭⲁⲗⲁⲩϫ",
+        "englishTransliteration": "chalavj"
+      }
+    ],
+    "reference": "814a",
+    "partOfSpeech": "f",
+    "gloss": "Foot, knee",
+    "definition": "Foot, knee"
+  },
+  {
+    "headword": "[aloukc",
+    "copticWord": "ϭⲁⲗⲟⲩⲕⲥ",
+    "englishTransliteration": "chalouks",
+    "variants": [
+      {
+        "word": "saloukc",
+        "copticWord": "ϣⲁⲗⲟⲩⲕⲥ",
+        "englishTransliteration": "shalouks"
+      }
+    ],
+    "reference": "810b",
+    "partOfSpeech": "f",
+    "gloss": "Scarabaeus beetle",
+    "definition": "Scarabaeus beetle"
+  },
+  {
+    "headword": "[arwp",
+    "copticWord": "ϭⲁⲣⲱⲡ",
+    "englishTransliteration": "charōp",
+    "reference": "828a",
+    "partOfSpeech": "m",
+    "gloss": "Staff, rod",
+    "definition": "Staff, rod"
+  },
+  {
+    "headword": "[atfi",
+    "copticWord": "ϭⲁⲧϤⲓ",
+    "englishTransliteration": "chatFi",
+    "reference": "792b",
+    "partOfSpeech": "m",
+    "gloss": "Reptile",
+    "definition": "Reptile"
+  },
+  {
+    "headword": "[aqem (Q) v. [wqem - To be defiled. [aqm= v. [wqem - To defile. [ahci",
+    "copticWord": "ϭⲁϧⲉⲙ (Ϧ) ⲫ. ϭⲱϧⲉⲙ - Ⲧⲟ ⲃⲉ ⲇⲉϤⲓⲗⲉⲇ. ϭⲁϧⲙ= ⲫ. ϭⲱϧⲉⲙ - Ⲧⲟ ⲇⲉϤⲓⲗⲉ. ϭⲁϩⲥⲓ",
+    "englishTransliteration": "chakhem (Kh) f. chōkhem - To ve deFiled. chakhm= f. chōkhem - To deFile. chahsi",
+    "reference": "839b",
+    "partOfSpeech": "f",
+    "gloss": "Gazelle",
+    "definition": "Gazelle"
+  }
+]

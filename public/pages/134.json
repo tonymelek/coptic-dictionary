@@ -1,0 +1,42 @@
+[
+  {
+    "headword": "atorb=",
+    "copticWord": "ⲁⲧⲟⲣⲃ=",
+    "englishTransliteration": "atorv=",
+    "partOfSpeech": "adj",
+    "gloss": "Unlimited, boundless",
+    "definition": "erbi: f. Enclosure, pen esp. for sheep."
+  },
+  {
+    "headword": "wck",
+    "copticWord": "ⲱⲥⲕ",
+    "englishTransliteration": "ōsk",
+    "variants": [
+      {
+        "word": "(Q) ock",
+        "copticWord": "(Ϧ) ⲟⲥⲕ",
+        "englishTransliteration": "(Kh) osk"
+      }
+    ],
+    "reference": "530b",
+    "gloss": "vi. To delay, continue, be prolonged",
+    "definition": "vi. To delay, continue, be prolonged",
+    "senses": [
+      {
+        "label": "sa",
+        "gloss": "vi. To delay till",
+        "definition": "vi. To delay till"
+      },
+      {
+        "label": "hijen",
+        "gloss": "vi. To delay upon",
+        "definition": "vi. To delay upon"
+      },
+      {
+        "label": "icjen",
+        "gloss": "vi. To delay since",
+        "definition": "vi. To delay since"
+      }
+    ]
+  }
+]

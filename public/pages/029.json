@@ -1,0 +1,58 @@
+[
+  {
+    "headword": "erman",
+    "copticWord": "ⲉⲣⲙⲁⲛ",
+    "englishTransliteration": "erman",
+    "reference": "703a",
+    "partOfSpeech": "m",
+    "gloss": "Pomegranate (tree or fruit)",
+    "definition": "Pomegranate (tree or fruit)"
+  },
+  {
+    "headword": "erm/nia",
+    "copticWord": "ⲉⲣⲙ/ⲛⲓⲁ",
+    "englishTransliteration": "erm/nia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Interpretation, explanation, translation",
+    "definition": "erm/neuin: n. Translator, interpreter; ermeneut/c: n. Interpreter."
+  },
+  {
+    "headword": "erm/c",
+    "copticWord": "ⲉⲣⲙ/ⲥ",
+    "englishTransliteration": "erm/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "The planet 'Mercury'",
+    "definition": "The planet 'Mercury'"
+  },
+  {
+    "headword": "erm/tarion",
+    "copticWord": "ⲉⲣⲙ/ⲧⲁⲣⲓⲟⲛ",
+    "englishTransliteration": "erm/tarion",
+    "variants": [
+      {
+        "word": "ermetarion",
+        "copticWord": "ⲉⲣⲙⲉⲧⲁⲣⲓⲟⲛ",
+        "englishTransliteration": "ermetarion"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A tool or gadget used in torture",
+    "definition": "A tool or gadget used in torture"
+  },
+  {
+    "headword": "ermwn",
+    "copticWord": "ⲉⲣⲙⲱⲛ",
+    "englishTransliteration": "ermōn",
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Mount Hermon in Leba-non",
+    "definition": "Mount Hermon in Leba-non"
+  }
+]

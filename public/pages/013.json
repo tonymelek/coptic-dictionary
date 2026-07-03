@@ -1,0 +1,279 @@
+[
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/epickopoc",
+        "copticWord": "/ⲉⲡⲓⲥⲕⲟⲡⲟⲥ",
+        "englishTransliteration": "/episkopos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Archbishop",
+    "definition": "Archbishop"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/ereuc",
+        "copticWord": "/ⲉⲣⲉⲩⲥ",
+        "englishTransliteration": "/erevs"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Arch-priest, high priest",
+    "definition": "Arch-priest, high priest"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/ylit/c",
+        "copticWord": "/ⲏⲗⲓⲧ/ⲥ",
+        "englishTransliteration": "/ilit/s"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/mandrit/c",
+        "copticWord": "/ⲙⲁⲛⲇⲣⲓⲧ/ⲥ",
+        "englishTransliteration": "/mandrit/s"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "nn mf. Abbot, head of a monastery or a convent",
+    "definition": "nn mf. Abbot, head of a monastery or a convent"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/cunagwgoc",
+        "copticWord": "/ⲥⲩⲛⲁⲅⲱⲅⲟⲥ",
+        "englishTransliteration": "/synagōgos"
+      },
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Ruler of a synagogue",
+    "definition": "Ruler of a synagogue"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/tektwn",
+        "copticWord": "/ⲧⲉⲕⲧⲱⲛ",
+        "englishTransliteration": "/tektōn"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Master-builder, architect",
+    "definition": "Master-builder, architect"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/telwn/c",
+        "copticWord": "/ⲧⲉⲗⲱⲛ/ⲥ",
+        "englishTransliteration": "/telōn/s"
+      },
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Chief publican, chief toll-collector",
+    "definition": "Chief publican, chief toll-collector"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "/triklinoc",
+        "copticWord": "/ⲧⲣⲓⲕⲗⲓⲛⲟⲥ",
+        "englishTransliteration": "/triklinos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "President of a banquet, head-waiter",
+    "definition": "President of a banquet, head-waiter"
+  },
+  {
+    "headword": "ar",
+    "copticWord": "ⲁⲣ",
+    "englishTransliteration": "ar",
+    "variants": [
+      {
+        "word": "wn",
+        "copticWord": "ⲱⲛ",
+        "englishTransliteration": "ōn"
+      },
+      {
+        "word": "ontoc",
+        "copticWord": "ⲟⲛⲧⲟⲥ",
+        "englishTransliteration": "ontos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Ruler, commander, chief magistrate, governor",
+    "definition": "Ruler, commander, chief magistrate, governor"
+  },
+  {
+    "headword": "arwma",
+    "copticWord": "ⲁⲣⲱⲙⲁ",
+    "englishTransliteration": "arōma",
+    "variants": [
+      {
+        "word": "-atoc",
+        "copticWord": "-ⲁⲧⲟⲥ",
+        "englishTransliteration": "-atos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "An aromatic herb or spice",
+    "definition": "aroma."
+  },
+  {
+    "headword": "arwmatizecye",
+    "copticWord": "ⲁⲣⲱⲙⲁⲧⲓⲍⲉⲥⲏⲉ",
+    "englishTransliteration": "arōmatizesie",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "v. (w/ er-) to spice, perfume",
+    "definition": "v. (w/ er-) to spice, perfume"
+  },
+  {
+    "headword": "arwmatikoc",
+    "copticWord": "ⲁⲣⲱⲙⲁⲧⲓⲕⲟⲥ",
+    "englishTransliteration": "arōmatikos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Aromatic",
+    "definition": "Aromatic"
+  },
+  {
+    "headword": "arwoui",
+    "copticWord": "ⲁⲣⲱⲟⲩⲓ",
+    "englishTransliteration": "arōoui",
+    "variants": [
+      {
+        "word": "rwoui",
+        "copticWord": "ⲣⲱⲟⲩⲓ",
+        "englishTransliteration": "rōoui"
+      }
+    ],
+    "reference": "306b",
+    "partOfSpeech": "m",
+    "gloss": "Stubble",
+    "definition": "Stubble"
+  },
+  {
+    "headword": "ars/t",
+    "copticWord": "ⲁⲣϣ/ⲧ",
+    "englishTransliteration": "arsh/t",
+    "variants": [
+      {
+        "word": "ers/t",
+        "copticWord": "ⲉⲣϣ/ⲧ",
+        "englishTransliteration": "ersh/t"
+      }
+    ],
+    "reference": "16b",
+    "partOfSpeech": "vb",
+    "gloss": "Same as tarso, `to multiply'",
+    "definition": "Same as tarso, `to multiply'"
+  },
+  {
+    "headword": "arsin",
+    "copticWord": "ⲁⲣϣⲓⲛ",
+    "englishTransliteration": "arshin",
+    "reference": "16b",
+    "partOfSpeech": "m",
+    "gloss": "Lentil",
+    "definition": "Lentil"
+  },
+  {
+    "headword": "acron",
+    "copticWord": "ⲁⲥⲣⲟⲛ",
+    "englishTransliteration": "asron",
+    "variants": [
+      {
+        "word": "-ou",
+        "copticWord": "-ⲟⲩ",
+        "englishTransliteration": "-ou"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A plant, hazelwort",
+    "definition": "A plant, hazelwort"
+  },
+  {
+    "headword": "aceb/c",
+    "copticWord": "ⲁⲥⲉⲃ/ⲥ",
+    "englishTransliteration": "asev/s",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Ungodly, unholy, profane, sacrilegious",
+    "definition": "m. ungodly one; metaceb/c: f. Ungodliness, profanity. acyeneia: (Gk); f. Want of strength, weakness, sickness, feebleness. acyen/c: (Gk); adj. Weak, feeble, infirm, sick. aciai, aciwou (Q): (17b); vi. To be light, be relieved, be swift; vt. to lighten; ---: m. Lightness, alleviation; Q. hastiness; qen ouaciwou: adv. Lightly. acaf: (18b); n. A plant explained as `bark, rind of caper root'. acbol/: (Gk); f. Soot."
+  }
+]

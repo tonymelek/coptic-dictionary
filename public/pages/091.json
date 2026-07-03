@@ -1,0 +1,49 @@
+[
+  {
+    "headword": "c",
+    "copticWord": "ⲥ",
+    "englishTransliteration": "s",
+    "reference": "313a",
+    "gloss": "The 18th letter of alphabet called cima",
+    "definition": "The 18th letter of alphabet called cima",
+    "senses": [
+      {
+        "label": "c",
+        "gloss": "The numeral '200'",
+        "definition": "The numeral '200'"
+      }
+    ]
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ca: (313a)",
+    "definition": "m. Side, part; ebol ca-: From the side, from; keca: Other port, apart, elsewhere; nca-, ncw=: prep. Against; caca niben: On every side; caouca, capca: On a side, apart; hli nca: On any (no) side; meneca-, menencw=: prep. After (of time); menecwc: Afterward;",
+    "senses": [
+      {
+        "label": "(2)",
+        "gloss": "ca: (316a)",
+        "definition": "m., Man + gen. n-, man of, maker of, dealer in."
+      },
+      {
+        "label": "cabbaton",
+        "reference": "Gk",
+        "partOfSpeech": "m",
+        "gloss": "The Hebrew Sabath. cabe, f. cab/, pl. cabeu & sg as pl.: (319a)",
+        "definition": "m. Wise person; metcabe: f. Wisdom; ercabe: vb. To become, be wise; jinercabe: m. Becoming wise, instruction; ceb: m. Knowing, cunning person; metceb: f. Craftiness, guile; cboui: m. Disciple, pupil, apprentice; metcboui: f. State of pupilage; cbw, pl. cbwoui & sg as pl.: f. Doctrine, teaching; atcbw, metatcbw: adj. Without teaching, ignorant; ]cbw: vb. To teach, chastise; ref]cbw: m. Teacher; metref]cbw: f. Teaching; jin]cbw: m. Teaching; [icbw: vb. To get teaching; be taught; learn;",
+        "isGreek": true
+      },
+      {
+        "label": "cab/ v. cabe - Wise person (f). cab/out v. tcabo - To be learned. ref[icbw",
+        "partOfSpeech": "m",
+        "gloss": "One taught",
+        "definition": "at[icbw: adj. Untaught; man[icbw: m. Learning place. cabeu v. cabe - Wise persons."
+      },
+      {
+        "gloss": "cabo v. tcabo - To learn",
+        "definition": "cabo v. tcabo - To learn"
+      }
+    ]
+  }
+]

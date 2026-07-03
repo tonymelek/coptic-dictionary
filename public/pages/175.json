@@ -1,0 +1,98 @@
+[
+  {
+    "headword": "]",
+    "copticWord": "ϯ",
+    "englishTransliteration": "ti",
+    "gloss": "The 31st letter of the Coptic Alphabet",
+    "definition": "The 31st letter of the Coptic Alphabet"
+  },
+  {
+    "headword": "]",
+    "copticWord": "ϯ",
+    "englishTransliteration": "ti",
+    "variants": [
+      {
+        "word": "]",
+        "copticWord": "ϯ",
+        "englishTransliteration": "ti"
+      },
+      {
+        "word": "t/i=",
+        "copticWord": "ⲧ/ⲓ=",
+        "englishTransliteration": "t/i="
+      },
+      {
+        "word": "t/it=",
+        "copticWord": "ⲧ/ⲓⲧ=",
+        "englishTransliteration": "t/it="
+      },
+      {
+        "word": "(Q) toi; imperat. moi",
+        "copticWord": "(Ϧ) ⲧⲟⲓⲑ ⲓⲙⲡⲉⲣⲁⲧ. ⲙⲟⲓ",
+        "englishTransliteration": "(Kh) toith imperat. moi"
+      },
+      {
+        "word": "ma",
+        "copticWord": "ⲙⲁ",
+        "englishTransliteration": "ma"
+      },
+      {
+        "word": "m/i=",
+        "copticWord": "ⲙ/ⲓ=",
+        "englishTransliteration": "m/i="
+      },
+      {
+        "word": "m/it=",
+        "copticWord": "ⲙ/ⲓⲧ=",
+        "englishTransliteration": "m/it="
+      },
+      {
+        "word": "moit=",
+        "copticWord": "ⲙⲟⲓⲧ=",
+        "englishTransliteration": "moit="
+      }
+    ],
+    "reference": "392a",
+    "gloss": "vi. To give, pay, fight",
+    "definition": "Q. Given, being upon;",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vt. To give to",
+        "definition": "vt. To give to"
+      },
+      {
+        "label": "eten",
+        "gloss": "vi. To lay upon, command",
+        "definition": "To give into hands, entrust;"
+      },
+      {
+        "label": "ejen",
+        "gloss": "vi. To put upon, add to, on behalf of",
+        "definition": "vi. To put upon, add to, on behalf of"
+      },
+      {
+        "label": "nem",
+        "gloss": "vi. To fight with",
+        "definition": "vi. To fight with"
+      },
+      {
+        "label": "nca",
+        "gloss": "vi. To go after, pursue",
+        "definition": "vt. To give to, upon, pursue;"
+      },
+      {
+        "label": "nten",
+        "partOfSpeech": "vb",
+        "gloss": "To entrust to",
+        "definition": "To entrust to"
+      },
+      {
+        "label": "oube",
+        "partOfSpeech": "vb",
+        "gloss": "To fight against",
+        "definition": "ref]oube: m. Opponent; metref]oube: f. Oppo-"
+      }
+    ]
+  }
+]

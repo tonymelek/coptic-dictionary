@@ -1,0 +1,114 @@
+[
+  {
+    "headword": "To make",
+    "copticWord": "Ⲧⲟ ⲙⲁⲕⲉ",
+    "englishTransliteration": "To make",
+    "variants": [
+      {
+        "word": "keep alive; be alive",
+        "copticWord": "ⲕⲉⲉⲡ ⲁⲗⲓⲫⲉⲑ ⲃⲉ ⲁⲗⲓⲫⲉ",
+        "englishTransliteration": "keep alifeth ve alife"
+      }
+    ],
+    "partOfSpeech": "m",
+    "gloss": "Keeping alive, saving",
+    "definition": "reftanqo: m. Life giver, savior. tanqo= v. tanqo - To make alive. taoue- v. taouo - To send. taou/out (Q) v. taouo - To be sent."
+  },
+  {
+    "headword": "taouo",
+    "copticWord": "ⲧⲁⲟⲩⲟ",
+    "englishTransliteration": "taouo",
+    "variants": [
+      {
+        "word": "taoue",
+        "copticWord": "ⲧⲁⲟⲩⲉ",
+        "englishTransliteration": "taoue"
+      },
+      {
+        "word": "taouo=",
+        "copticWord": "ⲧⲁⲟⲩⲟ=",
+        "englishTransliteration": "taouo="
+      },
+      {
+        "word": "taou/out",
+        "note": "Q",
+        "copticWord": "ⲧⲁⲟⲩ/ⲟⲩⲧ",
+        "englishTransliteration": "taou/out"
+      }
+    ],
+    "reference": "441b",
+    "gloss": "vt. To send",
+    "definition": "put forth, produce; utter, proclaim, recount; give, say name; overthrow;",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vt. To send to, cast upon",
+        "definition": "tell to;"
+      },
+      {
+        "label": "eqoun e",
+        "gloss": "vt. To send to",
+        "definition": "vt. To send to"
+      },
+      {
+        "label": "ejen",
+        "gloss": "vt. To send upon",
+        "definition": "vt. To send upon"
+      },
+      {
+        "label": "n",
+        "gloss": "vt. To send to",
+        "definition": "vt. To send to"
+      },
+      {
+        "label": "nca",
+        "gloss": "vt. To send after",
+        "definition": "vt. To send after"
+      },
+      {
+        "label": "sa",
+        "gloss": "vt. To send to",
+        "definition": "vt. To send to"
+      },
+      {
+        "label": "ha",
+        "gloss": "vt. To sent to",
+        "definition": "vt. To sent to"
+      },
+      {
+        "label": "qajen",
+        "gloss": "vt. To send before",
+        "definition": "vt. To send before"
+      },
+      {
+        "label": "ebol",
+        "gloss": "vt. To send forth",
+        "definition": "vt. To send forth"
+      },
+      {
+        "label": "epec/t",
+        "gloss": "vt. To send, cast down",
+        "definition": "vt. To send, cast down"
+      },
+      {
+        "label": "epswi",
+        "gloss": "vt. To cast up",
+        "definition": "vt. To cast up"
+      },
+      {
+        "label": "eqr/i",
+        "gloss": "vt. To send, cast down",
+        "definition": "jintaouo: m. Explanation, recital."
+      }
+    ]
+  },
+  {
+    "headword": "tap",
+    "copticWord": "ⲧⲁⲡ",
+    "englishTransliteration": "tap",
+    "reference": "422a",
+    "partOfSpeech": "m",
+    "gloss": "Horn",
+    "definition": "Horn"
+  }
+]

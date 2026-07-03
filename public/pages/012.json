@@ -1,0 +1,212 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "apouc: (14b)",
+    "definition": "m. Bald (from ringworm)."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "apouc, -oun: (Gk)",
+    "definition": "m. Lame, without foot or feet."
+  },
+  {
+    "headword": "apovacic",
+    "copticWord": "ⲁⲡⲟⲫⲁⲥⲓⲥ",
+    "englishTransliteration": "apofasis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Sentence, decision, assertion, judgement",
+    "definition": "Sentence, decision, assertion, judgement"
+  },
+  {
+    "headword": "apuroc",
+    "copticWord": "ⲁⲡⲩⲣⲟⲥ",
+    "englishTransliteration": "apyros",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Without fire, cold, cheerless, brand-new, unsmelted",
+    "definition": "Without fire, cold, cheerless, brand-new, unsmelted"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ara: (14b)",
+    "definition": "m. Door-ring."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ara: (Gk)",
+    "definition": "prep. Since, thence."
+  },
+  {
+    "headword": "arabia",
+    "copticWord": "ⲁⲣⲁⲃⲓⲁ",
+    "englishTransliteration": "aravia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Arabia",
+    "definition": "Arabia"
+  },
+  {
+    "headword": "arabikoc",
+    "copticWord": "ⲁⲣⲁⲃⲓⲕⲟⲥ",
+    "englishTransliteration": "aravikos",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Arabic",
+    "definition": "Arabic"
+  },
+  {
+    "headword": "arabioc",
+    "copticWord": "ⲁⲣⲁⲃⲓⲟⲥ",
+    "englishTransliteration": "aravios",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Arabian",
+    "definition": "Arabian"
+  },
+  {
+    "headword": "arab/c",
+    "copticWord": "ⲁⲣⲁⲃ/ⲥ",
+    "englishTransliteration": "arav/s",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Arabic",
+    "definition": "acpi nremarab/c: f. The Arabic language."
+  },
+  {
+    "headword": "arbwt",
+    "copticWord": "ⲁⲣⲃⲱⲧ",
+    "englishTransliteration": "arvōt",
+    "variants": [
+      {
+        "word": "-ot",
+        "copticWord": "-ⲟⲧ",
+        "englishTransliteration": "-ot"
+      }
+    ],
+    "reference": "702a",
+    "partOfSpeech": "m",
+    "gloss": "Wand, staff",
+    "definition": "Wand, staff"
+  },
+  {
+    "headword": "areioc pagoc",
+    "copticWord": "ⲁⲣⲉⲓⲟⲥ ⲡⲁⲅⲟⲥ",
+    "englishTransliteration": "arios pagos",
+    "variants": [
+      {
+        "word": "arioc pagoc",
+        "copticWord": "ⲁⲣⲓⲟⲥ ⲡⲁⲅⲟⲥ",
+        "englishTransliteration": "arios pagos"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "The hill of ares at Athens",
+    "definition": "Arios Pagos."
+  },
+  {
+    "headword": "aret/",
+    "copticWord": "ⲁⲣⲉⲧ/",
+    "englishTransliteration": "aret/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Goodness, virtue, valor, excellence",
+    "definition": "Goodness, virtue, valor, excellence"
+  },
+  {
+    "headword": "aresan",
+    "copticWord": "ⲁⲣⲉϣⲁⲛ",
+    "englishTransliteration": "areshan",
+    "reference": "59a",
+    "gloss": "Conditional vbal prfx formed from 2nd present + san, sa",
+    "definition": "if."
+  },
+  {
+    "headword": "areh",
+    "copticWord": "ⲁⲣⲉϩ",
+    "englishTransliteration": "areh",
+    "reference": "707b",
+    "gloss": "vi. To guard, keep",
+    "definition": "vi. To guard, keep",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vb + d.o.",
+        "definition": "--: m. watch, guard; ma nareh: m. Watching-place; refareh: m. Watcher, guard; metrefareh: f. Watchfulness; jinareh: m. Act of watching, guarding."
+      }
+    ]
+  },
+  {
+    "headword": "ar/b",
+    "copticWord": "ⲁⲣ/ⲃ",
+    "englishTransliteration": "ar/v",
+    "variants": [
+      {
+        "word": "er/b",
+        "copticWord": "ⲉⲣ/ⲃ",
+        "englishTransliteration": "er/v"
+      },
+      {
+        "word": "r/b",
+        "copticWord": "ⲣ/ⲃ",
+        "englishTransliteration": "r/v"
+      }
+    ],
+    "reference": "15a",
+    "partOfSpeech": "m",
+    "gloss": "Pledge, deposit (of money)",
+    "definition": "Pledge, deposit (of money)"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ar/ou: (15b)",
+    "definition": "adv. Perhaps, if; eb/l ar/ou adv. Except."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ariymoc, -ou: (Gk)",
+    "definition": "m. Number, arithmetic; Numbers (biblical book). ariymou v. ariymoc - Number. ariki: (15a); m. Blame, fault; atariki: adj. Blameless; jemariki: vb. To blame, find fault; ---: m. Fault-finding. arim, ararim: (15b); n. An edible plant \"saltwort\". ar/ou, er/ou: (59a); nn mf. mostly w/ poss. prfx agreeing in gender and mostly in number w/ the subject of the clause; fellow, companion; each other, together, mutually."
+  },
+  {
+    "headword": "arictolo",
+    "copticWord": "ⲁⲣⲓⲥⲧⲟⲗⲟ",
+    "englishTransliteration": "aristolo",
+    "variants": [
+      {
+        "word": "ia",
+        "copticWord": "ⲓⲁ",
+        "englishTransliteration": "ia"
+      },
+      {
+        "word": "-ac",
+        "copticWord": "-ⲁⲥ",
+        "englishTransliteration": "-as"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "A herb used in healing of gaut, it is said that originally it was invented to ease the birth process",
+    "definition": "A herb used in healing of gaut, it is said that originally it was invented to ease the birth process"
+  }
+]

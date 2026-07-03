@@ -1,0 +1,29 @@
+[
+  {
+    "headword": "epivanioc v. epivaneia - Epiphany. eprwsi v. rwsi - Sufficiently. epouei v. ouei - To a distance. epouranion v. epouranioc - Heavenly. epouranioc",
+    "copticWord": "ⲉⲡⲓⲫⲁⲛⲓⲟⲥ ⲫ. ⲉⲡⲓⲫⲁⲛⲉⲓⲁ - Ⲉⲡⲓⲡϩⲁⲛⲏ. ⲉⲡⲣⲱϣⲓ ⲫ. ⲣⲱϣⲓ - ϢⲩϤϤⲓⲥⲓⲉⲛⲧⲗⲏ. ⲉⲡⲟⲩⲉⲓ ⲫ. ⲟⲩⲉⲓ - Ⲧⲟ ⲁ ⲇⲓϣⲧⲁⲛⲥⲉ. ⲉⲡⲟⲩⲣⲁⲛⲓⲟⲛ ⲫ. ⲉⲡⲟⲩⲣⲁⲛⲓⲟⲥ - Ϩⲉⲁⲫⲉⲛⲗⲏ. ⲉⲡⲟⲩⲣⲁⲛⲓⲟⲥ",
+    "englishTransliteration": "epifanios f. epifania - Epiphani. eprōshi f. rōshi - ShyFFisientli. epoui f. oui - To a dishtanse. epouranion f. epouranios - Heafenli. epouranios",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Heavenly",
+    "definition": "Heavenly"
+  },
+  {
+    "headword": "epwmic",
+    "copticWord": "ⲉⲡⲱⲙⲓⲥ",
+    "englishTransliteration": "epōmis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Part of the woman tunic that was fastened on the shoulder by brooches, shoulder-strap",
+    "definition": "i.e. dress, garment."
+  }
+]

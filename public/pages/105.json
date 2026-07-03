@@ -1,0 +1,55 @@
+[
+  {
+    "headword": "cwrh",
+    "copticWord": "ⲥⲱⲣϩ",
+    "englishTransliteration": "sōrh",
+    "variants": [
+      {
+        "word": "carh-; cahr",
+        "note": "Q",
+        "copticWord": "ⲥⲁⲣϩ-ⲑ ⲥⲁϩⲣ",
+        "englishTransliteration": "sarh-th sahr"
+      },
+      {
+        "word": "carh",
+        "note": "Q",
+        "copticWord": "ⲥⲁⲣϩ",
+        "englishTransliteration": "sarh"
+      },
+      {
+        "word": "crah",
+        "note": "Q",
+        "copticWord": "ⲥⲣⲁϩ",
+        "englishTransliteration": "srah"
+      }
+    ],
+    "reference": "386a",
+    "gloss": "vi. To sweep",
+    "definition": "vi. To sweep"
+  },
+  {
+    "headword": "cwc",
+    "copticWord": "ⲥⲱⲥ",
+    "englishTransliteration": "sōs",
+    "variants": [
+      {
+        "word": "cwci",
+        "copticWord": "ⲥⲱⲥⲓ",
+        "englishTransliteration": "sōsi"
+      },
+      {
+        "word": "coci",
+        "copticWord": "ⲥⲟⲥⲓ",
+        "englishTransliteration": "sosi"
+      },
+      {
+        "word": "coc=",
+        "copticWord": "ⲥⲟⲥ=",
+        "englishTransliteration": "sos="
+      }
+    ],
+    "reference": "358a",
+    "gloss": "vi To be thrown, upset",
+    "definition": "vt. to overthrow."
+  }
+]

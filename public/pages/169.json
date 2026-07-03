@@ -1,0 +1,83 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "jwrj, jerj-, jorj=, (Q) jorj: (830a)",
+    "definition": "vi. To waylay, hunt; ---: n. Snare; refjwrj: m. Hunter; jorjc: f. Ambush, snare; jer/j: m. Hunter."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "jwrj, jorj=, (Q) jorj: (831a)",
+    "definition": "vt. To prepare, provide."
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "jwrj, jorj, jorj=, (Q) jorj: (831b)",
+    "definition": "vi. To be inhabited."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "jwt: (791a)",
+    "definition": "f. Pillar."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "jwt: (794b)",
+    "definition": "adj. Twenty."
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "jwt: (833a)",
+    "definition": "f. Drinking trough."
+  },
+  {
+    "headword": "jwth",
+    "copticWord": "ϫⲱⲧϩ",
+    "englishTransliteration": "jōth",
+    "variants": [
+      {
+        "word": "[wth",
+        "copticWord": "ϭⲱⲧϩ",
+        "englishTransliteration": "chōth"
+      },
+      {
+        "word": "jwht",
+        "copticWord": "ϫⲱϩⲧ",
+        "englishTransliteration": "jōht"
+      },
+      {
+        "word": "joth=",
+        "copticWord": "ϫⲟⲧϩ=",
+        "englishTransliteration": "joth="
+      },
+      {
+        "word": "(Q) joth",
+        "copticWord": "(Ϧ) ϫⲟⲧϩ",
+        "englishTransliteration": "(Kh) joth"
+      }
+    ],
+    "reference": "834a",
+    "gloss": "vi. To wound, pierce",
+    "definition": "---: m. Pierced place, hole."
+  },
+  {
+    "headword": "jwou",
+    "copticWord": "ϫⲱⲟⲩ",
+    "englishTransliteration": "jōou",
+    "reference": "793b",
+    "partOfSpeech": "m",
+    "gloss": "Generation",
+    "definition": "Generation"
+  }
+]

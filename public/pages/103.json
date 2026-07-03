@@ -1,0 +1,36 @@
+[
+  {
+    "headword": "cwbi",
+    "copticWord": "ⲥⲱⲃⲓ",
+    "englishTransliteration": "sōvi",
+    "reference": "320b",
+    "gloss": "vi. To laugh, play",
+    "definition": "vt. to deride, mock;",
+    "senses": [
+      {
+        "label": "eqoun e",
+        "partOfSpeech": "vb",
+        "gloss": "To laugh at",
+        "definition": "To laugh at"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To laugh at",
+        "definition": "To laugh at"
+      },
+      {
+        "label": "nem",
+        "partOfSpeech": "vb",
+        "gloss": "To sport with",
+        "definition": "To sport with"
+      },
+      {
+        "label": "nca",
+        "partOfSpeech": "vb",
+        "gloss": "To laugh at",
+        "definition": "To laugh at"
+      }
+    ]
+  }
+]

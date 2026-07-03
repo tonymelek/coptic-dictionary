@@ -1,0 +1,25 @@
+[
+  {
+    "headword": "qlij v. qrajrej - Tooth ache. qmom",
+    "copticWord": "ϧⲗⲓϫ ⲫ. ϧⲣⲁϫⲣⲉϫ - Ⲧⲟⲟⲧϩ ⲁⲥϩⲉ. ϧⲙⲟⲙ",
+    "englishTransliteration": "khleeg f. khrajrej - Tooth ashe. khmom",
+    "variants": [
+      {
+        "word": "(Q) q/m",
+        "copticWord": "(Ϧ) ϧ/ⲙ",
+        "englishTransliteration": "(Kh) kh/m"
+      }
+    ],
+    "reference": "677a",
+    "gloss": "vi. To be hot",
+    "definition": "---: m. Heat, fever;",
+    "senses": [
+      {
+        "label": "]qmom",
+        "partOfSpeech": "vb",
+        "gloss": "To give heat, burn",
+        "definition": "[iqmom: vb. To get heat, be warmed; qemi: m. Heat, fever."
+      }
+    ]
+  }
+]

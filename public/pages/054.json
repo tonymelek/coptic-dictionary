@@ -1,0 +1,175 @@
+[
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "laji: (151a)",
+    "definition": "n. Impudent, persistent person; (w/ er-): vb. To importune metlaji: f. Impudence, persistence."
+  },
+  {
+    "headword": "lajlej",
+    "copticWord": "ⲗⲁϫⲗⲉϫ",
+    "englishTransliteration": "lajlej",
+    "reference": "152b",
+    "partOfSpeech": "m",
+    "gloss": "Girder, joint, frame",
+    "definition": "Girder, joint, frame"
+  },
+  {
+    "headword": "la[ou",
+    "copticWord": "ⲗⲁϭⲟⲩ",
+    "englishTransliteration": "lachou",
+    "reference": "151b",
+    "gloss": "pl. Among implements of torture",
+    "definition": "pl. Among implements of torture"
+  },
+  {
+    "headword": "leban",
+    "copticWord": "ⲗⲉⲃⲁⲛ",
+    "englishTransliteration": "levan",
+    "variants": [
+      {
+        "word": "labw",
+        "copticWord": "ⲗⲁⲃⲱ",
+        "englishTransliteration": "lavō"
+      }
+    ],
+    "reference": "137b",
+    "partOfSpeech": "m",
+    "gloss": "Ship's hauling cable",
+    "definition": "Ship's hauling cable"
+  },
+  {
+    "headword": "leb/c",
+    "copticWord": "ⲗⲉⲃ/ⲥ",
+    "englishTransliteration": "lev/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Kettle, cauldron, basin",
+    "definition": "an instrument of torture."
+  },
+  {
+    "headword": "leggerion",
+    "copticWord": "ⲗⲉⲅⲅⲉⲣⲓⲟⲛ",
+    "englishTransliteration": "lengerion",
+    "variants": [
+      {
+        "word": "laggouriom",
+        "copticWord": "ⲗⲁⲅⲅⲟⲩⲣⲓⲟⲙ",
+        "englishTransliteration": "langouriom"
+      }
+    ],
+    "gloss": "(Lat)",
+    "definition": "(Lat)"
+  },
+  {
+    "headword": "legewn",
+    "copticWord": "ⲗⲉⲅⲉⲱⲛ",
+    "englishTransliteration": "legeōn",
+    "gloss": "(Lat)",
+    "definition": "f. Legion, band of soldiers."
+  },
+  {
+    "headword": "leitourgia",
+    "copticWord": "ⲗⲉⲓⲧⲟⲩⲣⲅⲓⲁ",
+    "englishTransliteration": "litourgia",
+    "variants": [
+      {
+        "word": "litourgia",
+        "copticWord": "ⲗⲓⲧⲟⲩⲣⲅⲓⲁ",
+        "englishTransliteration": "litourgia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Liturgy, public service, service, worship, ministry",
+    "definition": "litourgoc: m. One who performs a liturgy, public servant, minister."
+  },
+  {
+    "headword": "lei'anon",
+    "copticWord": "ⲗⲉⲓⲯⲁⲛⲟⲛ",
+    "englishTransliteration": "lipsanon",
+    "variants": [
+      {
+        "word": "lu'anon",
+        "copticWord": "ⲗⲩⲯⲁⲛⲟⲛ",
+        "englishTransliteration": "lypsanon"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Relics of saints or martyrs, remains of the dead",
+    "definition": "Relics of saints or martyrs, remains of the dead"
+  },
+  {
+    "headword": "leifi",
+    "copticWord": "ⲗⲉⲓϤⲓ",
+    "englishTransliteration": "liFi",
+    "reference": "148b",
+    "partOfSpeech": "m",
+    "gloss": "A fish cyprinus niloticus",
+    "definition": "A fish cyprinus niloticus"
+  },
+  {
+    "headword": "lele",
+    "copticWord": "ⲗⲉⲗⲉ",
+    "englishTransliteration": "lele",
+    "reference": "141a",
+    "gloss": "vi. To wander about",
+    "definition": "--- ebol: vb. To wander forth, about; metreflele ebol: f. Wandering about."
+  },
+  {
+    "headword": "lenji",
+    "copticWord": "ⲗⲉⲛϫⲓ",
+    "englishTransliteration": "lenji",
+    "reference": "144a",
+    "partOfSpeech": "m",
+    "gloss": "Coat of mail, cuirass",
+    "definition": "Coat of mail, cuirass"
+  },
+  {
+    "headword": "lexikon",
+    "copticWord": "ⲗⲉⲝⲓⲕⲟⲛ",
+    "englishTransliteration": "leksikon",
+    "variants": [
+      {
+        "word": "-oc",
+        "copticWord": "-ⲟⲥ",
+        "englishTransliteration": "-os"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Dictionary, lexicon",
+    "definition": "lit. wordy."
+  },
+  {
+    "headword": "leoc",
+    "copticWord": "ⲗⲉⲟⲥ",
+    "englishTransliteration": "leos",
+    "reference": "143b",
+    "partOfSpeech": "n",
+    "gloss": "Earring, bracelet",
+    "definition": "Earring, bracelet"
+  },
+  {
+    "headword": "lepton",
+    "copticWord": "ⲗⲉⲡⲧⲟⲛ",
+    "englishTransliteration": "lepton",
+    "variants": [
+      {
+        "word": "-oc",
+        "copticWord": "-ⲟⲥ",
+        "englishTransliteration": "-os"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "A greek coin of small denomination",
+    "definition": "fragment, morsel. lepasi: (144b); pl. Trunks of trees."
+  }
+]

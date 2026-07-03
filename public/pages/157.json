@@ -1,0 +1,125 @@
+[
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "hi, ehi, nhi-, hiwt=: (643b)",
+    "definition": "Prep. On, at, in; concering; with; from; out of; under, in time of, in presence of; at time of; and, or;",
+    "senses": [
+      {
+        "label": "hinai",
+        "gloss": "Thus",
+        "definition": "Thus"
+      },
+      {
+        "label": "ebol hi",
+        "gloss": "From off, from",
+        "definition": "From off, from"
+      },
+      {
+        "label": "epec/t hi",
+        "gloss": "Down from off",
+        "definition": "Down from off"
+      },
+      {
+        "label": "ehr/i hi",
+        "gloss": "Down from",
+        "definition": "Down from"
+      },
+      {
+        "label": "nqr/i hi",
+        "gloss": "Upon, in",
+        "definition": "Upon, in"
+      }
+    ]
+  },
+  {
+    "headword": "hi alla v. la - To slander. hiar",
+    "copticWord": "ϩⲓ ⲁⲗⲗⲁ ⲫ. ⲗⲁ - Ⲧⲟ ϣⲗⲁⲛⲇⲉⲣ. ϩⲓⲁⲣ",
+    "englishTransliteration": "hi alla f. la - To shlander. hiar",
+    "variants": [
+      {
+        "word": "/ v. hioui - To make begining. hie",
+        "copticWord": "/ ⲫ. ϩⲓⲟⲩⲓ - Ⲧⲟ ⲙⲁⲕⲉ ⲃⲉⲅⲓⲛⲓⲛⲅ. ϩⲓⲉ",
+        "englishTransliteration": "/ f. hioui - To make vegining. hie"
+      },
+      {
+        "word": "hi/",
+        "copticWord": "ϩⲓ/",
+        "englishTransliteration": "hi/"
+      },
+      {
+        "type": "pl.",
+        "word": "hi/ou",
+        "copticWord": "ϩⲓ/ⲟⲩ",
+        "englishTransliteration": "hi/ou"
+      }
+    ],
+    "reference": "645b",
+    "gloss": "Rudder",
+    "definition": "athi/: Adj. Rudderless."
+  },
+  {
+    "headword": "hi/b",
+    "copticWord": "ϩⲓ/ⲃ",
+    "englishTransliteration": "hi/v",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "hiebi",
+        "copticWord": "ϩⲓⲉⲃⲓ",
+        "englishTransliteration": "hievi"
+      }
+    ],
+    "reference": "652b",
+    "partOfSpeech": "m",
+    "gloss": "Lamb",
+    "definition": "Lamb"
+  },
+  {
+    "headword": "hik",
+    "copticWord": "ϩⲓⲕ",
+    "englishTransliteration": "hik",
+    "reference": "661a",
+    "partOfSpeech": "m",
+    "gloss": "Magic",
+    "definition": "Magic",
+    "senses": [
+      {
+        "label": "erhik",
+        "partOfSpeech": "vb",
+        "gloss": "To bewitch, enchant",
+        "definition": "referhik: m. Wizard, enchanter."
+      }
+    ]
+  },
+  {
+    "headword": "hilakmi",
+    "copticWord": "ϩⲓⲗⲁⲕⲙⲓ",
+    "englishTransliteration": "hilakmi",
+    "variants": [
+      {
+        "word": "hulakmi",
+        "copticWord": "ϩⲩⲗⲁⲕⲙⲓ",
+        "englishTransliteration": "hylakmi"
+      },
+      {
+        "word": "halakmi",
+        "copticWord": "ϩⲁⲗⲁⲕⲙⲓ",
+        "englishTransliteration": "halakmi"
+      }
+    ],
+    "reference": "668b",
+    "partOfSpeech": "m",
+    "gloss": "Blear-eyed person. him/ v. (1)h/mi - Fare. hin: (685a)",
+    "definition": "m. Vessel, cup; liquid measure;",
+    "senses": [
+      {
+        "label": "senhin",
+        "partOfSpeech": "m",
+        "gloss": "Divination, lit. inquiring of cup",
+        "definition": "refsenhin: m. Diviner; ersenhin: vb. To be diviner."
+      }
+    ]
+  }
+]

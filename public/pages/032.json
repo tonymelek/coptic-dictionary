@@ -1,0 +1,202 @@
+[
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "variants": [
+      {
+        "word": "malwtoc",
+        "copticWord": "ⲙⲁⲗⲱⲧⲟⲥ",
+        "englishTransliteration": "malōtos"
+      },
+      {
+        "word": "ai",
+        "copticWord": "ⲁⲓ",
+        "englishTransliteration": "ai"
+      },
+      {
+        "word": "malwtoc",
+        "copticWord": "ⲙⲁⲗⲱⲧⲟⲥ",
+        "englishTransliteration": "malōtos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Taken by the spear, captive, prisoner",
+    "definition": "e,malwcia: f. Captivity, body of captives."
+  },
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "variants": [
+      {
+        "word": "wmen",
+        "copticWord": "ⲱⲙⲉⲛ",
+        "englishTransliteration": "ōmen"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To have, hold, keep, have control of",
+    "definition": "To have, hold, keep, have control of"
+  },
+  {
+    "headword": "ew",
+    "copticWord": "ⲉⲱ",
+    "englishTransliteration": "eō",
+    "variants": [
+      {
+        "word": "iw",
+        "copticWord": "ⲓⲱ",
+        "englishTransliteration": "iō"
+      },
+      {
+        "word": "ia",
+        "copticWord": "ⲓⲁ",
+        "englishTransliteration": "ia"
+      },
+      {
+        "type": "pl.",
+        "word": "eeu",
+        "copticWord": "ⲉⲉⲩ",
+        "englishTransliteration": "eev"
+      },
+      {
+        "word": "eheu & g as pl",
+        "copticWord": "ⲉϩⲉⲩ & ⲅ ⲁϣ ⲡⲗ",
+        "englishTransliteration": "ehev & g ash pl"
+      }
+    ],
+    "reference": "75b",
+    "partOfSpeech": "mf",
+    "gloss": "Ass, donkey",
+    "definition": "Ass, donkey",
+    "senses": [
+      {
+        "label": "ia ntoou",
+        "partOfSpeech": "n",
+        "gloss": "Desert, wild ass",
+        "definition": "Desert, wild ass"
+      },
+      {
+        "label": "ew nchimi",
+        "partOfSpeech": "n",
+        "gloss": "She-ass",
+        "definition": "She-ass"
+      }
+    ]
+  },
+  {
+    "headword": "ewn",
+    "copticWord": "ⲉⲱⲛ",
+    "englishTransliteration": "eōn",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Eon, age",
+    "definition": "Eon, age"
+  },
+  {
+    "headword": "ewnion",
+    "copticWord": "ⲉⲱⲛⲓⲟⲛ",
+    "englishTransliteration": "eōnion",
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Lasting, eternal",
+    "definition": "Lasting, eternal"
+  },
+  {
+    "headword": "eso",
+    "copticWord": "ⲉϣⲟ",
+    "englishTransliteration": "esho",
+    "variants": [
+      {
+        "word": "so",
+        "copticWord": "ϣⲟ",
+        "englishTransliteration": "sho"
+      }
+    ],
+    "reference": "63b",
+    "partOfSpeech": "m",
+    "gloss": "Bran",
+    "definition": "Bran"
+  },
+  {
+    "headword": "esou",
+    "copticWord": "ⲉϣⲟⲩ",
+    "englishTransliteration": "eshou",
+    "variants": [
+      {
+        "word": "e[ou",
+        "copticWord": "ⲉϭⲟⲩ",
+        "englishTransliteration": "echou"
+      }
+    ],
+    "reference": "65a",
+    "partOfSpeech": "f",
+    "gloss": "Tongs, pincers",
+    "definition": "Tongs, pincers"
+  },
+  {
+    "headword": "esw",
+    "copticWord": "ⲉϣⲱ",
+    "englishTransliteration": "eshō",
+    "variants": [
+      {
+        "word": "esau",
+        "copticWord": "ⲉϣⲁⲩ",
+        "englishTransliteration": "eshav"
+      },
+      {
+        "type": "pl.",
+        "word": "esau",
+        "copticWord": "ⲉϣⲁⲩ",
+        "englishTransliteration": "eshav"
+      }
+    ],
+    "reference": "63a",
+    "partOfSpeech": "f",
+    "gloss": "Sow, swine",
+    "definition": "Sow, swine"
+  },
+  {
+    "headword": "efracou",
+    "copticWord": "ⲉϤⲣⲁⲥⲟⲩ",
+    "englishTransliteration": "eFrasou",
+    "reference": "64a",
+    "partOfSpeech": "m",
+    "gloss": "A plant -- abrotonum, artemisia",
+    "definition": "A plant -- abrotonum, artemisia"
+  },
+  {
+    "headword": "ehyori v. hyo - Mare. ehywr v. hyo - Horses. ehe",
+    "copticWord": "ⲉϩⲏⲟⲣⲓ ⲫ. ϩⲏⲟ - Ⲙⲁⲣⲉ. ⲉϩⲏⲱⲣ ⲫ. ϩⲏⲟ - Ϩⲟⲣϣⲉϣ. ⲉϩⲉ",
+    "englishTransliteration": "ehiori f. hio - Mare. ehiōr f. hio - Horshesh. ehe",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "eheu",
+        "copticWord": "ⲉϩⲉⲩ",
+        "englishTransliteration": "ehev"
+      },
+      {
+        "word": "ehwou",
+        "copticWord": "ⲉϩⲱⲟⲩ",
+        "englishTransliteration": "ehōou"
+      },
+      {
+        "word": "eheou",
+        "copticWord": "ⲉϩⲉⲟⲩ",
+        "englishTransliteration": "eheou"
+      }
+    ],
+    "reference": "64a",
+    "partOfSpeech": "f",
+    "gloss": "Ox, cow",
+    "definition": "Ox, cow"
+  }
+]

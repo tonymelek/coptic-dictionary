@@ -1,0 +1,138 @@
+[
+  {
+    "headword": "t",
+    "copticWord": "ⲧ",
+    "englishTransliteration": "t",
+    "reference": "389a",
+    "gloss": "19th letter of the Coptic Alphabet",
+    "definition": "19th letter of the Coptic Alphabet",
+    "senses": [
+      {
+        "label": "t",
+        "gloss": "The numeral 300",
+        "definition": "The numeral 300"
+      }
+    ]
+  },
+  {
+    "headword": "tabir",
+    "copticWord": "ⲧⲁⲃⲓⲣ",
+    "englishTransliteration": "tavir",
+    "reference": "400b",
+    "partOfSpeech": "m",
+    "gloss": "Sanctuary",
+    "definition": "Sanctuary"
+  },
+  {
+    "headword": "tabteb",
+    "copticWord": "ⲧⲁⲃⲧⲉⲃ",
+    "englishTransliteration": "tavtev",
+    "reference": "401b",
+    "gloss": "vi. To form, compound, invest",
+    "definition": "vi. To form, compound, invest"
+  },
+  {
+    "headword": "tai",
+    "copticWord": "ⲧⲁⲓ",
+    "englishTransliteration": "tai",
+    "reference": "390a",
+    "partOfSpeech": "adv",
+    "gloss": "Here",
+    "definition": "Here"
+  },
+  {
+    "headword": "taio",
+    "copticWord": "ⲧⲁⲓⲟ",
+    "englishTransliteration": "taio",
+    "variants": [
+      {
+        "word": "taie",
+        "copticWord": "ⲧⲁⲓⲉ",
+        "englishTransliteration": "taie"
+      },
+      {
+        "word": "taio=",
+        "copticWord": "ⲧⲁⲓⲟ=",
+        "englishTransliteration": "taio="
+      },
+      {
+        "word": "tai/out",
+        "note": "Q",
+        "copticWord": "ⲧⲁⲓ/ⲟⲩⲧ",
+        "englishTransliteration": "tai/out"
+      }
+    ],
+    "reference": "390b",
+    "gloss": "vt. To honor, pay respect to, adorn",
+    "definition": "(Q) honored, excellent, precious; --- nten: vb. To be honered by, with;",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Honor",
+        "definition": "complimentary gift; maitaio: adj. honor-loving; ]taio: vb. To give honor, gift;"
+      },
+      {
+        "label": "[itaio",
+        "partOfSpeech": "vb",
+        "gloss": "To receive honor, gift",
+        "definition": "To receive honor, gift"
+      }
+    ]
+  },
+  {
+    "headword": "tak/out (Q) v. tako - To be destroyed. tako",
+    "copticWord": "ⲧⲁⲕ/ⲟⲩⲧ (Ϧ) ⲫ. ⲧⲁⲕⲟ - Ⲧⲟ ⲃⲉ ⲇⲉϣⲧⲣⲟⲏⲉⲇ. ⲧⲁⲕⲟ",
+    "englishTransliteration": "tak/out (Kh) f. tako - To ve deshtroied. tako",
+    "variants": [
+      {
+        "word": "take",
+        "copticWord": "ⲧⲁⲕⲉ",
+        "englishTransliteration": "take"
+      },
+      {
+        "word": "tako=",
+        "copticWord": "ⲧⲁⲕⲟ=",
+        "englishTransliteration": "tako="
+      },
+      {
+        "word": "tak/out",
+        "copticWord": "ⲧⲁⲕ/ⲟⲩⲧ",
+        "englishTransliteration": "tak/out"
+      }
+    ],
+    "reference": "405a",
+    "senses": [
+      {
+        "gloss": "vt. To destroy, lose",
+        "definition": "vt. To destroy, lose"
+      },
+      {
+        "label": "vi",
+        "gloss": "e-: vt. To lose against",
+        "definition": "To perish, be lost, destroy, corrupt;"
+      },
+      {
+        "label": "ehr/i ejen",
+        "gloss": "vi. To perish upon, for",
+        "definition": "vi. To perish upon, for"
+      },
+      {
+        "label": "nten",
+        "gloss": "vi. To perish away from",
+        "definition": "---: m. Perdition;"
+      },
+      {
+        "label": "attako",
+        "partOfSpeech": "adj",
+        "gloss": "imperishable",
+        "definition": "imperishable"
+      },
+      {
+        "label": "metattako",
+        "partOfSpeech": "f",
+        "gloss": "Incorruption",
+        "definition": "reftako: m. Destroyer; adj. perishable; jintako: m. Destruction."
+      }
+    ]
+  }
+]

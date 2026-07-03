@@ -1,0 +1,48 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "jom: (770b)",
+    "definition": "f. Cauldron, basin."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "jom: (815b)",
+    "definition": "f. Power, strength;",
+    "senses": [
+      {
+        "label": "atjom",
+        "partOfSpeech": "adj",
+        "gloss": "Powerless, unable",
+        "definition": "n. Impotence; remnjom: m. mighty man; iri, er jom: vb. To do mighty deeds, wonders;"
+      },
+      {
+        "label": "]jom",
+        "partOfSpeech": "vb",
+        "gloss": "To give power",
+        "definition": "ouon sjom: vb. There is power, have power;"
+      },
+      {
+        "label": "mmon sjom",
+        "partOfSpeech": "vb",
+        "gloss": "There is not power, have not power",
+        "definition": "There is not power, have not power"
+      },
+      {
+        "label": "[ijom",
+        "partOfSpeech": "vb",
+        "gloss": "To get strength",
+        "definition": "To get strength"
+      },
+      {
+        "label": "jemjom",
+        "partOfSpeech": "vb",
+        "gloss": "To find power, be strong, be able",
+        "definition": "To find power, be strong, be able"
+      }
+    ]
+  }
+]

@@ -1,0 +1,295 @@
+[
+  {
+    "headword": "a",
+    "copticWord": "ⲁ",
+    "englishTransliteration": "a",
+    "reference": "1a",
+    "gloss": "First letter of the alphabet",
+    "definition": "a: One;",
+    "senses": [
+      {
+        "label": "a",
+        "gloss": "Thousand",
+        "definition": "Thousand"
+      }
+    ]
+  },
+  {
+    "headword": "a",
+    "copticWord": "ⲁ",
+    "englishTransliteration": "a",
+    "reference": "1a",
+    "gloss": "vbal prfx derived from iri, it characterizes",
+    "definition": "vbal prfx derived from iri, it characterizes",
+    "senses": [
+      {
+        "label": "a",
+        "gloss": "Perfect tense,",
+        "definition": "Perfect tense,"
+      },
+      {
+        "label": "b",
+        "gloss": "Pluperfect tense,",
+        "definition": "Pluperfect tense,"
+      },
+      {
+        "label": "c",
+        "gloss": "Aorist tense",
+        "definition": "Aorist tense"
+      }
+    ]
+  },
+  {
+    "headword": "a",
+    "copticWord": "ⲁ",
+    "englishTransliteration": "a",
+    "reference": "1a",
+    "gloss": "imperat prfx of vbs",
+    "definition": "lo, nau, ouwm, ouwn; or alioui, amou and derivatives, ari, au."
+  },
+  {
+    "headword": "a",
+    "copticWord": "ⲁ",
+    "englishTransliteration": "a",
+    "variants": [
+      {
+        "word": "au",
+        "copticWord": "ⲁⲩ",
+        "englishTransliteration": "av"
+      }
+    ],
+    "reference": "1a",
+    "gloss": "adv of indefinitness \"about\", often with n- prfx",
+    "definition": "adv of indefinitness \"about\", often with n- prfx"
+  },
+  {
+    "headword": "a",
+    "copticWord": "ⲁ",
+    "englishTransliteration": "a",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "neg prfx \"without, un-\"",
+    "definition": "neg prfx \"without, un-\""
+  },
+  {
+    "headword": "aaf",
+    "copticWord": "ⲁⲁϤ",
+    "englishTransliteration": "aaF",
+    "gloss": "Fly",
+    "definition": "Fly",
+    "crossReference": {
+      "target": "af",
+      "gloss": "Fly"
+    }
+  },
+  {
+    "headword": "abayra",
+    "copticWord": "ⲁⲃⲁⲏⲣⲁ",
+    "englishTransliteration": "avaira",
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Bridge, dam",
+    "definition": "Lit. 'without base'."
+  },
+  {
+    "headword": "abakicye",
+    "copticWord": "ⲁⲃⲁⲕⲓⲥⲏⲉ",
+    "englishTransliteration": "avakisie",
+    "reference": "Gk?",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Wild gum",
+    "definition": "Wild gum"
+  },
+  {
+    "headword": "abaj/ini",
+    "copticWord": "ⲁⲃⲁϫ/ⲓⲛⲓ",
+    "englishTransliteration": "avaj/ini",
+    "variants": [
+      {
+        "word": "-jini",
+        "copticWord": "-ϫⲓⲛⲓ",
+        "englishTransliteration": "-jini"
+      },
+      {
+        "word": "bajini",
+        "copticWord": "ⲃⲁϫⲓⲛⲓ",
+        "englishTransliteration": "vajini"
+      },
+      {
+        "word": "-j/ini",
+        "copticWord": "-ϫ/ⲓⲛⲓ",
+        "englishTransliteration": "-j/ini"
+      },
+      {
+        "word": "-j/ni",
+        "copticWord": "-ϫ/ⲛⲓ",
+        "englishTransliteration": "-j/ni"
+      }
+    ],
+    "reference": "3a",
+    "partOfSpeech": "mf",
+    "gloss": "Glass, an object of glass, a thing seen in glass",
+    "definition": "canabaj/ini: m. Glass-blower or seller."
+  },
+  {
+    "headword": "abba",
+    "copticWord": "ⲁⲃⲃⲁ",
+    "englishTransliteration": "ava",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Father",
+    "definition": "a title of respect given to elderly monks, abbot, or superior of a monastery."
+  },
+  {
+    "headword": "abit",
+    "copticWord": "ⲁⲃⲓⲧ",
+    "englishTransliteration": "avit",
+    "reference": "2b",
+    "partOfSpeech": "n",
+    "gloss": "Monday",
+    "definition": "Monday"
+  },
+  {
+    "headword": "abot",
+    "copticWord": "ⲁⲃⲟⲧ",
+    "englishTransliteration": "avot",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "ab/t",
+        "copticWord": "ⲁⲃ/ⲧ",
+        "englishTransliteration": "av/t"
+      },
+      {
+        "type": "sg as pl"
+      }
+    ],
+    "reference": "53b",
+    "partOfSpeech": "m",
+    "gloss": "Month",
+    "definition": "Month"
+  },
+  {
+    "headword": "aboui",
+    "copticWord": "ⲁⲃⲟⲩⲓ",
+    "englishTransliteration": "avoui",
+    "gloss": "Flesh",
+    "definition": "Flesh",
+    "crossReference": {
+      "target": "af",
+      "gloss": "Flesh"
+    }
+  },
+  {
+    "headword": "abrem",
+    "copticWord": "ⲁⲃⲣⲉⲙ",
+    "englishTransliteration": "avrem",
+    "reference": "2b",
+    "partOfSpeech": "n",
+    "gloss": "Something cooked, baked, ripe. abraciwn: (Gk?)",
+    "definition": "n. The abundance of grass and plants."
+  },
+  {
+    "headword": "abrilloc",
+    "copticWord": "ⲁⲃⲣⲓⲗⲗⲟⲥ",
+    "englishTransliteration": "avrillos",
+    "reference": "Gk?",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "The month 'April'. abcwn, aucon: (2b)",
+    "definition": "m. Wild mint."
+  },
+  {
+    "headword": "abw",
+    "copticWord": "ⲁⲃⲱ",
+    "englishTransliteration": "avō",
+    "reference": "2a",
+    "partOfSpeech": "f",
+    "gloss": "Dragnet, net",
+    "definition": "Dragnet, net"
+  },
+  {
+    "headword": "abwk",
+    "copticWord": "ⲁⲃⲱⲕ",
+    "englishTransliteration": "avōk",
+    "variants": [
+      {
+        "word": "abok",
+        "note": "seldom",
+        "copticWord": "ⲁⲃⲟⲕ",
+        "englishTransliteration": "avok"
+      },
+      {
+        "type": "f.",
+        "word": "aboki",
+        "copticWord": "ⲁⲃⲟⲕⲓ",
+        "englishTransliteration": "avoki"
+      },
+      {
+        "type": "pl.",
+        "word": "aboki",
+        "copticWord": "ⲁⲃⲟⲕⲓ",
+        "englishTransliteration": "avoki"
+      },
+      {
+        "type": "sg as pl"
+      }
+    ],
+    "reference": "2b",
+    "partOfSpeech": "m",
+    "gloss": "Crow. raven",
+    "definition": "Crow. raven"
+  },
+  {
+    "headword": "agayoc",
+    "copticWord": "ⲁⲅⲁⲏⲟⲥ",
+    "englishTransliteration": "agaios",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      },
+      {
+        "type": "f.",
+        "word": "-y/",
+        "copticWord": "-ⲏ/",
+        "englishTransliteration": "-i/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "good, righteous, noble",
+    "definition": "good, righteous, noble"
+  },
+  {
+    "headword": "agalma",
+    "copticWord": "ⲁⲅⲁⲗⲙⲁ",
+    "englishTransliteration": "agalma",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Unknown",
+    "definition": "Unknown"
+  },
+  {
+    "headword": "agap/",
+    "copticWord": "ⲁⲅⲁⲡ/",
+    "englishTransliteration": "agap/",
+    "variants": [
+      {
+        "word": "-/c",
+        "copticWord": "-/ⲥ",
+        "englishTransliteration": "-/s"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Love, brotherly love, love of God, charity, alms, a love feast",
+    "definition": "agap/toc: adj. beloved; eragapan: vb. To love."
+  }
+]

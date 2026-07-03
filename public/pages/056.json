@@ -1,0 +1,95 @@
+[
+  {
+    "headword": "lu",
+    "copticWord": "ⲗⲩ",
+    "englishTransliteration": "ly",
+    "variants": [
+      {
+        "word": "nia",
+        "copticWord": "ⲛⲓⲁ",
+        "englishTransliteration": "nia"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Lampstand, candlestick, menorah",
+    "definition": "Lampstand, candlestick, menorah"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "lwbs, lobs=, lobs (Q), lops (Q): (137b)",
+    "definition": "vi. To be hot, glow; vt. (rare) To burn, heat; lobs n,rwm: adj. Glowing with fire, red hot;",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Glow",
+        "definition": "lebs, leps: m. Heating material, fuel, twigs, brushwood."
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "lwbs: (138a)",
+    "definition": "m. Crown, coping, battlement (of roof); crown, consummation, interpretation."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "lwili, hlwili (once): (669a)",
+    "definition": "vi. To be borne, float; reflwili: m. Swimmer."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "lwili: (669a)",
+    "definition": "f. Tail, buttocks."
+  },
+  {
+    "headword": "lwihi",
+    "copticWord": "ⲗⲱⲓϩⲓ",
+    "englishTransliteration": "lōihi",
+    "reference": "149a",
+    "partOfSpeech": "m",
+    "gloss": "Mud, filth. lwiji: (151b)",
+    "definition": "f. Cause, excuse;",
+    "senses": [
+      {
+        "label": "atlwiji",
+        "partOfSpeech": "adj",
+        "gloss": "Without cause",
+        "definition": "]lwiji: vb. To give cause, excuse; jem lwiji: vb. To find occasion, excuse."
+      }
+    ]
+  },
+  {
+    "headword": "lwm",
+    "copticWord": "ⲗⲱⲙ",
+    "englishTransliteration": "lōm",
+    "variants": [
+      {
+        "word": "lam",
+        "note": "Q",
+        "copticWord": "ⲗⲁⲙ",
+        "englishTransliteration": "lam"
+      }
+    ],
+    "reference": "142b",
+    "gloss": "vi. To wither, fade",
+    "definition": "qual. to be filthy; atlwm: adj. Unfading;",
+    "senses": [
+      {
+        "label": "lwm",
+        "partOfSpeech": "m",
+        "gloss": "Filth, witheredness",
+        "definition": "Filth, witheredness"
+      }
+    ]
+  }
+]

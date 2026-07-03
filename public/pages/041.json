@@ -1,0 +1,183 @@
+[
+  {
+    "headword": "i",
+    "copticWord": "ⲓ",
+    "englishTransliteration": "i",
+    "reference": "70a",
+    "gloss": "The ninth letter of the Coptic Alphabet",
+    "definition": "The ninth letter of the Coptic Alphabet",
+    "senses": [
+      {
+        "label": "i",
+        "gloss": "The numeral '10', m/t, m/]",
+        "definition": "The numeral '10', m/t, m/]"
+      }
+    ]
+  },
+  {
+    "headword": "i",
+    "copticWord": "ⲓ",
+    "englishTransliteration": "i",
+    "variants": [
+      {
+        "word": "n/ou",
+        "note": "Q",
+        "copticWord": "ⲛ/ⲟⲩ",
+        "englishTransliteration": "n/ou"
+      }
+    ],
+    "reference": "70a",
+    "gloss": "vi. To come, go, be about to",
+    "definition": "vi. To come, go, be about to",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To come to",
+        "definition": "To come to"
+      },
+      {
+        "label": "etoot=",
+        "partOfSpeech": "vb",
+        "gloss": "To come into the hands of",
+        "definition": "To come into the hands of"
+      },
+      {
+        "label": "ehren",
+        "partOfSpeech": "vb",
+        "gloss": "To come against, meet",
+        "definition": "To come against, meet"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To come upon, arrive at, be applicable",
+        "definition": "To come upon, arrive at, be applicable"
+      },
+      {
+        "label": "n",
+        "partOfSpeech": "vb",
+        "gloss": "To come to (of persons)",
+        "definition": "To come to (of persons)"
+      },
+      {
+        "label": "nca",
+        "partOfSpeech": "vb",
+        "gloss": "To come after, fetch",
+        "definition": "To come after, fetch"
+      },
+      {
+        "label": "nahren",
+        "partOfSpeech": "vb",
+        "gloss": "To come before, into the presence of",
+        "definition": "To come before, into the presence of"
+      },
+      {
+        "label": "oube",
+        "partOfSpeech": "vb",
+        "gloss": "To come against",
+        "definition": "To come against"
+      },
+      {
+        "label": "sa",
+        "partOfSpeech": "vb",
+        "gloss": "To come to, approach",
+        "definition": "To come to, approach"
+      },
+      {
+        "label": "qaten",
+        "partOfSpeech": "vb",
+        "gloss": "To come up to, near",
+        "definition": "To come up to, near"
+      },
+      {
+        "gloss": "to",
+        "definition": "to"
+      },
+      {
+        "label": "ha",
+        "partOfSpeech": "vb",
+        "gloss": "To come to, approach",
+        "definition": "To come to, approach"
+      },
+      {
+        "label": "hijen",
+        "partOfSpeech": "vb",
+        "gloss": "To come up to",
+        "definition": "come upon;"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To come forth, go forth",
+        "definition": "be displayed; --: m. Coming forth;"
+      },
+      {
+        "label": "ebol e",
+        "partOfSpeech": "vb",
+        "gloss": "To come forth to (places, things)",
+        "definition": "To come forth to (places, things)"
+      },
+      {
+        "label": "ebol qen",
+        "partOfSpeech": "vb",
+        "gloss": "To come forth from",
+        "definition": "To come forth from"
+      },
+      {
+        "label": "ebol hiten",
+        "partOfSpeech": "vb",
+        "gloss": "To come through, come forth from, quit",
+        "definition": "To come through, come forth from, quit"
+      },
+      {
+        "label": "ey/",
+        "partOfSpeech": "vb",
+        "gloss": "To come forward, progress",
+        "definition": "To come forward, progress"
+      },
+      {
+        "label": "epec/t",
+        "partOfSpeech": "vb",
+        "gloss": "To come down",
+        "definition": "---: m. descent;"
+      },
+      {
+        "label": "epswi",
+        "partOfSpeech": "vb",
+        "gloss": "To come up, go up",
+        "definition": "---: m. Advancement;"
+      },
+      {
+        "label": "eqr/i",
+        "partOfSpeech": "vb",
+        "gloss": "To come down, descend",
+        "definition": "---: m. Coming down;"
+      },
+      {
+        "label": "eqoun",
+        "partOfSpeech": "vb",
+        "gloss": "To come in, enter",
+        "definition": "To come in, enter"
+      },
+      {
+        "label": "ehr/i",
+        "partOfSpeech": "vb",
+        "gloss": "To come up",
+        "definition": "To come up"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To come upon, come up upon, reach",
+        "definition": "To come upon, come up upon, reach"
+      },
+      {
+        "label": "hivahou",
+        "partOfSpeech": "vb",
+        "gloss": "To come after, go back",
+        "definition": "To come after, go back"
+      }
+    ]
+  }
+]

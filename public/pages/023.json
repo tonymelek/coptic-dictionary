@@ -1,0 +1,354 @@
+[
+  {
+    "headword": "d",
+    "copticWord": "ⲇ",
+    "englishTransliteration": "d",
+    "gloss": "The 4th letter of the Coptic Alphabet",
+    "definition": "d: the numeral '4'."
+  },
+  {
+    "headword": "damazin",
+    "copticWord": "ⲇⲁⲙⲁⲍⲓⲛ",
+    "englishTransliteration": "damazin",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "(w/ er-) v. To overpower, tame, subdue, conquer, overcome",
+    "definition": "(w/ er-) v. To overpower, tame, subdue, conquer, overcome"
+  },
+  {
+    "headword": "daneict/c",
+    "copticWord": "ⲇⲁⲛⲉⲓⲥⲧ/ⲥ",
+    "englishTransliteration": "danist/s",
+    "variants": [
+      {
+        "word": "danict/c",
+        "copticWord": "ⲇⲁⲛⲓⲥⲧ/ⲥ",
+        "englishTransliteration": "danist/s"
+      },
+      {
+        "type": "f.",
+        "word": "daneictia",
+        "copticWord": "ⲇⲁⲛⲉⲓⲥⲧⲓⲁ",
+        "englishTransliteration": "danistia"
+      },
+      {
+        "word": "danictia",
+        "copticWord": "ⲇⲁⲛⲓⲥⲧⲓⲁ",
+        "englishTransliteration": "danistia"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Money lender, creditor, one who lends with interest",
+    "definition": "Money lender, creditor, one who lends with interest"
+  },
+  {
+    "headword": "dapan/",
+    "copticWord": "ⲇⲁⲡⲁⲛ/",
+    "englishTransliteration": "dapan/",
+    "variants": [
+      {
+        "word": "tapan/",
+        "copticWord": "ⲧⲁⲡⲁⲛ/",
+        "englishTransliteration": "tapan/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To consume, use up",
+    "definition": "To consume, use up",
+    "senses": [
+      {
+        "partOfSpeech": "f",
+        "gloss": "Cost, expenditure, extravagance",
+        "definition": "Cost, expenditure, extravagance"
+      }
+    ]
+  },
+  {
+    "headword": "davn/",
+    "copticWord": "ⲇⲁⲫⲛ/",
+    "englishTransliteration": "dafn/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "White mangrove, a type of coral",
+    "definition": "White mangrove, a type of coral"
+  },
+  {
+    "headword": "de",
+    "copticWord": "ⲇⲉ",
+    "englishTransliteration": "de",
+    "reference": "Gk",
+    "partOfSpeech": "part",
+    "isGreek": true,
+    "gloss": "But, now, moreover, and",
+    "definition": "But, now, moreover, and"
+  },
+  {
+    "headword": "delta",
+    "copticWord": "ⲇⲉⲗⲧⲁ",
+    "englishTransliteration": "delta",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "The letter 'd'",
+    "definition": "m. anything shaped like a triangle, esp. island formed by the mouth of a large river."
+  },
+  {
+    "headword": "decpot/c",
+    "copticWord": "ⲇⲉⲥⲡⲟⲧ/ⲥ",
+    "englishTransliteration": "despot/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Master, lord, lord of the house, owner",
+    "definition": "Master, lord, lord of the house, owner"
+  },
+  {
+    "headword": "deuteronomion",
+    "copticWord": "ⲇⲉⲩⲧⲉⲣⲟⲛⲟⲙⲓⲟⲛ",
+    "englishTransliteration": "devteronomion",
+    "variants": [
+      {
+        "word": "deuderonomion",
+        "copticWord": "ⲇⲉⲩⲇⲉⲣⲟⲛⲟⲙⲓⲟⲛ",
+        "englishTransliteration": "devderonomion"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "biblical book of Deutronomy",
+    "definition": "biblical book of Deutronomy"
+  },
+  {
+    "headword": "d/miourgoc",
+    "copticWord": "ⲇ/ⲙⲓⲟⲩⲣⲅⲟⲥ",
+    "englishTransliteration": "d/miourgos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Creator, skilled workman, handicraftsman, maker, producer",
+    "definition": "Creator, skilled workman, handicraftsman, maker, producer"
+  },
+  {
+    "headword": "d/moc",
+    "copticWord": "ⲇ/ⲙⲟⲥ",
+    "englishTransliteration": "d/mos",
+    "variants": [
+      {
+        "word": "-ciwc",
+        "copticWord": "-ⲥⲓⲱⲥ",
+        "englishTransliteration": "-siōs"
+      },
+      {
+        "word": "-ciwn",
+        "copticWord": "-ⲥⲓⲱⲛ",
+        "englishTransliteration": "-siōn"
+      },
+      {
+        "word": "t/mocion",
+        "copticWord": "ⲧ/ⲙⲟⲥⲓⲟⲛ",
+        "englishTransliteration": "t/mosion"
+      }
+    ],
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "Public dues, tax",
+    "definition": "Public dues, tax"
+  },
+  {
+    "headword": "diaboloc",
+    "copticWord": "ⲇⲓⲁⲃⲟⲗⲟⲥ",
+    "englishTransliteration": "diavolos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Satan, devil, enemy, slanderous, slanderer",
+    "definition": "Satan, devil, enemy, slanderous, slanderer"
+  },
+  {
+    "headword": "diad/ma",
+    "copticWord": "ⲇⲓⲁⲇ/ⲙⲁ",
+    "englishTransliteration": "diad/ma",
+    "variants": [
+      {
+        "word": "-t/ma",
+        "copticWord": "-ⲧ/ⲙⲁ",
+        "englishTransliteration": "-t/ma"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Band, diadem, crown worn by kings, fillet",
+    "definition": "Band, diadem, crown worn by kings, fillet"
+  },
+  {
+    "headword": "diado",
+    "copticWord": "ⲇⲓⲁⲇⲟ",
+    "englishTransliteration": "diado",
+    "variants": [
+      {
+        "word": "oc",
+        "copticWord": "ⲟⲥ",
+        "englishTransliteration": "os"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Successor, substitute, deputy",
+    "definition": "Successor, substitute, deputy"
+  },
+  {
+    "headword": "diay/k/",
+    "copticWord": "ⲇⲓⲁⲏ/ⲕ/",
+    "englishTransliteration": "diai/k/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "disposition by will, testament, covenant",
+    "definition": "disposition by will, testament, covenant"
+  },
+  {
+    "headword": "napac",
+    "copticWord": "ⲛⲁⲡⲁⲥ",
+    "englishTransliteration": "napas",
+    "partOfSpeech": "f",
+    "gloss": "Old Testament. --- mberi: f. New Testament. diakonei v. diakonia - Service",
+    "definition": "Old Testament. --- mberi: f. New Testament. diakonei v. diakonia - Service"
+  },
+  {
+    "headword": "diakonia",
+    "copticWord": "ⲇⲓⲁⲕⲟⲛⲓⲁ",
+    "englishTransliteration": "diakonia",
+    "variants": [
+      {
+        "word": "-ie",
+        "copticWord": "-ⲓⲉ",
+        "englishTransliteration": "-ie"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Service, ministration, body of servants or attendants",
+    "definition": "the office of the diaconate."
+  },
+  {
+    "headword": "diakonoc",
+    "copticWord": "ⲇⲓⲁⲕⲟⲛⲟⲥ",
+    "englishTransliteration": "diakonos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Deacon, servant, attendant, official in religious guild",
+    "definition": "Deacon, servant, attendant, official in religious guild"
+  },
+  {
+    "headword": "diakricic",
+    "copticWord": "ⲇⲓⲁⲕⲣⲓⲥⲓⲥ",
+    "englishTransliteration": "diakrisis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Separation, dissolution, segregation, differentiation, examination",
+    "definition": "Separation, dissolution, segregation, differentiation, examination"
+  },
+  {
+    "headword": "didackaloc",
+    "copticWord": "ⲇⲓⲇⲁⲥⲕⲁⲗⲟⲥ",
+    "englishTransliteration": "didaskalos",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Teacher, master",
+    "definition": "didackalia: (Gk); f. Teaching, instruction, elucidation, training."
+  },
+  {
+    "headword": "didou",
+    "copticWord": "ⲇⲓⲇⲟⲩ",
+    "englishTransliteration": "didou",
+    "reference": "Gk?",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Consecration of thought",
+    "definition": "Consecration of thought"
+  },
+  {
+    "headword": "didumoc",
+    "copticWord": "ⲇⲓⲇⲩⲙⲟⲥ",
+    "englishTransliteration": "didymos",
+    "variants": [
+      {
+        "word": "didimoc",
+        "copticWord": "ⲇⲓⲇⲓⲙⲟⲥ",
+        "englishTransliteration": "didimos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Twin, double, two-fold",
+    "definition": "n. testicles, ovaries."
+  },
+  {
+    "headword": "dikaioc",
+    "copticWord": "ⲇⲓⲕⲁⲓⲟⲥ",
+    "englishTransliteration": "dikaios",
+    "variants": [
+      {
+        "word": "dikeoc",
+        "copticWord": "ⲇⲓⲕⲉⲟⲥ",
+        "englishTransliteration": "dikeos"
+      },
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Just, right, upright, righteous, impartial, civilized",
+    "definition": "Just, right, upright, righteous, impartial, civilized"
+  },
+  {
+    "headword": "dikaiocun/",
+    "copticWord": "ⲇⲓⲕⲁⲓⲟⲥⲩⲛ/",
+    "englishTransliteration": "dikaiosyn/",
+    "variants": [
+      {
+        "word": "dikeocun/",
+        "copticWord": "ⲇⲓⲕⲉⲟⲥⲩⲛ/",
+        "englishTransliteration": "dikeosyn/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Righteousness, justice, rectitude, fulfilment of the law",
+    "definition": "Righteousness, justice, rectitude, fulfilment of the law"
+  },
+  {
+    "headword": "dikact/rion",
+    "copticWord": "ⲇⲓⲕⲁⲥⲧ/ⲣⲓⲟⲛ",
+    "englishTransliteration": "dikast/rion",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Court of justice",
+    "definition": "Court of justice"
+  }
+]

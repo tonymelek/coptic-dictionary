@@ -1,0 +1,227 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "s/i: (547b)",
+    "definition": "m. Pit, cistern."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "s/i: (547b)",
+    "definition": "pl. Temples."
+  },
+  {
+    "headword": "s/ibi",
+    "copticWord": "ϣ/ⲓⲃⲓ",
+    "englishTransliteration": "sh/eebi",
+    "reference": "551a",
+    "partOfSpeech": "m",
+    "gloss": "Rust, verdigris",
+    "definition": "Rust, verdigris",
+    "senses": [
+      {
+        "label": "sbe",
+        "gloss": "nn. Off scouring, filth",
+        "definition": "nn. Off scouring, filth"
+      }
+    ]
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "s/m: (563a)",
+    "definition": "(rare) n. Small person, thing, quantity."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "s/m: (564a)",
+    "definition": "nn. sign, omen;",
+    "senses": [
+      {
+        "label": "+",
+        "gloss": "[i: vb. To take omen, divine",
+        "definition": "---: nn. Augury."
+      },
+      {
+        "label": "ref[is/m",
+        "partOfSpeech": "m",
+        "gloss": "Augur, diviner",
+        "definition": "Augur, diviner"
+      }
+    ]
+  },
+  {
+    "headword": "s/ri",
+    "copticWord": "ϣ/ⲣⲓ",
+    "englishTransliteration": "sh/ri",
+    "variants": [
+      {
+        "word": "sou",
+        "copticWord": "ϣⲟⲩ",
+        "englishTransliteration": "shou"
+      },
+      {
+        "type": "f.",
+        "word": "seri",
+        "copticWord": "ϣⲉⲣⲓ",
+        "englishTransliteration": "sheri"
+      }
+    ],
+    "reference": "584a",
+    "partOfSpeech": "m",
+    "gloss": "son, child",
+    "definition": "f. daughter;",
+    "senses": [
+      {
+        "label": "ats/ri",
+        "partOfSpeech": "adj",
+        "gloss": "Without child, childless",
+        "definition": "mets/ri: f. Sonship;"
+      },
+      {
+        "label": "er s/ri",
+        "partOfSpeech": "vb",
+        "gloss": "To be child",
+        "definition": "To be child"
+      }
+    ]
+  },
+  {
+    "headword": "s/oui",
+    "copticWord": "ϣ/ⲟⲩⲓ",
+    "englishTransliteration": "sh/oui",
+    "variants": [
+      {
+        "word": "s/ibi",
+        "copticWord": "ϣ/ⲓⲃⲓ",
+        "englishTransliteration": "sh/eebi"
+      }
+    ],
+    "reference": "601b",
+    "partOfSpeech": "f",
+    "gloss": "Altar",
+    "definition": "Altar"
+  },
+  {
+    "headword": "s/f(Q) v. s/fi",
+    "copticWord": "ϣ/Ϥ(Ϧ) ⲫ. ϣ/Ϥⲓ",
+    "englishTransliteration": "sh/F(Kh) f. sh/Fi",
+    "reference": "610b",
+    "gloss": "vi. To be used, consumed. syam v. swtem - To shut",
+    "definition": "vi. To be used, consumed. syam v. swtem - To shut"
+  },
+  {
+    "headword": "sye",
+    "copticWord": "ϣⲏⲉ",
+    "englishTransliteration": "shie",
+    "variants": [
+      {
+        "word": "syeh + nqai",
+        "copticWord": "ϣⲏⲉϩ + ⲛϧⲁⲓ",
+        "englishTransliteration": "shieh + nkhai"
+      }
+    ],
+    "reference": "595a",
+    "partOfSpeech": "m",
+    "gloss": "Ship's mast",
+    "definition": "Ship's mast"
+  },
+  {
+    "headword": "syeh",
+    "copticWord": "ϣⲏⲉϩ",
+    "englishTransliteration": "shieh",
+    "reference": "555a",
+    "partOfSpeech": "m",
+    "gloss": "Street. syeh v. sye - Ship's mast. sy/n: (597a)",
+    "definition": "f. Garment, tunic. syom v. swtem - Gate. syerter- v. syorter - To disturb."
+  },
+  {
+    "headword": "syouit",
+    "copticWord": "ϣⲏⲟⲩⲓⲧ",
+    "englishTransliteration": "shiouit",
+    "reference": "598b",
+    "gloss": "nn. Accusation",
+    "definition": "always with preceding ']' to accuse;"
+  },
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "partOfSpeech": "vb",
+    "gloss": "Accuse against",
+    "definition": "metsyouit: f. Accusation; metref]syouit: f. Accusation. sywt: (555a); f. Rope of palm fibres."
+  },
+  {
+    "headword": "si",
+    "copticWord": "ϣⲓ",
+    "englishTransliteration": "shi",
+    "variants": [
+      {
+        "word": "si",
+        "copticWord": "ϣⲓ",
+        "englishTransliteration": "shi"
+      },
+      {
+        "word": "sit=",
+        "copticWord": "ϣⲓⲧ=",
+        "englishTransliteration": "shit="
+      },
+      {
+        "word": "(Q) s/ou",
+        "copticWord": "(Ϧ) ϣ/ⲟⲩ",
+        "englishTransliteration": "(Kh) sh/ou"
+      }
+    ],
+    "reference": "547b",
+    "gloss": "vi",
+    "definition": "vi",
+    "senses": [
+      {
+        "gloss": "To measure, weigh",
+        "definition": "To measure, weigh"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To measure as to",
+        "definition": "vi. To measure as to"
+      },
+      {
+        "label": "qen",
+        "gloss": "vi. To measure in, with",
+        "definition": "---: m. Measure, weight;"
+      },
+      {
+        "label": "atsi",
+        "partOfSpeech": "adj",
+        "gloss": "unmeasured, immeasurable",
+        "definition": "refsi: m. Measurer;"
+      },
+      {
+        "label": "kasi",
+        "partOfSpeech": "vb",
+        "gloss": "To set measure, limit",
+        "definition": "To set measure, limit"
+      },
+      {
+        "label": "]si",
+        "partOfSpeech": "vb",
+        "gloss": "To set measure, restrict",
+        "definition": "at]si: unmeasured;"
+      }
+    ]
+  },
+  {
+    "headword": "[isi",
+    "copticWord": "ϭⲓϣⲓ",
+    "englishTransliteration": "chishi",
+    "partOfSpeech": "vb",
+    "gloss": "To take measure, estimate. si- v. si - To measure",
+    "definition": "To take measure, estimate. si- v. si - To measure"
+  }
+]

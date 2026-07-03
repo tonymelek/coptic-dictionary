@@ -1,0 +1,375 @@
+[
+  {
+    "headword": "b",
+    "copticWord": "ⲃ",
+    "englishTransliteration": "v",
+    "reference": "27a",
+    "gloss": "2nd letter of the Coptic Alphabet",
+    "definition": "b, f. b]: the numeral '2'."
+  },
+  {
+    "headword": "ba",
+    "copticWord": "ⲃⲁ",
+    "englishTransliteration": "va",
+    "reference": "28a",
+    "gloss": "used in names of metals, e.g. barwt 'brass'",
+    "definition": "used in names of metals, e.g. barwt 'brass'"
+  },
+  {
+    "headword": "baal",
+    "copticWord": "ⲃⲁⲁⲗ",
+    "englishTransliteration": "vaal",
+    "gloss": "(Heb)",
+    "definition": "m. Baal, an idol of the Assyrians and the Phoenicians."
+  },
+  {
+    "headword": "babulwn",
+    "copticWord": "ⲃⲁⲃⲩⲗⲱⲛ",
+    "englishTransliteration": "vavylōn",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Babylon",
+    "definition": "babulwn n,/mi: f. Babylon Egypt, lies opposite Giza city east of the Nile."
+  },
+  {
+    "headword": "baempi",
+    "copticWord": "ⲃⲁⲉⲙⲡⲓ",
+    "englishTransliteration": "vaempi",
+    "reference": "39a",
+    "partOfSpeech": "n",
+    "gloss": "Goat",
+    "definition": "manibaempi: n. Goatherd."
+  },
+  {
+    "headword": "baymoc",
+    "copticWord": "ⲃⲁⲏⲙⲟⲥ",
+    "englishTransliteration": "vaimos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Step, threshold, rung of a ladder",
+    "definition": "step or degree of dignity."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "bai: (27b)",
+    "definition": "m. Branch of date-palm."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "bai: (28a)",
+    "definition": "m. Night raven; screech-owl."
+  },
+  {
+    "headword": "baki",
+    "copticWord": "ⲃⲁⲕⲓ",
+    "englishTransliteration": "vaki",
+    "reference": "30b",
+    "partOfSpeech": "f",
+    "gloss": "City, town",
+    "definition": "City, town",
+    "senses": [
+      {
+        "label": "va ]baki",
+        "partOfSpeech": "m",
+        "gloss": "Citizen",
+        "definition": "Citizen"
+      },
+      {
+        "label": "erremnbaki",
+        "gloss": "v. To be citizen",
+        "definition": "v. To be citizen"
+      }
+    ]
+  },
+  {
+    "headword": "bakt/ra v. bakt/ria - Cane. bakt/ria",
+    "copticWord": "ⲃⲁⲕⲧ/ⲣⲁ ⲫ. ⲃⲁⲕⲧ/ⲣⲓⲁ - Ⲥⲁⲛⲉ. ⲃⲁⲕⲧ/ⲣⲓⲁ",
+    "englishTransliteration": "vakt/ra f. vakt/ria - Sane. vakt/ria",
+    "variants": [
+      {
+        "word": "-ra",
+        "copticWord": "-ⲣⲁ",
+        "englishTransliteration": "-ra"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Staff, cane. baksar v. sar - Tanner",
+    "definition": "Staff, cane. baksar v. sar - Tanner"
+  },
+  {
+    "headword": "bal",
+    "copticWord": "ⲃⲁⲗ",
+    "englishTransliteration": "val",
+    "reference": "31b",
+    "partOfSpeech": "m",
+    "gloss": "Eye",
+    "definition": "Eye",
+    "senses": [
+      {
+        "label": "balbwn",
+        "partOfSpeech": "m",
+        "gloss": "Evil eye",
+        "definition": "Evil eye"
+      },
+      {
+        "label": "hi noubal",
+        "gloss": "v. Cast a glance (from window)",
+        "definition": "v. Cast a glance (from window)"
+      }
+    ]
+  },
+  {
+    "headword": "balanoc",
+    "copticWord": "ⲃⲁⲗⲁⲛⲟⲥ",
+    "englishTransliteration": "valanos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Acorn",
+    "definition": "Acorn"
+  },
+  {
+    "headword": "balkou",
+    "copticWord": "ⲃⲁⲗⲕⲟⲩ",
+    "englishTransliteration": "valkou",
+    "reference": "38a",
+    "partOfSpeech": "f",
+    "gloss": "Bottle (for water)",
+    "definition": "Bottle (for water)"
+  },
+  {
+    "headword": "balmbeh",
+    "copticWord": "ⲃⲁⲗⲙⲃⲉϩ",
+    "englishTransliteration": "valmveh",
+    "variants": [
+      {
+        "word": "-bah",
+        "copticWord": "-ⲃⲁϩ",
+        "englishTransliteration": "-vah"
+      },
+      {
+        "word": "aloubeh",
+        "copticWord": "ⲁⲗⲟⲩⲃⲉϩ",
+        "englishTransliteration": "alouveh"
+      }
+    ],
+    "reference": "813a",
+    "partOfSpeech": "m",
+    "gloss": "Bald-headed person",
+    "definition": "Bald-headed person"
+  },
+  {
+    "headword": "balcamon",
+    "copticWord": "ⲃⲁⲗⲥⲁⲙⲟⲛ",
+    "englishTransliteration": "valsamon",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Balsam tree",
+    "definition": "Balsam tree"
+  },
+  {
+    "headword": "barbaroc",
+    "copticWord": "ⲃⲁⲣⲃⲁⲣⲟⲥ",
+    "englishTransliteration": "varvaros",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Babarian, i.e. non-greek, foreign",
+    "definition": "brutal, rude."
+  },
+  {
+    "headword": "bar/it (var. bara/it",
+    "copticWord": "ⲃⲁⲣ/ⲓⲧ (ⲫⲁⲣ. ⲃⲁⲣⲁ/ⲓⲧ",
+    "englishTransliteration": "var/it (far. vara/it",
+    "variants": [
+      {
+        "word": "bar/out)",
+        "copticWord": "ⲃⲁⲣ/ⲟⲩⲧ)",
+        "englishTransliteration": "var/out)"
+      }
+    ],
+    "reference": "43b",
+    "partOfSpeech": "m",
+    "gloss": "He-goat",
+    "definition": "He-goat"
+  },
+  {
+    "headword": "baroc",
+    "copticWord": "ⲃⲁⲣⲟⲥ",
+    "englishTransliteration": "varos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A weight, burden, load",
+    "definition": "adj. heavines."
+  },
+  {
+    "headword": "baroh",
+    "copticWord": "ⲃⲁⲣⲟϩ",
+    "englishTransliteration": "varoh",
+    "reference": "44b",
+    "partOfSpeech": "m",
+    "gloss": "Fodderer",
+    "definition": "Fodderer"
+  },
+  {
+    "headword": "barwt",
+    "copticWord": "ⲃⲁⲣⲱⲧ",
+    "englishTransliteration": "varōt",
+    "variants": [
+      {
+        "word": "-ot",
+        "copticWord": "-ⲟⲧ",
+        "englishTransliteration": "-ot"
+      }
+    ],
+    "reference": "43b",
+    "partOfSpeech": "m",
+    "gloss": "Brass, bronze",
+    "definition": "homt barot: m. A composite metal."
+  },
+  {
+    "headword": "barsin",
+    "copticWord": "ⲃⲁⲣϣⲓⲛ",
+    "englishTransliteration": "varshin",
+    "reference": "44a",
+    "partOfSpeech": "n",
+    "gloss": "Caulker, caulker's material, or act caulking",
+    "definition": "Caulker, caulker's material, or act caulking"
+  },
+  {
+    "headword": "bacanizin",
+    "copticWord": "ⲃⲁⲥⲁⲛⲓⲍⲓⲛ",
+    "englishTransliteration": "vasanizin",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "(w/ er-) v. To examin closely, torture, rake",
+    "definition": "(w/ er-) v. To examin closely, torture, rake"
+  },
+  {
+    "headword": "bacanoc",
+    "copticWord": "ⲃⲁⲥⲁⲛⲟⲥ",
+    "englishTransliteration": "vasanos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Torture, agony, tor-ment",
+    "definition": "Torture, agony, tor-ment"
+  },
+  {
+    "headword": "bacileuc",
+    "copticWord": "ⲃⲁⲥⲓⲗⲉⲩⲥ",
+    "englishTransliteration": "vasilevs",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "King",
+    "definition": "King"
+  },
+  {
+    "headword": "bacilikoc",
+    "copticWord": "ⲃⲁⲥⲓⲗⲓⲕⲟⲥ",
+    "englishTransliteration": "vasilikos",
+    "variants": [
+      {
+        "word": "-on",
+        "copticWord": "-ⲟⲛ",
+        "englishTransliteration": "-on"
+      },
+      {
+        "type": "f.",
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "adj",
+    "isGreek": true,
+    "gloss": "Royal, kingly, belonging to a king",
+    "definition": "m. basilica."
+  },
+  {
+    "headword": "bacilic",
+    "copticWord": "ⲃⲁⲥⲓⲗⲓⲥ",
+    "englishTransliteration": "vasilis",
+    "variants": [
+      {
+        "word": "-icca",
+        "copticWord": "-ⲓⲥⲥⲁ",
+        "englishTransliteration": "-issa"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Queen, empress",
+    "definition": "Queen, empress"
+  },
+  {
+    "headword": "bacilickoc",
+    "copticWord": "ⲃⲁⲥⲓⲗⲓⲥⲕⲟⲥ",
+    "englishTransliteration": "vasiliskos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Princelet, chieftain",
+    "definition": "Egyptian cobra"
+  },
+  {
+    "headword": "bacic",
+    "copticWord": "ⲃⲁⲥⲓⲥ",
+    "englishTransliteration": "vasis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Step, base, pedestal, foundation, basement",
+    "definition": "Step, base, pedestal, foundation, basement"
+  },
+  {
+    "headword": "bacour",
+    "copticWord": "ⲃⲁⲥⲟⲩⲣ",
+    "englishTransliteration": "vasour",
+    "reference": "44b",
+    "partOfSpeech": "m",
+    "gloss": "Antimony",
+    "definition": "Antimony"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "batoc: (Gk)",
+    "definition": "m. Bramble, small tree, bush."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "batoc: (Heb)",
+    "definition": "m. A Hebrew liquid measure."
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "batoc: (Gk)",
+    "definition": "adj. Accessible."
+  }
+]

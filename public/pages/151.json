@@ -1,0 +1,78 @@
+[
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "qemc: (630b)",
+    "definition": "m. A title"
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "qemc: (679a)",
+    "definition": "m. Ear of corn (Wheat). qemqwm= v. qomqem - To crush."
+  },
+  {
+    "headword": "qen",
+    "copticWord": "ϧⲉⲛ",
+    "englishTransliteration": "khen",
+    "variants": [
+      {
+        "word": "nq/t=",
+        "copticWord": "ⲛϧ/ⲧ=",
+        "englishTransliteration": "nkh/t="
+      }
+    ],
+    "reference": "683a",
+    "gloss": "prep. (of place) in, at, on",
+    "definition": "(of time) in, at, on; by, with; ebol qen: From in, from;",
+    "senses": [
+      {
+        "label": "eqoun",
+        "partOfSpeech": "adv",
+        "gloss": "Into, toward, at, within",
+        "definition": "eqr/i qen: down in, into; nqr/i, nhr/i qen: in; qenpjinyre-: when."
+      }
+    ]
+  },
+  {
+    "headword": "qeni",
+    "copticWord": "ϧⲉⲛⲓ",
+    "englishTransliteration": "kheni",
+    "reference": "630b",
+    "gloss": "vi. To quarrel. qent v. qwnt - To come near. qent (Q) v. qwnt - To be approached. qer- v. qwr - To destroy",
+    "definition": "vi. To quarrel. qent v. qwnt - To come near. qent (Q) v. qwnt - To be approached. qer- v. qwr - To destroy"
+  },
+  {
+    "headword": "qereb",
+    "copticWord": "ϧⲉⲣⲉⲃ",
+    "englishTransliteration": "kherev",
+    "variants": [
+      {
+        "word": "ereb",
+        "copticWord": "ⲉⲣⲉⲃ",
+        "englishTransliteration": "erev"
+      }
+    ],
+    "reference": "701b",
+    "partOfSpeech": "m",
+    "gloss": "Form, likeness",
+    "definition": "Form, likeness",
+    "senses": [
+      {
+        "label": "+",
+        "gloss": "[i: vb. To take form, likeness",
+        "definition": "[i: vb. To take form, likeness"
+      }
+    ]
+  },
+  {
+    "headword": "qerwou v. qrwou - Thunder. qerwou v. qrwou - Boastful talk. qerqer",
+    "copticWord": "ϧⲉⲣⲱⲟⲩ ⲫ. ϧⲣⲱⲟⲩ - Ⲧϩⲩⲛⲇⲉⲣ. ϧⲉⲣⲱⲟⲩ ⲫ. ϧⲣⲱⲟⲩ - ⲂⲟⲁϣⲧϤⲩⲗ ⲧⲁⲗⲕ. ϧⲉⲣϧⲉⲣ",
+    "englishTransliteration": "kherōou f. khrōou - Thynder. kherōou f. khrōou - VoashtFyl talk. kherkher",
+    "reference": "708b",
+    "gloss": "vi. To snore. qetqet- v. qotqet - To examine. qetqwt= v. qotqet - To examine. qetqwt (Q) v. qotqet - To be examined",
+    "definition": "vi. To snore. qetqet- v. qotqet - To examine. qetqwt= v. qotqet - To examine. qetqwt (Q) v. qotqet - To be examined"
+  }
+]

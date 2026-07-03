@@ -1,0 +1,74 @@
+[
+  {
+    "headword": "ercalpizin",
+    "copticWord": "ⲉⲣⲥⲁⲗⲡⲓⲍⲓⲛ",
+    "englishTransliteration": "ersalpizin",
+    "gloss": "v. calpigx- To blow the trumpet",
+    "definition": "v. calpigx- To blow the trumpet"
+  },
+  {
+    "headword": "erckepazin",
+    "copticWord": "ⲉⲣⲥⲕⲉⲡⲁⲍⲓⲛ",
+    "englishTransliteration": "erskepazin",
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To cover, shelter, protect",
+    "definition": "To cover, shelter, protect"
+  },
+  {
+    "headword": "ercun",
+    "copticWord": "ⲉⲣⲥⲩⲛ",
+    "englishTransliteration": "ersyn",
+    "variants": [
+      {
+        "word": "wrin",
+        "copticWord": "ⲱⲣⲓⲛ",
+        "englishTransliteration": "ōrin"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "vb",
+    "isGreek": true,
+    "gloss": "To forgive",
+    "definition": "To forgive"
+  },
+  {
+    "headword": "ercw",
+    "copticWord": "ⲉⲣⲥⲱ",
+    "englishTransliteration": "ersō",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "ercwou",
+        "copticWord": "ⲉⲣⲥⲱⲟⲩ",
+        "englishTransliteration": "ersōou"
+      }
+    ],
+    "reference": "302a",
+    "partOfSpeech": "f",
+    "gloss": "Told for cattle or sheep",
+    "definition": "Told for cattle or sheep"
+  },
+  {
+    "headword": "ertob",
+    "copticWord": "ⲉⲣⲧⲟⲃ",
+    "englishTransliteration": "ertov",
+    "variants": [
+      {
+        "word": "ertop",
+        "copticWord": "ⲉⲣⲧⲟⲡ",
+        "englishTransliteration": "ertop"
+      },
+      {
+        "word": "ertwb",
+        "copticWord": "ⲉⲣⲧⲱⲃ",
+        "englishTransliteration": "ertōv"
+      }
+    ],
+    "reference": "305a",
+    "partOfSpeech": "m",
+    "gloss": "Measure of grain ... etc. ertop v. ertob - Measure of grain. ertw: (305b)",
+    "definition": "f. Span, lit. great hand. ertwb v. ertob - Measure of grain. ervei, pl. erv/oui and sg as pl.: (298b); m. temple, sanctuary. ervma v. ma - To succeed. ervmeui v. meui - To remember. ervorin v. vorin - To wear. ercwou v. ercw - Tolds."
+  }
+]

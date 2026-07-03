@@ -1,0 +1,101 @@
+[
+  {
+    "headword": "[loi",
+    "copticWord": "ϭⲗⲟⲓ",
+    "englishTransliteration": "chloi",
+    "reference": "810b",
+    "partOfSpeech": "f",
+    "gloss": "Ball",
+    "definition": "Ball"
+  },
+  {
+    "headword": "[lomlem",
+    "copticWord": "ϭⲗⲟⲙⲗⲉⲙ",
+    "englishTransliteration": "chlomlem",
+    "variants": [
+      {
+        "word": "klomlem",
+        "copticWord": "ⲕⲗⲟⲙⲗⲉⲙ",
+        "englishTransliteration": "klomlem"
+      },
+      {
+        "word": "lomlem",
+        "copticWord": "ⲗⲟⲙⲗⲉⲙ",
+        "englishTransliteration": "lomlem"
+      },
+      {
+        "word": "[lemlwm=; (Q) [lemlwm",
+        "copticWord": "ϭⲗⲉⲙⲗⲱⲙ=ⲑ (Ϧ) ϭⲗⲉⲙⲗⲱⲙ",
+        "englishTransliteration": "chlemlōm=th (Kh) chlemlōm"
+      },
+      {
+        "word": "leml/m",
+        "copticWord": "ⲗⲉⲙⲗ/ⲙ",
+        "englishTransliteration": "leml/m"
+      }
+    ],
+    "reference": "811a",
+    "gloss": "vi. To be twisted, implicated",
+    "definition": "vi. To be twisted, implicated"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "[loj, jolj: (815a)",
+    "definition": "m. Bed, bier."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "[loj, [lot, e[loj, ejloj, slwj: (815a)",
+    "definition": "m. Gourd."
+  },
+  {
+    "headword": "[lwbi",
+    "copticWord": "ϭⲗⲱⲃⲓ",
+    "englishTransliteration": "chlōvi",
+    "reference": "810b",
+    "partOfSpeech": "m",
+    "gloss": "Scissors",
+    "definition": "Scissors"
+  },
+  {
+    "headword": "[lwt",
+    "copticWord": "ϭⲗⲱⲧ",
+    "englishTransliteration": "chlōt",
+    "variants": [
+      {
+        "word": "slwt",
+        "copticWord": "ϣⲗⲱⲧ",
+        "englishTransliteration": "shlōt"
+      }
+    ],
+    "reference": "813a",
+    "partOfSpeech": "mf",
+    "gloss": "Kidney",
+    "definition": "Kidney"
+  },
+  {
+    "headword": "[lwous",
+    "copticWord": "ϭⲗⲱⲟⲩϣ",
+    "englishTransliteration": "chlōoush",
+    "variants": [
+      {
+        "word": "slwous",
+        "copticWord": "ϣⲗⲱⲟⲩϣ",
+        "englishTransliteration": "shlōoush"
+      },
+      {
+        "word": "[alwous",
+        "copticWord": "ϭⲁⲗⲱⲟⲩϣ",
+        "englishTransliteration": "chalōoush"
+      }
+    ],
+    "reference": "813b",
+    "partOfSpeech": "m",
+    "gloss": "Maimed, paralysed person",
+    "definition": "Maimed, paralysed person"
+  }
+]

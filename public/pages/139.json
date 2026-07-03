@@ -1,0 +1,140 @@
+[
+  {
+    "headword": "selsel",
+    "copticWord": "ϣⲉⲗϣⲉⲗ",
+    "englishTransliteration": "shelshel",
+    "reference": "561b",
+    "gloss": "(rare) vt. To shake (in sieve), sift",
+    "definition": "(rare) vt. To shake (in sieve), sift"
+  },
+  {
+    "headword": "sels/ili",
+    "copticWord": "ϣⲉⲗϣ/ⲓⲗⲓ",
+    "englishTransliteration": "shelsh/ili",
+    "variants": [
+      {
+        "word": "sels/li",
+        "copticWord": "ϣⲉⲗϣ/ⲗⲓ",
+        "englishTransliteration": "shelsh/li"
+      }
+    ],
+    "reference": "561a",
+    "partOfSpeech": "m",
+    "gloss": "unripe, sour grapes",
+    "definition": "unripe, sour grapes"
+  },
+  {
+    "headword": "self v. slah - Fear. sem v. sma - To be subtle. sem/r",
+    "copticWord": "ϣⲉⲗϤ ⲫ. ϣⲗⲁϩ - ϥⲉⲁⲣ. ϣⲉⲙ ⲫ. ϣⲙⲁ - Ⲧⲟ ⲃⲉ ϣⲩⲃⲧⲗⲉ. ϣⲉⲙ/ⲣ",
+    "englishTransliteration": "shelF f. shlah - fear. shem f. shma - To ve shyvtle. shem/r",
+    "reference": "567a",
+    "partOfSpeech": "m",
+    "gloss": "Leaven",
+    "definition": "Leaven"
+  },
+  {
+    "headword": "semmo",
+    "copticWord": "ϣⲉⲙⲙⲟ",
+    "englishTransliteration": "shemmo",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "semmwou",
+        "copticWord": "ϣⲉⲙⲙⲱⲟⲩ",
+        "englishTransliteration": "shemmōou"
+      }
+    ],
+    "reference": "565b",
+    "partOfSpeech": "m",
+    "senses": [
+      {
+        "gloss": "Stranger",
+        "definition": "Stranger"
+      },
+      {
+        "label": "e",
+        "partOfSpeech": "m",
+        "gloss": "Stranger to",
+        "definition": "--: adj. Strange;"
+      },
+      {
+        "label": "epsemmo",
+        "partOfSpeech": "m",
+        "gloss": "To strange parts, abroad (with verb to go)",
+        "definition": "To strange parts, abroad (with verb to go)"
+      },
+      {
+        "label": "hi psemmo",
+        "gloss": "in strange parts, abroad",
+        "definition": "metsemmo: f. Condition of stranger, strangeness;"
+      },
+      {
+        "label": "maisemmo",
+        "partOfSpeech": "adj",
+        "gloss": "loving strangers, hospitable",
+        "definition": "loving strangers, hospitable"
+      },
+      {
+        "label": "er",
+        "partOfSpeech": "vb",
+        "gloss": "To become, be stranger",
+        "definition": "To become, be stranger"
+      }
+    ]
+  },
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "partOfSpeech": "vb",
+    "gloss": "To be estranged from. semmwou v. semmo - Strangers. semsi, semse-, sems/t=, p.c",
+    "definition": "To be estranged from. semmwou v. semmo - Strangers. semsi, semse-, sems/t=, p.c",
+    "senses": [
+      {
+        "label": "samse",
+        "reference": "567a",
+        "gloss": "vi. To serve, worship",
+        "definition": "p.c. worshipper;"
+      },
+      {
+        "partOfSpeech": "m",
+        "gloss": "Service, worship",
+        "definition": "Service, worship"
+      },
+      {
+        "label": "ersemsi",
+        "gloss": "vi. To do service",
+        "definition": "vi. To do service"
+      },
+      {
+        "label": "refsemsi",
+        "partOfSpeech": "m",
+        "gloss": "worshipper, server",
+        "definition": "metrefsemsi: f. Service;"
+      },
+      {
+        "label": "jinsemsi",
+        "partOfSpeech": "m",
+        "gloss": "Service, religion",
+        "definition": "Service, religion"
+      }
+    ]
+  },
+  {
+    "headword": "semse- v. semsi - To serve. sems/t= v. semsi - To serve. sems/ji",
+    "copticWord": "ϣⲉⲙϣⲉ- ⲫ. ϣⲉⲙϣⲓ - Ⲧⲟ ϣⲉⲣⲫⲉ. ϣⲉⲙϣ/ⲧ= ⲫ. ϣⲉⲙϣⲓ - Ⲧⲟ ϣⲉⲣⲫⲉ. ϣⲉⲙϣ/ϫⲓ",
+    "englishTransliteration": "shemshe- f. shemshi - To sherfe. shemsh/t= f. shemshi - To sherfe. shemsh/ji",
+    "reference": "568a",
+    "gloss": "vi. To whisper. sen- v. sini - To ask. sen- v. swni - Sickness. sen= v. sini - To ask",
+    "definition": "vi. To whisper. sen- v. sini - To ask. sen- v. swni - Sickness. sen= v. sini - To ask"
+  },
+  {
+    "headword": "sennoufi v. sini - Good news. senc",
+    "copticWord": "ϣⲉⲛⲛⲟⲩϤⲓ ⲫ. ϣⲓⲛⲓ - Ⲅⲟⲟⲇ ⲛⲉⲱϣ. ϣⲉⲛⲥ",
+    "englishTransliteration": "shennouFi f. shini - Good neōsh. shens",
+    "reference": "572a",
+    "partOfSpeech": "m",
+    "gloss": "Linen, of fine flax. sent- v. (1)swnt - To plait. sent/c: (573b)",
+    "definition": "Louse's egg. sentw: (573b); f. Sheet, robe of linen. sentwli, [entwli: (573b); m. Unbleached, raw cloth. senfi, s/ifi: (574a); f. Scale (of fish). senh/t v. h/t - To have pity. senhin v. hin - Divination. ?senho v. ho -sen] v. (1)swnt - Plaited work. sep- v. (1)swp - To clip. sep- v. (2)swp - To buy. sep(Q) v. (1)swp - To be clipped. sobsebsepswb(Q) v. - To be sharpened. sepswp(Q) v. sobseb - To be sharpened. sephmot v. hmot - To thank. senes- v. sans - To nourish. sennifi v. nifi - Blow of breath. sennoh v. (2)se - A land measure."
+  }
+]

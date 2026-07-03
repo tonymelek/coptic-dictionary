@@ -1,0 +1,181 @@
+[
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "sbe: (603a)",
+    "definition": "m. Persea tree, lebbakh."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "sbin: (553a)",
+    "definition": "nn. Grain."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "sbin: (553a)",
+    "definition": "nn. Part of sheep's intestines."
+  },
+  {
+    "headword": "sbwbi",
+    "copticWord": "ϣⲃⲱⲃⲓ",
+    "englishTransliteration": "shvōvi",
+    "reference": "603a",
+    "partOfSpeech": "f",
+    "gloss": "Throat",
+    "definition": "Throat"
+  },
+  {
+    "headword": "sbwt",
+    "copticWord": "ϣⲃⲱⲧ",
+    "englishTransliteration": "shvōt",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "sbo]",
+        "copticWord": "ϣⲃⲟϯ",
+        "englishTransliteration": "shvoti"
+      }
+    ],
+    "reference": "554a",
+    "partOfSpeech": "m",
+    "gloss": "Rod, staff. (1)se, imperat. mase: (544b)",
+    "definition": "vi. To go;",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vi. To go to",
+        "definition": "vi. To go to"
+      },
+      {
+        "label": "ejen",
+        "gloss": "vi. To go on to",
+        "definition": "vi. To go on to"
+      },
+      {
+        "label": "sa",
+        "gloss": "vi. To go to",
+        "definition": "vi. To go to"
+      },
+      {
+        "label": "qa",
+        "gloss": "vi. To go beneath",
+        "definition": "vi. To go beneath"
+      },
+      {
+        "label": "qaten",
+        "gloss": "vi. To go up to",
+        "definition": "vi. To go up to"
+      },
+      {
+        "label": "ha",
+        "gloss": "vi. To go to",
+        "definition": "vi. To go to"
+      },
+      {
+        "label": "hi",
+        "gloss": "vi. To go on",
+        "definition": "vi. To go on"
+      },
+      {
+        "label": "qen",
+        "gloss": "vi. To go in",
+        "definition": "vi. To go in"
+      },
+      {
+        "label": "hiren",
+        "gloss": "vi. To go to",
+        "definition": "vi. To go to"
+      },
+      {
+        "label": "ebol",
+        "gloss": "vi. To go forth",
+        "definition": "vi. To go forth"
+      },
+      {
+        "label": "cabol n",
+        "gloss": "vi. To go forth from",
+        "definition": "vi. To go forth from"
+      },
+      {
+        "label": "epec/t",
+        "gloss": "vi. To go down, descend",
+        "definition": "vi. To go down, descend"
+      },
+      {
+        "label": "epswi",
+        "gloss": "vi. To go up, ascend",
+        "definition": "vi. To go up, ascend"
+      },
+      {
+        "label": "eqoun",
+        "gloss": "vi. To go in",
+        "definition": "vi. To go in"
+      },
+      {
+        "label": "eqr/i e",
+        "gloss": "vi. To go down to",
+        "definition": "vi. To go down to"
+      },
+      {
+        "label": "ehr/i",
+        "gloss": "vi. To go up",
+        "definition": "vi. To go up"
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "se: (546a)",
+    "definition": "m. Wood; se nnoh: m. A land measure (100 cubits);",
+    "senses": [
+      {
+        "label": "hamse",
+        "partOfSpeech": "m",
+        "gloss": "Carpenter",
+        "definition": "Carpenter"
+      },
+      {
+        "label": "erhamse",
+        "partOfSpeech": "vb",
+        "gloss": "To be carpenter",
+        "definition": "methamse: f. Carpenter's craft, carpentary."
+      }
+    ]
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "se: (546b)",
+    "definition": "nn. Hundred."
+  },
+  {
+    "headword": "(4)",
+    "copticWord": "(4)",
+    "englishTransliteration": "(4)",
+    "gloss": "se, sa: (547a)",
+    "definition": "by (in swearing)."
+  },
+  {
+    "headword": "sebi",
+    "copticWord": "ϣⲉⲃⲓ",
+    "englishTransliteration": "shevi",
+    "reference": "551a",
+    "gloss": "p.c. vb. To change, be changed",
+    "definition": "sobi: m. Changed, disguised person; hypocrite; metsobi: f. Hypocrisy; sebiw(once), sebie-, sebi/t=, sbbiw=, (Q) sebi/out: vt. to change; seb- v. (1)swp - To shave.",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vt. To be different from",
+        "definition": "sebiw: f. Change, exchange, requital;"
+      }
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "headword": "nh/t",
+    "copticWord": "ⲛϩ/ⲧ",
+    "englishTransliteration": "nh/t",
+    "partOfSpeech": "vb",
+    "gloss": "To consent, agree",
+    "definition": "metyat-: f. Confirmation; atywt nh/t: adj. Unconvinced, disagreeing; jinywt nh/t: m. greement, union."
+  },
+  {
+    "headword": "ywoui",
+    "copticWord": "ⲏⲱⲟⲩⲓ",
+    "englishTransliteration": "iōoui",
+    "reference": "443b",
+    "partOfSpeech": "m",
+    "gloss": "Shoe, pair of shoes",
+    "definition": "atywoui: adj. Shoeless."
+  },
+  {
+    "headword": "ywout",
+    "copticWord": "ⲏⲱⲟⲩⲧ",
+    "englishTransliteration": "iōout",
+    "reference": "462a",
+    "partOfSpeech": "n",
+    "gloss": "Name of the first month of the Coptic Year 'Tut'",
+    "definition": "Name of the first month of the Coptic Year 'Tut'"
+  },
+  {
+    "headword": "ywou]",
+    "copticWord": "ⲏⲱⲟⲩϯ",
+    "englishTransliteration": "iōouti",
+    "variants": [
+      {
+        "word": "youet",
+        "copticWord": "ⲏⲟⲩⲉⲧ",
+        "englishTransliteration": "iouet"
+      },
+      {
+        "word": "youwt=",
+        "copticWord": "ⲏⲟⲩⲱⲧ=",
+        "englishTransliteration": "iouōt="
+      },
+      {
+        "word": "you/t",
+        "note": "Q",
+        "copticWord": "ⲏⲟⲩ/ⲧ",
+        "englishTransliteration": "iou/t"
+      }
+    ],
+    "reference": "447b",
+    "gloss": "vi. To be gathered, collected",
+    "definition": "vt. gather. collect;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "Tto gather to, for",
+        "definition": "Tto gather to, for"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To gather upon",
+        "definition": "To gather upon"
+      },
+      {
+        "label": "nem",
+        "partOfSpeech": "vb",
+        "gloss": "To forgather with",
+        "definition": "To forgather with"
+      },
+      {
+        "label": "qen",
+        "partOfSpeech": "vb",
+        "gloss": "To gather in",
+        "definition": "To gather in"
+      },
+      {
+        "label": "ha",
+        "partOfSpeech": "vb",
+        "gloss": "To gather to",
+        "definition": "To gather to"
+      },
+      {
+        "label": "hi",
+        "partOfSpeech": "vb",
+        "gloss": "To gather at",
+        "definition": "To gather at"
+      },
+      {
+        "label": "eqoun",
+        "partOfSpeech": "vb",
+        "gloss": "To gather in, collect together",
+        "definition": "--: m. Gathering, congregation; ma nywou]: m. Place of meeting; jinywou]: m. Assemblage; ywoutc: f. Collection, assembly. yws, yes-, yas-, yas=, y/s (Q): (449b); vi. To be boundry, be fixed, be moderate; vt. to limit, determine, appoint;"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To decide for, ordain to",
+        "definition": "(Q) to be destined to, about to; vt. to appoint, destine to;"
+      },
+      {
+        "label": "ejen",
+        "gloss": "vi. To be appointed over, for",
+        "definition": "vt. to ordain for, set over;"
+      },
+      {
+        "label": "]yws",
+        "partOfSpeech": "vb",
+        "gloss": "To give orders, take decision, provide",
+        "definition": "refyws: m. Commander, draftsman; jinyws: m. Order, disposition; yos, yws: m. Border, limit; nome; province, district, suburb; bishopric; eryws: vb. To be limit, adjacent; ]yos: vb. To adjoin, set bounds; [iyos: vb. To adjoin; yese, yes/, pl. yeseu: mf. Borderer, neighbor, that which adjoins. ywsp v. ywbs - To be astonished. ywq, yoh, yeq-, yaq=, yeh (Q): (453b); vi. To be mixed, disturbed, clouded; vt. to mix, stir; nem-: vb. To appoint, decide with; ---: m. Ordinance, destiny, affair, fashion; atyws: adj. Unlimited, immoderate; eryws: vb. To set in order, prepare;"
+      }
+    ]
+  },
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "partOfSpeech": "vb",
+    "gloss": "To mix with",
+    "definition": "To mix with"
+  },
+  {
+    "headword": "nem",
+    "copticWord": "ⲛⲉⲙ",
+    "englishTransliteration": "nem",
+    "partOfSpeech": "vb",
+    "gloss": "To mix with",
+    "definition": "To mix with"
+  },
+  {
+    "headword": "qen",
+    "copticWord": "ϧⲉⲛ",
+    "englishTransliteration": "khen",
+    "partOfSpeech": "vb",
+    "gloss": "To mix with (agent)",
+    "definition": "To mix with (agent)"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "headword": "ebol ha",
+    "copticWord": "ⲉⲃⲟⲗ ϩⲁ",
+    "englishTransliteration": "evol ha",
+    "partOfSpeech": "vb",
+    "gloss": "To be saved from",
+    "definition": "To be saved from"
+  },
+  {
+    "headword": "qen",
+    "copticWord": "ϧⲉⲛ",
+    "englishTransliteration": "khen",
+    "partOfSpeech": "vb",
+    "gloss": "To saved in, from",
+    "definition": "---: n. Saftey, salvation;"
+  },
+  {
+    "headword": "reftoujo",
+    "copticWord": "ⲣⲉϤⲧⲟⲩϫⲟ",
+    "englishTransliteration": "reFtoujo",
+    "partOfSpeech": "m",
+    "gloss": "Health-giver, savior, saver",
+    "definition": "Health-giver, savior, saver"
+  },
+  {
+    "headword": "trim",
+    "copticWord": "ⲧⲣⲓⲙ",
+    "englishTransliteration": "trim",
+    "reference": "430b",
+    "partOfSpeech": "m",
+    "gloss": "Trefoil, clover",
+    "definition": "Trefoil, clover"
+  }
+]

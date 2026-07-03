@@ -1,0 +1,40 @@
+[
+  {
+    "headword": "r/c",
+    "copticWord": "ⲣ/ⲥ",
+    "englishTransliteration": "r/s",
+    "reference": "299b",
+    "partOfSpeech": "m",
+    "gloss": "South",
+    "definition": "South",
+    "senses": [
+      {
+        "label": "remr/c",
+        "partOfSpeech": "n",
+        "gloss": "Man of south, Upper Egyptian",
+        "definition": "mar/c: m. Southern Country, Upper Egypt."
+      }
+    ]
+  },
+  {
+    "headword": "r/c",
+    "copticWord": "ⲣ/ⲥ",
+    "englishTransliteration": "r/s",
+    "gloss": "v. rwic - To be watched",
+    "definition": "v. rwic - To be watched"
+  },
+  {
+    "headword": "r/t",
+    "copticWord": "ⲣ/ⲧ",
+    "englishTransliteration": "r/t",
+    "gloss": "v. er/t - To vow",
+    "definition": "v. er/t - To vow"
+  },
+  {
+    "headword": "r/t",
+    "copticWord": "ⲣ/ⲧ",
+    "englishTransliteration": "r/t",
+    "gloss": "v. rwt - To be planted",
+    "definition": "v. rwt - To be planted"
+  }
+]

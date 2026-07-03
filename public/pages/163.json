@@ -1,0 +1,90 @@
+[
+  {
+    "headword": "j",
+    "copticWord": "ϫ",
+    "englishTransliteration": "j",
+    "reference": "745a",
+    "gloss": "29th letter of the Coptic Alphabet",
+    "definition": "29th letter of the Coptic Alphabet"
+  },
+  {
+    "headword": "jabi- p.c. v. jwb - Feeble. jabjib",
+    "copticWord": "ϫⲁⲃⲓ- ⲡ.ⲥ. ⲫ. ϫⲱⲃ - ϥⲉⲉⲃⲗⲉ. ϫⲁⲃϫⲓⲃ",
+    "englishTransliteration": "gavi- p.s. f. jōv - feevle. gavjeeb",
+    "reference": "760b",
+    "partOfSpeech": "n",
+    "gloss": "Small in stature. jaie v. jaie- - Ugliness",
+    "definition": "Small in stature. jaie v. jaie- - Ugliness"
+  },
+  {
+    "headword": "jaie",
+    "copticWord": "ϫⲁⲓⲉ",
+    "englishTransliteration": "gaie",
+    "variants": [
+      {
+        "word": "jaio= (Q) jaiwou",
+        "copticWord": "ϫⲁⲓⲟ= (Ϧ) ϫⲁⲓⲱⲟⲩ",
+        "englishTransliteration": "gaio= (Kh) gaiōou"
+      }
+    ],
+    "reference": "465b",
+    "gloss": "vt",
+    "definition": "vt",
+    "senses": [
+      {
+        "label": "To make ugly; disgrace",
+        "partOfSpeech": "n",
+        "gloss": "Ugly one, ugliness, disgrace",
+        "definition": "metjaie: f. Ugliness, disgrace; erjaie: vb. To be ugly, disgraceful."
+      }
+    ]
+  },
+  {
+    "headword": "jal",
+    "copticWord": "ϫⲁⲗ",
+    "englishTransliteration": "gal",
+    "reference": "765b",
+    "partOfSpeech": "m",
+    "gloss": "Branch",
+    "definition": "Branch"
+  },
+  {
+    "headword": "jalim",
+    "copticWord": "ϫⲁⲗⲓⲙ",
+    "englishTransliteration": "galim",
+    "reference": "768a",
+    "gloss": "pl. Chickens",
+    "definition": "pl. Chickens"
+  },
+  {
+    "headword": "jamauli v. jamoul - Camels. jameuli v. jamoul - She-camel. jam/",
+    "copticWord": "ϫⲁⲙⲁⲩⲗⲓ ⲫ. ϫⲁⲙⲟⲩⲗ - Ⲥⲁⲙⲉⲗϣ. ϫⲁⲙⲉⲩⲗⲓ ⲫ. ϫⲁⲙⲟⲩⲗ - Ϣϩⲉ-ⲥⲁⲙⲉⲗ. ϫⲁⲙ/",
+    "englishTransliteration": "gamavli f. gamoul - Samelsh. gamevli f. gamoul - Shhe-samel. gam/",
+    "reference": "770b",
+    "partOfSpeech": "f",
+    "gloss": "Calm",
+    "definition": "Calm"
+  },
+  {
+    "headword": "jamoul",
+    "copticWord": "ϫⲁⲙⲟⲩⲗ",
+    "englishTransliteration": "gamoul",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "jameuli; pl. jamauli",
+        "copticWord": "ϫⲁⲙⲉⲩⲗⲓⲑ ⲡⲗ. ϫⲁⲙⲁⲩⲗⲓ",
+        "englishTransliteration": "gamevlith pl. gamavli"
+      },
+      {
+        "word": "[amauli",
+        "copticWord": "ϭⲁⲙⲁⲩⲗⲓ",
+        "englishTransliteration": "chamavli"
+      }
+    ],
+    "reference": "818b",
+    "partOfSpeech": "m",
+    "gloss": "Camel",
+    "definition": "Camel"
+  }
+]

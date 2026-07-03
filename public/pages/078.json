@@ -1,0 +1,78 @@
+[
+  {
+    "headword": "x",
+    "copticWord": "ⲝ",
+    "englishTransliteration": "ks",
+    "gloss": "The 14th letter of the Coptic Alphabet",
+    "definition": "x: The numeral 'sixty'."
+  },
+  {
+    "headword": "xenon",
+    "copticWord": "ⲝⲉⲛⲟⲛ",
+    "englishTransliteration": "ksenon",
+    "reference": "Gk?",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Insane asylum",
+    "definition": "Insane asylum"
+  },
+  {
+    "headword": "xect/c",
+    "copticWord": "ⲝⲉⲥⲧ/ⲥ",
+    "englishTransliteration": "ksest/s",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Roman measure nearly equal to 1 pint, used for fluids and grains",
+    "definition": "Roman measure nearly equal to 1 pint, used for fluids and grains"
+  },
+  {
+    "headword": "xmarwout v. cmou - Is blessed. xom/",
+    "copticWord": "ⲝⲙⲁⲣⲱⲟⲩⲧ ⲫ. ⲥⲙⲟⲩ - Ⲓϣ ⲃⲗⲉϣϣⲉⲇ. ⲝⲟⲙ/",
+    "englishTransliteration": "ksmarōout f. smou - Ish vleshshed. ksom/",
+    "reference": "Gk?",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Ruler, base, figure",
+    "definition": "Ruler, base, figure"
+  },
+  {
+    "headword": "xorgicmoc",
+    "copticWord": "ⲝⲟⲣⲅⲓⲥⲙⲟⲥ",
+    "englishTransliteration": "ksorgismos",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "pl. Magicians, astrologers",
+    "definition": "pl. Magicians, astrologers"
+  },
+  {
+    "headword": "xulon",
+    "copticWord": "ⲝⲩⲗⲟⲛ",
+    "englishTransliteration": "ksylon",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Wood, firewood, timber",
+    "definition": "log beam, post; club."
+  },
+  {
+    "headword": "xuroc",
+    "copticWord": "ⲝⲩⲣⲟⲥ",
+    "englishTransliteration": "ksyros",
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Medicine, cologne. xuct/rioc: (Gk)",
+    "definition": "m. Among instruments of a surgeon."
+  },
+  {
+    "headword": "xwrictia",
+    "copticWord": "ⲝⲱⲣⲓⲥⲧⲓⲁ",
+    "englishTransliteration": "ksōristia",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Exile, deportation",
+    "definition": "erxwricteuin, -rizin: vb. To exile, deport."
+  }
+]

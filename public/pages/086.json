@@ -1,0 +1,109 @@
+[
+  {
+    "headword": "r",
+    "copticWord": "ⲣ",
+    "englishTransliteration": "r",
+    "reference": "286a",
+    "gloss": "17th letter of the Coptic Alphabet",
+    "definition": "17th letter of the Coptic Alphabet",
+    "senses": [
+      {
+        "label": "r",
+        "gloss": "The numeral '100'",
+        "definition": "The numeral '100'"
+      },
+      {
+        "label": "r",
+        "gloss": "The numeral '900'",
+        "definition": "The numeral '900'"
+      }
+    ]
+  },
+  {
+    "headword": "ra",
+    "copticWord": "ⲣⲁ",
+    "englishTransliteration": "ra",
+    "variants": [
+      {
+        "word": "ra",
+        "copticWord": "ⲣⲁ",
+        "englishTransliteration": "ra"
+      }
+    ],
+    "reference": "287a",
+    "partOfSpeech": "m",
+    "gloss": "State, condition",
+    "definition": "State, condition"
+  },
+  {
+    "headword": "raka",
+    "copticWord": "ⲣⲁⲕⲁ",
+    "englishTransliteration": "raka",
+    "gloss": "(Heb)",
+    "definition": "Expressive of contempt, ignorant, bad, wretched ... etc."
+  },
+  {
+    "headword": "ramawou v. rwmi - Rich men. rami",
+    "copticWord": "ⲣⲁⲙⲁⲱⲟⲩ ⲫ. ⲣⲱⲙⲓ - Ⲣⲓⲥϩ ⲙⲉⲛ. ⲣⲁⲙⲓ",
+    "englishTransliteration": "ramaōou f. rōmi - Rish men. rami",
+    "reference": "294a",
+    "partOfSpeech": "mf",
+    "gloss": "A fish \"tilapria\"",
+    "definition": "A fish \"tilapria\""
+  },
+  {
+    "headword": "ramnoc",
+    "copticWord": "ⲣⲁⲙⲛⲟⲥ",
+    "englishTransliteration": "ramnos",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Name of various prickly shrubs",
+    "definition": "box-thorn, lycium europaeum."
+  },
+  {
+    "headword": "ran",
+    "copticWord": "ⲣⲁⲛ",
+    "englishTransliteration": "ran",
+    "variants": [
+      {
+        "word": "ren",
+        "copticWord": "ⲣⲉⲛ",
+        "englishTransliteration": "ren"
+      },
+      {
+        "word": "ren=",
+        "copticWord": "ⲣⲉⲛ=",
+        "englishTransliteration": "ren="
+      }
+    ],
+    "reference": "297b",
+    "partOfSpeech": "m",
+    "gloss": "Name",
+    "definition": "]ren= &c: vb. To give name, call; --- e-: vb. To give name to;",
+    "senses": [
+      {
+        "label": "eqoun",
+        "partOfSpeech": "vb",
+        "gloss": "To give in, inscribe name",
+        "definition": "mou] epiran: vb. To call a name, name, denominate."
+      }
+    ]
+  },
+  {
+    "headword": "raou/",
+    "copticWord": "ⲣⲁⲟⲩ/",
+    "englishTransliteration": "raou/",
+    "variants": [
+      {
+        "word": "rab/",
+        "copticWord": "ⲣⲁⲃ/",
+        "englishTransliteration": "rav/"
+      }
+    ],
+    "reference": "306a",
+    "partOfSpeech": "f",
+    "gloss": "Quarter of a town, neighborhood",
+    "definition": "metremraou/: f. Neighborhood."
+  }
+]

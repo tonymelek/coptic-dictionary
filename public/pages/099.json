@@ -1,0 +1,42 @@
+[
+  {
+    "headword": "jincob]",
+    "copticWord": "ϫⲓⲛⲥⲟⲃϯ",
+    "englishTransliteration": "jinsovti",
+    "partOfSpeech": "m",
+    "gloss": "Preparation",
+    "definition": "Preparation"
+  },
+  {
+    "headword": "coym= v. cwtem - To hear. coynef",
+    "copticWord": "ⲥⲟⲏⲙ= ⲫ. ⲥⲱⲧⲉⲙ - Ⲧⲟ ϩⲉⲁⲣ. ⲥⲟⲏⲛⲉϤ",
+    "englishTransliteration": "soim= f. sōtem - To hear. soineF",
+    "partOfSpeech": "m",
+    "gloss": "Tool, weapon, arrow",
+    "definition": "Tool, weapon, arrow"
+  },
+  {
+    "headword": "se ncoynef",
+    "copticWord": "ϣⲉ ⲛⲥⲟⲏⲛⲉϤ",
+    "englishTransliteration": "she nsoineF",
+    "partOfSpeech": "m",
+    "gloss": "Stroke, cast of weapon",
+    "definition": "coynef n]: m. Weapon for fighting; hi coynef: vb. To cast dart, shoot arrow;"
+  },
+  {
+    "headword": "ma nhicoynef",
+    "copticWord": "ⲙⲁ ⲛϩⲓⲥⲟⲏⲛⲉϤ",
+    "englishTransliteration": "ma nhisoineF",
+    "partOfSpeech": "m",
+    "gloss": "Place for shooting arrows",
+    "definition": "archery range;"
+  },
+  {
+    "headword": "refhi coynef",
+    "copticWord": "ⲣⲉϤϩⲓ ⲥⲟⲏⲛⲉϤ",
+    "englishTransliteration": "reFhi soineF",
+    "partOfSpeech": "m",
+    "gloss": "Shooter of arrows",
+    "definition": "archer."
+  }
+]

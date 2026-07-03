@@ -1,0 +1,185 @@
+[
+  {
+    "headword": "e",
+    "copticWord": "ⲉ",
+    "englishTransliteration": "e",
+    "partOfSpeech": "vb",
+    "gloss": "To be profitable to do so & so",
+    "definition": "To be profitable to do so & so",
+    "senses": [
+      {
+        "label": "n-(dat)",
+        "partOfSpeech": "vb",
+        "gloss": "To be profitable",
+        "definition": "To be profitable"
+      }
+    ]
+  },
+  {
+    "headword": "metnofri",
+    "copticWord": "ⲙⲉⲧⲛⲟϤⲣⲓ",
+    "englishTransliteration": "metnoFri",
+    "partOfSpeech": "f",
+    "gloss": "Good things",
+    "definition": "Good things"
+  },
+  {
+    "headword": "metatnofri",
+    "copticWord": "ⲙⲉⲧⲁⲧⲛⲟϤⲣⲓ",
+    "englishTransliteration": "metatnoFri",
+    "partOfSpeech": "adj",
+    "gloss": "Unprofitableness",
+    "definition": "Unprofitableness"
+  },
+  {
+    "headword": "noufi",
+    "copticWord": "ⲛⲟⲩϤⲓ",
+    "englishTransliteration": "nouFi",
+    "partOfSpeech": "adj",
+    "gloss": "Good",
+    "definition": "Good"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "noh: (241a)",
+    "definition": "pl. Eyelids."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "noh: (241a)",
+    "definition": "m. Rope, cord; sesnoh: n. Twist rope; nohi: m. Rope-maker."
+  },
+  {
+    "headword": "noheb",
+    "copticWord": "ⲛⲟϩⲉⲃ",
+    "englishTransliteration": "nohev",
+    "variants": [
+      {
+        "word": "nwheb",
+        "copticWord": "ⲛⲱϩⲉⲃ",
+        "englishTransliteration": "nōhev"
+      },
+      {
+        "word": "nehp",
+        "copticWord": "ⲛⲉϩⲡ",
+        "englishTransliteration": "nehp"
+      }
+    ],
+    "reference": "243a",
+    "gloss": "vt. To make ready (wagon by) yoking beasts",
+    "definition": "yoke (beasts);",
+    "senses": [
+      {
+        "label": "eqoun e",
+        "partOfSpeech": "vb",
+        "gloss": "To yoke to, join to",
+        "definition": "To yoke to, join to"
+      },
+      {
+        "label": "nahbef",
+        "partOfSpeech": "m",
+        "gloss": "Yoke",
+        "definition": "cross beam in loom; nahbi nahboui: f. Shoulder, back; neck;"
+      },
+      {
+        "label": "sinnahbi",
+        "partOfSpeech": "n",
+        "gloss": "Shoulder measure",
+        "definition": "height of shoulder;"
+      },
+      {
+        "label": "nastnahbi",
+        "partOfSpeech": "adj",
+        "gloss": "Stiff-necked",
+        "definition": "metnastnahbi: f. Obstinacy;"
+      },
+      {
+        "label": "jarebnahbi",
+        "partOfSpeech": "adj",
+        "gloss": "Bare-necked",
+        "definition": "[acinahbi: adj. High-necked; conceited;"
+      },
+      {
+        "label": "wli ntnahbi",
+        "partOfSpeech": "vb",
+        "gloss": "To take off neck",
+        "definition": "behead."
+      }
+    ]
+  },
+  {
+    "headword": "nohem",
+    "copticWord": "ⲛⲟϩⲉⲙ",
+    "englishTransliteration": "nohem",
+    "variants": [
+      {
+        "word": "nohem",
+        "copticWord": "ⲛⲟϩⲉⲙ",
+        "englishTransliteration": "nohem"
+      },
+      {
+        "word": "nahem",
+        "copticWord": "ⲛⲁϩⲉⲙ",
+        "englishTransliteration": "nahem"
+      },
+      {
+        "word": "nahm=",
+        "copticWord": "ⲛⲁϩⲙ=",
+        "englishTransliteration": "nahm="
+      },
+      {
+        "word": "(Q) nohem",
+        "copticWord": "(Ϧ) ⲛⲟϩⲉⲙ",
+        "englishTransliteration": "(Kh) nohem"
+      }
+    ],
+    "reference": "243b",
+    "gloss": "vi. To be saved, safe",
+    "definition": "vt. Save, preserve;",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vi. To be saved, escape from",
+        "definition": "escape safely to;"
+      },
+      {
+        "label": "ebol",
+        "gloss": "vt. Implying completion",
+        "definition": "---: m. Safety;"
+      },
+      {
+        "label": "jinnohem",
+        "partOfSpeech": "m",
+        "gloss": "Salvation, safety. refnohem: m. Savior",
+        "definition": "Salvation, safety. refnohem: m. Savior"
+      }
+    ]
+  },
+  {
+    "headword": "noj= v. (2)nouj - To throw. nojnej",
+    "copticWord": "ⲛⲟϫ= ⲫ. (2)ⲛⲟⲩϫ - Ⲧⲟ ⲧϩⲣⲟⲱ. ⲛⲟϫⲛⲉϫ",
+    "englishTransliteration": "noj= f. (2)nouj - To throō. nojnej",
+    "reference": "252b",
+    "gloss": "vt. To reprouach, mock. nta= v. (1)nte- - Belonging to",
+    "definition": "vt. To reprouach, mock. nta= v. (1)nte- - Belonging to"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "nte, nta=: (230a)",
+    "definition": "part of genitive, for greater precision than n-; where preceding word had indef. art.; between two proper names; after foregoing gen. or after attribute; after strong article; nta=: Indicating possession or ownership; of + pronoun;"
+  },
+  {
+    "headword": "ouonta=",
+    "copticWord": "ⲟⲩⲟⲛⲧⲁ=",
+    "englishTransliteration": "ouonta=",
+    "partOfSpeech": "vb",
+    "gloss": "There is, have",
+    "definition": "mmonta=: vb. There is not, not have; etenta=, petenta=, v/ ete-nta=: That which is mine, his & c."
+  }
+]

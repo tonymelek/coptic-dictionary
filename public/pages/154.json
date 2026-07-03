@@ -1,0 +1,243 @@
+[
+  {
+    "headword": "h",
+    "copticWord": "ϩ",
+    "englishTransliteration": "h",
+    "reference": "631a",
+    "gloss": "28th letter of the Coptic Alphabet",
+    "definition": "28th letter of the Coptic Alphabet"
+  },
+  {
+    "headword": "ha",
+    "copticWord": "ϩⲁ",
+    "englishTransliteration": "ha",
+    "variants": [
+      {
+        "word": "haro=",
+        "copticWord": "ϩⲁⲣⲟ=",
+        "englishTransliteration": "haro="
+      }
+    ],
+    "reference": "634a",
+    "gloss": "Prep. To, toward",
+    "definition": "ebol ha-: From; eqoun ha-: Into, unto."
+  },
+  {
+    "headword": "hai",
+    "copticWord": "ϩⲁⲓ",
+    "englishTransliteration": "hai",
+    "reference": "636b",
+    "partOfSpeech": "m",
+    "gloss": "Husband",
+    "definition": "Husband",
+    "senses": [
+      {
+        "label": "athai",
+        "partOfSpeech": "adj",
+        "gloss": "Not being husband, hus-bandless",
+        "definition": "Not being husband, hus-bandless"
+      },
+      {
+        "label": "erhai",
+        "partOfSpeech": "vb",
+        "gloss": "To be husband",
+        "definition": "qahai: Under, having husband; hemci nem hai: vb. To dwell with husband;"
+      },
+      {
+        "label": "[i",
+        "gloss": "hai: vb. To take husband",
+        "definition": "hai: vb. To take husband"
+      }
+    ]
+  },
+  {
+    "headword": "hal",
+    "copticWord": "ϩⲁⲗ",
+    "englishTransliteration": "hal",
+    "reference": "664b",
+    "partOfSpeech": "n",
+    "gloss": "w/vb. er- To deceive halai v. hwl - To fly",
+    "definition": "w/vb. er- To deceive halai v. hwl - To fly"
+  },
+  {
+    "headword": "halak",
+    "copticWord": "ϩⲁⲗⲁⲕ",
+    "englishTransliteration": "halak",
+    "variants": [
+      {
+        "word": "alak",
+        "copticWord": "ⲁⲗⲁⲕ",
+        "englishTransliteration": "alak"
+      }
+    ],
+    "reference": "668a",
+    "partOfSpeech": "f",
+    "gloss": "Ring, doorknocker",
+    "definition": "Ring, doorknocker"
+  },
+  {
+    "headword": "hal/",
+    "copticWord": "ϩⲁⲗ/",
+    "englishTransliteration": "hal/",
+    "reference": "667a",
+    "partOfSpeech": "m",
+    "gloss": "Miserly person",
+    "definition": "Miserly person"
+  },
+  {
+    "headword": "hal/t",
+    "copticWord": "ϩⲁⲗ/ⲧ",
+    "englishTransliteration": "hal/t",
+    "variants": [
+      {
+        "type": "pl.",
+        "word": "hala]",
+        "copticWord": "ϩⲁⲗⲁϯ",
+        "englishTransliteration": "halati"
+      }
+    ],
+    "reference": "671b",
+    "partOfSpeech": "m",
+    "gloss": "Flying creature, bird",
+    "definition": "Flying creature, bird"
+  },
+  {
+    "headword": "halkou",
+    "copticWord": "ϩⲁⲗⲕⲟⲩ",
+    "englishTransliteration": "halkou",
+    "reference": "668b",
+    "gloss": "fm. Sickle",
+    "definition": "fm. Sickle"
+  },
+  {
+    "headword": "hallouc",
+    "copticWord": "ϩⲁⲗⲗⲟⲩⲥ",
+    "englishTransliteration": "hallous",
+    "reference": "671b",
+    "partOfSpeech": "m",
+    "gloss": "Spider's web",
+    "definition": "Spider's web"
+  },
+  {
+    "headword": "halmi",
+    "copticWord": "ϩⲁⲗⲙⲓ",
+    "englishTransliteration": "halmi",
+    "reference": "670b",
+    "partOfSpeech": "m",
+    "gloss": "Dung, slime. halwm = alwm - Cheese. halwouli v. hwl - Flight of birds. ham-, am-: (673b)",
+    "definition": "m. Craftsman, smith."
+  },
+  {
+    "headword": "hamkal v. kal - Bolt-smith. hamnoub v. noub - Goldsmith. han",
+    "copticWord": "ϩⲁⲙⲕⲁⲗ ⲫ. ⲕⲁⲗ - Ⲃⲟⲗⲧ-ϣⲙⲓⲧϩ. ϩⲁⲙⲛⲟⲩⲃ ⲫ. ⲛⲟⲩⲃ - Ⲅⲟⲗⲇϣⲙⲓⲧϩ. ϩⲁⲛ",
+    "englishTransliteration": "hamkal f. kal - Volt-shmith. hamnouv f. nouv - Goldshmith. han",
+    "reference": "685a",
+    "gloss": "Pl. Art. Some. (pl. of ou-). hanarouhi v. rouhi - Evening. hanho v. ho - Away from",
+    "definition": "Pl. Art. Some. (pl. of ou-). hanarouhi v. rouhi - Evening. hanho v. ho - Away from"
+  },
+  {
+    "headword": "hap",
+    "copticWord": "ϩⲁⲡ",
+    "englishTransliteration": "hap",
+    "reference": "693b",
+    "partOfSpeech": "m",
+    "gloss": "Judgement, inquest",
+    "definition": "erhap: vb. To give judgement, go to law;",
+    "senses": [
+      {
+        "label": "]hap",
+        "partOfSpeech": "vb",
+        "gloss": "To give judgement, judge",
+        "definition": "at]hap: adj. Not judging; man]hap: m. Judge; ma n]hap: m. Judge-chamber,"
+      },
+      {
+        "label": "court; hioui ephap",
+        "partOfSpeech": "vb",
+        "gloss": "To cast to law, condemn",
+        "definition": "To cast to law, condemn"
+      },
+      {
+        "label": "[ihap",
+        "partOfSpeech": "vb",
+        "gloss": "Receive judgement, go to law",
+        "definition": "Receive judgement, go to law"
+      }
+    ]
+  },
+  {
+    "headword": "haperw] v. erw] - Sucking. hapi",
+    "copticWord": "ϩⲁⲡⲉⲣⲱϯ ⲫ. ⲉⲣⲱϯ - Ϣⲩⲥⲕⲓⲛⲅ. ϩⲁⲡⲓ",
+    "englishTransliteration": "haperōti f. erōti - Shysking. hapi",
+    "reference": "696a",
+    "partOfSpeech": "n",
+    "gloss": "The god \"Apis\"",
+    "definition": "The god \"Apis\""
+  },
+  {
+    "headword": "haraj",
+    "copticWord": "ϩⲁⲣⲁϫ",
+    "englishTransliteration": "haraj",
+    "variants": [
+      {
+        "word": "hajar",
+        "copticWord": "ϩⲁϫⲁⲣ",
+        "englishTransliteration": "hagar"
+      }
+    ],
+    "reference": "708b",
+    "gloss": "pl. Branches. haro= v. ha - To",
+    "definition": "pl. Branches. haro= v. ha - To"
+  },
+  {
+    "headword": "hat",
+    "copticWord": "ϩⲁⲧ",
+    "englishTransliteration": "hat",
+    "reference": "713b",
+    "partOfSpeech": "m",
+    "gloss": "Silver, silver coin, money",
+    "definition": "Silver, silver coin, money",
+    "senses": [
+      {
+        "label": "(f)",
+        "definition": "athat at[ne hat: adj. Without money, without payment; maihat: m. Money-loving; mankhat: m. Silversmith; ]hat: vb. Give, pay silver (money)."
+      }
+    ]
+  },
+  {
+    "headword": "haji",
+    "copticWord": "ϩⲁϫⲓ",
+    "englishTransliteration": "haji",
+    "reference": "744a",
+    "partOfSpeech": "m",
+    "gloss": "Snare",
+    "definition": "Snare"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "he: (640a)",
+    "definition": "interj. Ho!"
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "he: (640a)",
+    "definition": "n. Hinder part, back."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "hebi: (655b)",
+    "definition": "vi. To be low, short."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "hebi: (656b)",
+    "definition": "m. Plough; moulwl nhebi: m. Yoke of plough-ing beasts."
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "headword": "kamara",
+    "copticWord": "ⲕⲁⲙⲁⲣⲁ",
+    "englishTransliteration": "kamara",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Anything with an arched cover, covered carriage, vaulted chamber",
+    "definition": "Anything with an arched cover, covered carriage, vaulted chamber"
+  },
+  {
+    "headword": "kaminoc",
+    "copticWord": "ⲕⲁⲙⲓⲛⲟⲥ",
+    "englishTransliteration": "kaminos",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Oven, furnace, kiln",
+    "definition": "Oven, furnace, kiln"
+  },
+  {
+    "headword": "kampi",
+    "copticWord": "ⲕⲁⲙⲡⲓ",
+    "englishTransliteration": "kampi",
+    "reference": "110b",
+    "partOfSpeech": "f",
+    "gloss": "Cricket, cockroach",
+    "definition": "sparrow, finch."
+  },
+  {
+    "headword": "kan",
+    "copticWord": "ⲕⲁⲛ",
+    "englishTransliteration": "kan",
+    "reference": "Gk",
+    "partOfSpeech": "part",
+    "isGreek": true,
+    "gloss": "Even if, even",
+    "definition": "Even if, even"
+  },
+  {
+    "headword": "kaneon",
+    "copticWord": "ⲕⲁⲛⲉⲟⲛ",
+    "englishTransliteration": "kaneon",
+    "variants": [
+      {
+        "word": "kanoun",
+        "copticWord": "ⲕⲁⲛⲟⲩⲛ",
+        "englishTransliteration": "kanoun"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Basket of reed or cane, bread basket",
+    "definition": "Basket of reed or cane, bread basket"
+  },
+  {
+    "headword": "kannabic",
+    "copticWord": "ⲕⲁⲛⲛⲁⲃⲓⲥ",
+    "englishTransliteration": "kannavis",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Hemp, cannabis sativa",
+    "definition": "Hemp, cannabis sativa"
+  },
+  {
+    "headword": "kanoun",
+    "copticWord": "ⲕⲁⲛⲟⲩⲛ",
+    "englishTransliteration": "kanoun",
+    "reference": "Gk?",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A musical instrument",
+    "definition": "A musical instrument"
+  },
+  {
+    "headword": "kanoufi",
+    "copticWord": "ⲕⲁⲛⲟⲩϤⲓ",
+    "englishTransliteration": "kanouFi",
+    "reference": "113a",
+    "partOfSpeech": "m",
+    "gloss": "A fish, babus, bynni",
+    "definition": "A fish, babus, bynni"
+  },
+  {
+    "headword": "kanwn",
+    "copticWord": "ⲕⲁⲛⲱⲛ",
+    "englishTransliteration": "kanōn",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Rule, standard, scheme, model",
+    "definition": "Rule, standard, scheme, model"
+  },
+  {
+    "headword": "kap",
+    "copticWord": "ⲕⲁⲡ",
+    "englishTransliteration": "kap",
+    "reference": "113a",
+    "partOfSpeech": "m",
+    "gloss": "String of harp or similar instruments, thread, string, strand",
+    "definition": "masi ntepikap: m. Plumb line; cankap: Rope-maker, rope-seller."
+  },
+  {
+    "headword": "kapnoc",
+    "copticWord": "ⲕⲁⲡⲛⲟⲥ",
+    "englishTransliteration": "kapnos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Smoke",
+    "definition": "Smoke"
+  },
+  {
+    "headword": "kapsw",
+    "copticWord": "ⲕⲁⲡϣⲱ",
+    "englishTransliteration": "kapshō",
+    "variants": [
+      {
+        "word": "-so",
+        "copticWord": "-ϣⲟ",
+        "englishTransliteration": "-sho"
+      }
+    ],
+    "reference": "114b",
+    "partOfSpeech": "n",
+    "gloss": "Sand (waste) land",
+    "definition": "Sand (waste) land"
+  },
+  {
+    "headword": "karap/p",
+    "copticWord": "ⲕⲁⲣⲁⲡ/ⲡ",
+    "englishTransliteration": "karap/p",
+    "variants": [
+      {
+        "word": "-pip",
+        "copticWord": "-ⲡⲓⲡ",
+        "englishTransliteration": "-pip"
+      }
+    ],
+    "reference": "117a",
+    "partOfSpeech": "m",
+    "gloss": "Hoopoe",
+    "definition": "Hoopoe"
+  },
+  {
+    "headword": "kardia",
+    "copticWord": "ⲕⲁⲣⲇⲓⲁ",
+    "englishTransliteration": "kardia",
+    "variants": [
+      {
+        "word": "-iac",
+        "copticWord": "-ⲓⲁⲥ",
+        "englishTransliteration": "-ias"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Heart, inclination, desire, mind",
+    "definition": "Heart, inclination, desire, mind"
+  },
+  {
+    "headword": "kari",
+    "copticWord": "ⲕⲁⲣⲓ",
+    "englishTransliteration": "kari",
+    "reference": "115a",
+    "partOfSpeech": "f",
+    "gloss": "Gullet, belly",
+    "definition": "Gullet, belly"
+  },
+  {
+    "headword": "karoukion",
+    "copticWord": "ⲕⲁⲣⲟⲩⲕⲓⲟⲛ",
+    "englishTransliteration": "karoukion",
+    "gloss": "(lat)",
+    "definition": "m. Carriage."
+  },
+  {
+    "headword": "karpoc",
+    "copticWord": "ⲕⲁⲣⲡⲟⲥ",
+    "englishTransliteration": "karpos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Fruit, seed, offspring, benefit",
+    "definition": "Fruit, seed, offspring, benefit"
+  },
+  {
+    "headword": "kartalloc",
+    "copticWord": "ⲕⲁⲣⲧⲁⲗⲗⲟⲥ",
+    "englishTransliteration": "kartallos",
+    "variants": [
+      {
+        "word": "-aloc",
+        "copticWord": "-ⲁⲗⲟⲥ",
+        "englishTransliteration": "-alos"
+      },
+      {
+        "word": "karyalloc",
+        "copticWord": "ⲕⲁⲣⲏⲁⲗⲗⲟⲥ",
+        "englishTransliteration": "kariallos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Basket with pointed bottom",
+    "definition": "Basket with pointed bottom"
+  },
+  {
+    "headword": "kartaloc v. kartalloc - Basket. karouc",
+    "copticWord": "ⲕⲁⲣⲧⲁⲗⲟⲥ ⲫ. ⲕⲁⲣⲧⲁⲗⲗⲟⲥ - Ⲃⲁϣⲕⲉⲧ. ⲕⲁⲣⲟⲩⲥ",
+    "englishTransliteration": "kartalos f. kartallos - Vashket. karous",
+    "reference": "117b",
+    "gloss": "n (adj). Curled (of hair). karj- v. kwrj - To break off. karjsai v. kwrj - Broken-nosed",
+    "definition": "n (adj). Curled (of hair). karj- v. kwrj - To break off. karjsai v. kwrj - Broken-nosed"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "kac: (119b)",
+    "definition": "m. Bone; mer-, morkac: m. Bone setter; erkac: vb. To become bone (through sickness);"
+  },
+  {
+    "headword": "kacb/t",
+    "copticWord": "ⲕⲁⲥⲃ/ⲧ",
+    "englishTransliteration": "kasv/t",
+    "partOfSpeech": "n",
+    "gloss": "Rib-bones",
+    "definition": "kacro: f. Jaw-bone; ---: m. Stone, pip (of fruit: grapes), gourd."
+  }
+]

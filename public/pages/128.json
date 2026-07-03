@@ -1,0 +1,211 @@
+[
+  {
+    "headword": "iri n",
+    "copticWord": "ⲓⲣⲓ ⲛ",
+    "englishTransliteration": "iri n",
+    "variants": [
+      {
+        "word": "lom",
+        "copticWord": "ⲗⲟⲙ",
+        "englishTransliteration": "lom"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To make a crown, circle",
+    "definition": "To make a crown, circle"
+  },
+  {
+    "headword": "]",
+    "copticWord": "ϯ",
+    "englishTransliteration": "ti",
+    "variants": [
+      {
+        "word": "lom",
+        "copticWord": "ⲗⲟⲙ",
+        "englishTransliteration": "lom"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To crown, set a crown upon",
+    "definition": "To crown, set a crown upon"
+  },
+  {
+    "headword": "jin]",
+    "copticWord": "ϫⲓⲛϯ",
+    "englishTransliteration": "jinti",
+    "variants": [
+      {
+        "word": "lom",
+        "copticWord": "ⲗⲟⲙ",
+        "englishTransliteration": "lom"
+      }
+    ],
+    "partOfSpeech": "f",
+    "gloss": "Crowning (of bridal crown)",
+    "definition": "Crowning (of bridal crown)"
+  },
+  {
+    "headword": "[i",
+    "copticWord": "ϭⲓ",
+    "englishTransliteration": "chi",
+    "variants": [
+      {
+        "word": "lom",
+        "copticWord": "ⲗⲟⲙ",
+        "englishTransliteration": "lom"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To receive, bear crown. ,lomlem: (516b)",
+    "definition": "vt. To crown."
+  },
+  {
+    "headword": "mom",
+    "copticWord": "ⲙⲟⲙ",
+    "englishTransliteration": "mom",
+    "variants": [
+      {
+        "word": "(Q)",
+        "copticWord": "(Ϧ)",
+        "englishTransliteration": "(Kh)"
+      },
+      {
+        "word": "/m",
+        "copticWord": "/ⲙ",
+        "englishTransliteration": "/m"
+      }
+    ],
+    "reference": "109b",
+    "gloss": "vi. To be, become black",
+    "definition": ",ame, ,am/, ,emi, ,ameu: Adj. Black;",
+    "senses": [
+      {
+        "partOfSpeech": "mf",
+        "gloss": "Black person or thing",
+        "definition": "ctu,emi: m. Black cumin; er,emi: vb. To be black;"
+      },
+      {
+        "label": "/mi",
+        "partOfSpeech": "m",
+        "gloss": "The black land, Egypt",
+        "definition": "remn,/mi: Egyptian;"
+      },
+      {
+        "label": "metremn",
+        "partOfSpeech": "f",
+        "gloss": "Egyptian nationality or speech ,/mi: f. Brazier, hearth",
+        "definition": "Egyptian nationality or speech ,/mi: f. Brazier, hearth"
+      }
+    ]
+  },
+  {
+    "headword": "nau",
+    "copticWord": "ⲛⲁⲩ",
+    "englishTransliteration": "nav",
+    "reference": "112b",
+    "partOfSpeech": "m",
+    "gloss": "Sheaf",
+    "definition": "Sheaf"
+  },
+  {
+    "headword": "oiak",
+    "copticWord": "ⲟⲓⲁⲕ",
+    "englishTransliteration": "oiak",
+    "reference": "133b",
+    "gloss": "Kiahk, name of the 4th month of the Coptic calendar",
+    "definition": "Kiahk, name of the 4th month of the Coptic calendar"
+  },
+  {
+    "headword": "ol",
+    "copticWord": "ⲟⲗ",
+    "englishTransliteration": "ol",
+    "reference": "556b",
+    "partOfSpeech": "m",
+    "gloss": "Hole",
+    "definition": "Hole"
+  },
+  {
+    "headword": "oi n",
+    "copticWord": "ⲟⲓ ⲛ",
+    "englishTransliteration": "oi n",
+    "variants": [
+      {
+        "word": "ol",
+        "copticWord": "ⲟⲗ",
+        "englishTransliteration": "ol"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To be full of holes. ,ondrit/c: (Gk)",
+    "definition": "f. Flour."
+  },
+  {
+    "headword": "orten v. korten - House-leek",
+    "copticWord": "ⲟⲣⲧⲉⲛ ⲫ. ⲕⲟⲣⲧⲉⲛ - Ϩⲟⲩϣⲉ-ⲗⲉⲉⲕ",
+    "englishTransliteration": "orten f. korten - Houshe-leek",
+    "variants": [
+      {
+        "word": "oc",
+        "copticWord": "ⲟⲥ",
+        "englishTransliteration": "os"
+      }
+    ],
+    "reference": "517b",
+    "partOfSpeech": "n",
+    "gloss": "Eructation, vomiting",
+    "definition": "Eructation, vomiting"
+  },
+  {
+    "headword": "oh",
+    "copticWord": "ⲟϩ",
+    "englishTransliteration": "oh",
+    "reference": "132b",
+    "gloss": "vi. To be envious, zealous, emulate",
+    "definition": "vi. To be envious, zealous, emulate",
+    "senses": [
+      {
+        "label": "ref",
+        "partOfSpeech": "m",
+        "gloss": "Zealous person, rival, imitator",
+        "definition": "Zealous person, rival, imitator"
+      },
+      {
+        "partOfSpeech": "m",
+        "gloss": "Envy, zeal",
+        "definition": "Envy, zeal"
+      },
+      {
+        "label": "]",
+        "partOfSpeech": "vb",
+        "gloss": "To cause envy, make zealous",
+        "definition": "To cause envy, make zealous"
+      },
+      {
+        "label": "oh",
+        "gloss": "vt. To make zealous. ,oh v. koh - Angle. ,oh,eh v. ,oh - To make zealous. ,racye, er,racye: (Gk)",
+        "definition": "To make use of, act, employ. ,remrem: (116a); vi. To murmur, be vexed; hi,oh: vb. Upbraid;"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To murmur (w/ d.o.)",
+        "definition": "vi. To murmur (w/ d.o.)"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To murmur against",
+        "definition": "vi. To murmur against"
+      },
+      {
+        "label": "eybe",
+        "gloss": "vi. To murmur concerning",
+        "definition": "--- ejen: vi. To murmur against; --- nca: vi. To murmur against; --- qa-: vi. To murmur against; ---: m. Mumrmuring, complaint; at,remrem: adj. Without complaint;"
+      },
+      {
+        "label": "ref",
+        "partOfSpeech": "m",
+        "gloss": "Murmurer",
+        "definition": "Murmurer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "headword": "aqwm",
+    "copticWord": "ⲁϧⲱⲙ",
+    "englishTransliteration": "akhōm",
+    "reference": "25a",
+    "partOfSpeech": "m",
+    "gloss": "Eagle",
+    "definition": "orig. falcon, vulture."
+  },
+  {
+    "headword": "aqwri",
+    "copticWord": "ⲁϧⲱⲣⲓ",
+    "englishTransliteration": "akhōri",
+    "variants": [
+      {
+        "word": "aqwiri",
+        "copticWord": "ⲁϧⲱⲓⲣⲓ",
+        "englishTransliteration": "akhōiri"
+      },
+      {
+        "word": "aqori",
+        "copticWord": "ⲁϧⲟⲣⲓ",
+        "englishTransliteration": "akhori"
+      }
+    ],
+    "reference": "23b",
+    "partOfSpeech": "m",
+    "gloss": "Asp. aha, ah/: (64b)",
+    "definition": "part. `yes';",
+    "senses": [
+      {
+        "label": "a",
+        "gloss": "Answers questions affirmatively,",
+        "definition": "Answers questions affirmatively,"
+      },
+      {
+        "label": "b",
+        "gloss": "Varies with `ce',",
+        "definition": "Varies with `ce',"
+      },
+      {
+        "label": "c",
+        "gloss": "Sometimes ce - more emphatic, contradictory, answers m/,",
+        "definition": "Sometimes ce - more emphatic, contradictory, answers m/,"
+      },
+      {
+        "label": "d",
+        "gloss": "With conditional icje or eswp, if so, if indeed,",
+        "definition": "With conditional icje or eswp, if so, if indeed,"
+      },
+      {
+        "label": "e",
+        "gloss": "Verily, well then, indeed,",
+        "definition": "Verily, well then, indeed,"
+      },
+      {
+        "label": "f",
+        "gloss": "Introduces questions",
+        "definition": "Introduces questions"
+      }
+    ]
+  },
+  {
+    "headword": "ah/ v. aha - Yes ahi",
+    "copticWord": "ⲁϩ/ ⲫ. ⲁϩⲁ - Ⲏⲉϣ ⲁϩⲓ",
+    "englishTransliteration": "ah/ f. aha - Iesh ahi",
+    "reference": "24a",
+    "partOfSpeech": "m",
+    "gloss": "Length, limit of life, life span",
+    "definition": "Length, limit of life, life span",
+    "senses": [
+      {
+        "label": "erahi",
+        "partOfSpeech": "vb",
+        "gloss": "Pass life",
+        "definition": "Pass life"
+      },
+      {
+        "label": "nebahi",
+        "partOfSpeech": "n",
+        "gloss": "Long-lived, only with met-or er-",
+        "definition": "Long-lived, only with met-or er-"
+      },
+      {
+        "label": "metsarahi",
+        "partOfSpeech": "f",
+        "gloss": "Short life",
+        "definition": "ersarahi: vb. To be short-lived; jemahi: vb. To have (find) ling life."
+      }
+    ]
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "aho, ahor, pl. ahwr & sg as pl: (24b)",
+    "definition": "m. Treasure; treasury, store-house; anahwr: pl. Store-houses.",
+    "senses": [
+      {
+        "label": "(2)",
+        "gloss": "aho: (24b)",
+        "definition": "n. Dwelling, abode. ahom: (24b); m. only with fi- forming vi. to sigh, groan;"
+      }
+    ]
+  },
+  {
+    "headword": "fiahom",
+    "copticWord": "Ϥⲓⲁϩⲟⲙ",
+    "englishTransliteration": "Fiahom",
+    "partOfSpeech": "m",
+    "gloss": "Groan, yawn, roar. ahor v. (1)aho - Treasure",
+    "definition": "Groan, yawn, roar. ahor v. (1)aho - Treasure"
+  },
+  {
+    "headword": "ajol]",
+    "copticWord": "ⲁϫⲟⲗϯ",
+    "englishTransliteration": "ajolti",
+    "reference": "26a",
+    "partOfSpeech": "n",
+    "gloss": "Wagon, cart",
+    "definition": "Wagon, cart"
+  }
+]

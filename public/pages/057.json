@@ -1,0 +1,123 @@
+[
+  {
+    "headword": "m",
+    "copticWord": "ⲙ",
+    "englishTransliteration": "m",
+    "reference": "152a",
+    "gloss": "The 12th letter of the Coptic Alphabet",
+    "definition": "The 12th letter of the Coptic Alphabet",
+    "senses": [
+      {
+        "label": "m",
+        "gloss": "numeral '40'",
+        "definition": "numeral '40'"
+      }
+    ]
+  },
+  {
+    "headword": "ma",
+    "copticWord": "ⲙⲁ",
+    "englishTransliteration": "ma",
+    "variants": [
+      {
+        "word": "mai",
+        "copticWord": "ⲙⲁⲓ",
+        "englishTransliteration": "mai"
+      },
+      {
+        "word": "mou",
+        "copticWord": "ⲙⲟⲩ",
+        "englishTransliteration": "mou"
+      }
+    ],
+    "reference": "153a",
+    "partOfSpeech": "m",
+    "gloss": "Place",
+    "definition": "dwelling place; chamber; monk's cell; temple, shrine, monastery; part, district; duty; remvma: m. Man of the place, native;",
+    "senses": [
+      {
+        "label": "ma n",
+        "partOfSpeech": "m",
+        "gloss": "Place of, auxillary in translating Gk words",
+        "definition": "in prepositional phrases epman-, pma n- merely indicating place 'where', direction 'to'; indefinitely 'anywhere';"
+      },
+      {
+        "label": "epma n",
+        "gloss": "In place of",
+        "definition": "In place of"
+      },
+      {
+        "label": "euma",
+        "gloss": "to, In one place, together",
+        "definition": "to, In one place, together"
+      },
+      {
+        "label": "kata ma",
+        "gloss": "In different or several places",
+        "definition": "In different or several places"
+      },
+      {
+        "label": "sa paima",
+        "gloss": "Up to here, so far",
+        "definition": "Up to here, so far"
+      },
+      {
+        "label": "hiouma",
+        "gloss": "to, In one place",
+        "definition": "to, In one place"
+      },
+      {
+        "label": "mai niben",
+        "gloss": "Every place, everywhere",
+        "definition": "Every place, everywhere"
+      },
+      {
+        "label": "pima etemmau",
+        "gloss": "That place, there",
+        "definition": "That place, there"
+      },
+      {
+        "label": "a ma",
+        "partOfSpeech": "vb",
+        "gloss": "To allow place, give opportunity",
+        "definition": "To allow place, give opportunity"
+      },
+      {
+        "label": "ervma",
+        "partOfSpeech": "vb",
+        "gloss": "To take place of, succeed",
+        "definition": "To take place of, succeed"
+      },
+      {
+        "label": "oi nkema",
+        "partOfSpeech": "vb",
+        "gloss": "To be elsewhere, separated, unclean",
+        "definition": "To be elsewhere, separated, unclean"
+      },
+      {
+        "label": "]ma",
+        "partOfSpeech": "vb",
+        "gloss": "To give place, permit",
+        "definition": "jemma: vb. To find place, opportunity."
+      }
+    ]
+  },
+  {
+    "headword": "ma",
+    "copticWord": "ⲙⲁ",
+    "englishTransliteration": "ma",
+    "reference": "155b",
+    "gloss": "imperat. of ], To give",
+    "definition": "imperat. of ], To give"
+  },
+  {
+    "headword": "magganon",
+    "copticWord": "ⲙⲁⲅⲅⲁⲛⲟⲛ",
+    "englishTransliteration": "manganon",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A weapon for launching ballistics (arrows or stones), catapult",
+    "definition": "crane."
+  }
+]

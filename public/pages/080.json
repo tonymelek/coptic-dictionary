@@ -1,0 +1,261 @@
+[
+  {
+    "headword": "organon",
+    "copticWord": "ⲟⲣⲅⲁⲛⲟⲛ",
+    "englishTransliteration": "organon",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "A musical instrument, organ",
+    "definition": "A musical instrument, organ"
+  },
+  {
+    "headword": "org/",
+    "copticWord": "ⲟⲣⲅ/",
+    "englishTransliteration": "org/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Temperament, mood",
+    "definition": "anger, wrath; passion."
+  },
+  {
+    "headword": "oryinon",
+    "copticWord": "ⲟⲣⲏⲓⲛⲟⲛ",
+    "englishTransliteration": "oriinon",
+    "variants": [
+      {
+        "word": "oryion",
+        "copticWord": "ⲟⲣⲏⲓⲟⲛ",
+        "englishTransliteration": "oriion"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "n",
+    "isGreek": true,
+    "gloss": "Of the voice",
+    "definition": "high-pitched, shrill."
+  },
+  {
+    "headword": "oryodoxia",
+    "copticWord": "ⲟⲣⲏⲟⲇⲟⲝⲓⲁ",
+    "englishTransliteration": "oriodoksia",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Right opinion, orthodoxy",
+    "definition": "oryodoxoc, -/: m. Orthodox in religion."
+  },
+  {
+    "headword": "ormickoc",
+    "copticWord": "ⲟⲣⲙⲓⲥⲕⲟⲥ",
+    "englishTransliteration": "ormiskos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Small necklace",
+    "definition": "Small necklace"
+  },
+  {
+    "headword": "oroboc",
+    "copticWord": "ⲟⲣⲟⲃⲟⲥ",
+    "englishTransliteration": "orovos",
+    "variants": [
+      {
+        "word": "orob/",
+        "copticWord": "ⲟⲣⲟⲃ/",
+        "englishTransliteration": "orov/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Bitter vetch",
+    "definition": "Bitter vetch"
+  },
+  {
+    "headword": "orvanoc",
+    "copticWord": "ⲟⲣⲫⲁⲛⲟⲥ",
+    "englishTransliteration": "orfanos",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Orphan, without parents, fatherless",
+    "definition": "Orphan, without parents, fatherless"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "oci: (256b)",
+    "definition": "m. Loss, damage, fine; ]oci: vb. To suffer loss, hurt, be fined."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "oci: (257a)",
+    "definition": "n. In pise noci 'tamarisk'."
+  },
+  {
+    "headword": "oude",
+    "copticWord": "ⲟⲩⲇⲉ",
+    "englishTransliteration": "oude",
+    "reference": "Gk",
+    "isGreek": true,
+    "gloss": "neg part. But not",
+    "definition": "and not, nor."
+  },
+  {
+    "headword": "okoun",
+    "copticWord": "ⲟⲕⲟⲩⲛ",
+    "englishTransliteration": "okoun",
+    "reference": "Gk",
+    "partOfSpeech": "adv",
+    "isGreek": true,
+    "gloss": "Certainly not",
+    "definition": "therefore; then do you not; but at least."
+  },
+  {
+    "headword": "oul/",
+    "copticWord": "ⲟⲩⲗ/",
+    "englishTransliteration": "oul/",
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Wound scarred over, scar",
+    "definition": "Wound scarred over, scar"
+  },
+  {
+    "headword": "oun",
+    "copticWord": "ⲟⲩⲛ",
+    "englishTransliteration": "oun",
+    "reference": "Gk",
+    "partOfSpeech": "adv",
+    "isGreek": true,
+    "gloss": "So, then, well, as I was saying",
+    "definition": "So, then, well, as I was saying"
+  },
+  {
+    "headword": "ouranoc",
+    "copticWord": "ⲟⲩⲣⲁⲛⲟⲥ",
+    "englishTransliteration": "ouranos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Heaven, firmament of heaven",
+    "definition": "tent, pavilion; climate."
+  },
+  {
+    "headword": "o'wnion",
+    "copticWord": "ⲟⲯⲱⲛⲓⲟⲛ",
+    "englishTransliteration": "opsōnion",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Salary",
+    "definition": "pay, allowance, fee; wage."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ohi, iohi: (258a)",
+    "definition": "m. Yard (of house), fold (for cattle, sheep); pasture; flock, herd."
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ohi, (Q) ohi: (536b)",
+    "definition": "vi. To stand, stay, wait;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To abide by, wait for",
+        "definition": "To abide by, wait for"
+      },
+      {
+        "label": "nem",
+        "partOfSpeech": "vb",
+        "gloss": "To stay with",
+        "definition": "To stay with"
+      },
+      {
+        "label": "n",
+        "partOfSpeech": "vb",
+        "gloss": "To wait for, attend to",
+        "definition": "as, for;"
+      },
+      {
+        "label": "oube",
+        "partOfSpeech": "vb",
+        "gloss": "To stand before, against",
+        "definition": "To stand before, against"
+      },
+      {
+        "label": "qaten",
+        "partOfSpeech": "vb",
+        "gloss": "To stay with",
+        "definition": "To stay with"
+      },
+      {
+        "label": "hijen",
+        "partOfSpeech": "vb",
+        "gloss": "To stay upon",
+        "definition": "--- cabol: vb. To stay outside; --- evahou: vb. To stay behind;"
+      },
+      {
+        "label": "eqoun ehren",
+        "partOfSpeech": "vb",
+        "gloss": "To stand against",
+        "definition": "To stand against"
+      },
+      {
+        "label": "erat=",
+        "partOfSpeech": "vb",
+        "gloss": "To stand on foot, stand",
+        "definition": "To stand on foot, stand"
+      },
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To stand before, against, attend on",
+        "definition": "To stand before, against, attend on"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To stand upon, against",
+        "definition": "nem-: vb. To stand with; nahren-: vb. To sdtand"
+      },
+      {
+        "label": "beside; oube",
+        "partOfSpeech": "vb",
+        "gloss": "To stand against",
+        "definition": "To stand against"
+      },
+      {
+        "label": "qaten",
+        "partOfSpeech": "vb",
+        "gloss": "To stand at, before",
+        "definition": "To stand at, before"
+      },
+      {
+        "label": "hijen",
+        "partOfSpeech": "vb",
+        "gloss": "To stand upon, at, beside",
+        "definition": "To stand upon, at, beside"
+      }
+    ]
+  }
+]

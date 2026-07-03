@@ -1,0 +1,152 @@
+[
+  {
+    "headword": "v",
+    "copticWord": "ⲫ",
+    "englishTransliteration": "f",
+    "reference": "514a",
+    "gloss": "The 21st letter",
+    "definition": "The 21st letter",
+    "senses": [
+      {
+        "label": "v",
+        "gloss": "As a numeral = 500",
+        "definition": "As a numeral = 500"
+      }
+    ]
+  },
+  {
+    "headword": "v",
+    "copticWord": "ⲫ",
+    "englishTransliteration": "f",
+    "gloss": "v. p, pi- - The",
+    "definition": "v. p, pi- - The"
+  },
+  {
+    "headword": "vai",
+    "copticWord": "ⲫⲁⲓ",
+    "englishTransliteration": "fai",
+    "reference": "259a",
+    "gloss": "Demons. Pron. This one",
+    "definition": "Demons. Pron. This one"
+  },
+  {
+    "headword": "vamenwy",
+    "copticWord": "ⲫⲁⲙⲉⲛⲱⲏ",
+    "englishTransliteration": "famenōi",
+    "reference": "269a",
+    "gloss": "Name of the 7th month of the Coptic Calendar, \"Baramhat\"",
+    "definition": "Name of the 7th month of the Coptic Calendar, \"Baramhat\""
+  },
+  {
+    "headword": "vape",
+    "copticWord": "ⲫⲁⲡⲉ",
+    "englishTransliteration": "fape",
+    "reference": "266b",
+    "gloss": "vi. To knead (clay)",
+    "definition": "vi. To knead (clay)"
+  },
+  {
+    "headword": "variceoc",
+    "copticWord": "ⲫⲁⲣⲓⲥⲉⲟⲥ",
+    "englishTransliteration": "fariseos",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Pharisee",
+    "definition": "Pharisee"
+  },
+  {
+    "headword": "varver-(p.c.) v. vorper - Opened. vacvec",
+    "copticWord": "ⲫⲁⲣⲫⲉⲣ-(ⲡ.ⲥ.) ⲫ. ⲫⲟⲣⲡⲉⲣ - Ⲟⲡⲉⲛⲉⲇ. ⲫⲁⲥⲫⲉⲥ",
+    "englishTransliteration": "farfer-(p.s.) f. forper - Opened. fasfes",
+    "reference": "515b",
+    "gloss": "pl. Wiles",
+    "definition": "pl. Wiles"
+  },
+  {
+    "headword": "vat",
+    "copticWord": "ⲫⲁⲧ",
+    "englishTransliteration": "fat",
+    "reference": "273b",
+    "partOfSpeech": "f",
+    "gloss": "Knees (pl)",
+    "definition": "foot; leg, shin, thigh;",
+    "senses": [
+      {
+        "label": "fte vat",
+        "gloss": "Quadruped",
+        "definition": "Quadruped"
+      },
+      {
+        "label": "rat vat",
+        "gloss": "Long-footed",
+        "definition": "hare;"
+      },
+      {
+        "label": "se nvat",
+        "gloss": "Blow, stamping, kick with",
+        "definition": "Blow, stamping, kick with"
+      },
+      {
+        "gloss": "foot",
+        "definition": "foot"
+      },
+      {
+        "label": "kwlj vat",
+        "gloss": "Bend knee",
+        "definition": "Bend knee"
+      }
+    ]
+  },
+  {
+    "headword": "vatci",
+    "copticWord": "ⲫⲁⲧⲥⲓ",
+    "englishTransliteration": "fatsi",
+    "variants": [
+      {
+        "word": "patci",
+        "copticWord": "ⲡⲁⲧⲥⲓ",
+        "englishTransliteration": "patsi"
+      }
+    ],
+    "reference": "276b",
+    "partOfSpeech": "f",
+    "gloss": "Thing divided, split off, plank",
+    "definition": "Thing divided, split off, plank"
+  },
+  {
+    "headword": "vas",
+    "copticWord": "ⲫⲁϣ",
+    "englishTransliteration": "fash",
+    "reference": "277a",
+    "partOfSpeech": "m",
+    "gloss": "Trap, snare",
+    "definition": "ref,avas: m. Trap setter."
+  },
+  {
+    "headword": "vahou",
+    "copticWord": "ⲫⲁϩⲟⲩ",
+    "englishTransliteration": "fahou",
+    "reference": "284b",
+    "partOfSpeech": "m",
+    "gloss": "Buttocks, hinder part, back",
+    "definition": "Buttocks, hinder part, back",
+    "senses": [
+      {
+        "partOfSpeech": "adj",
+        "gloss": "Hinder, past",
+        "definition": "Hinder, past"
+      },
+      {
+        "label": "evahou",
+        "gloss": "prep. To back, backward",
+        "definition": "prep. To back, backward"
+      },
+      {
+        "label": "cavahou",
+        "gloss": "prep. Behind, after",
+        "definition": "ncavahou: prep. Behind, from behind; hivahou: prep. Behind, after, before; erhivahou: vb. To be behind, follow after."
+      }
+    ]
+  }
+]

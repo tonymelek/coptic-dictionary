@@ -1,0 +1,121 @@
+[
+  {
+    "headword": "s",
+    "copticWord": "ϣ",
+    "englishTransliteration": "sh",
+    "reference": "540a",
+    "gloss": "25th letter of the alphabet s: as a numeral = 600",
+    "definition": "25th letter of the alphabet s: as a numeral = 600"
+  },
+  {
+    "headword": "s",
+    "copticWord": "ϣ",
+    "englishTransliteration": "sh",
+    "reference": "541a",
+    "gloss": "imper. vb. To be able, permitted s- v. ws - To announce",
+    "definition": "imper. vb. To be able, permitted s- v. ws - To announce"
+  },
+  {
+    "headword": "sa",
+    "copticWord": "ϣⲁ",
+    "englishTransliteration": "sha",
+    "variants": [
+      {
+        "word": "saro=",
+        "copticWord": "ϣⲁⲣⲟ=",
+        "englishTransliteration": "sharo="
+      }
+    ],
+    "reference": "541b",
+    "gloss": "prep. to, toward (persons)",
+    "definition": "to, at (of places, things etc.); till, at, by, for (time); up to, to length of in reckoning."
+  },
+  {
+    "headword": "saywl",
+    "copticWord": "ϣⲁⲏⲱⲗ",
+    "englishTransliteration": "shaiōl",
+    "variants": [
+      {
+        "word": "sayoul",
+        "copticWord": "ϣⲁⲏⲟⲩⲗ",
+        "englishTransliteration": "shaioul"
+      }
+    ],
+    "reference": "555a",
+    "partOfSpeech": "m",
+    "gloss": "Ichneu-mon",
+    "definition": "Ichneu-mon"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "sai, (Q)saiwou: (542b)",
+    "definition": "vi. To rise (of sun);",
+    "senses": [
+      {
+        "label": "ma nsai",
+        "partOfSpeech": "m",
+        "gloss": "Place of rising, east",
+        "definition": "sai: m. Festival;"
+      },
+      {
+        "label": "sai o",
+        "partOfSpeech": "m",
+        "gloss": "Great festival",
+        "definition": "ehoou nsai: m. Festival day; ersai, erpsai: vb. To make, keep festival"
+      },
+      {
+        "label": "ma nersai",
+        "partOfSpeech": "m",
+        "gloss": "Place of holding festival, church",
+        "definition": "Place of holding festival, church"
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "sai, sant=: (543b)",
+    "definition": "m. Nose; jebsai, jemsai, jempsai, jefsai: mf Nostrils; lit. leaves of nose; : m. Hook-nosed;",
+    "senses": [
+      {
+        "gloss": ": adj. with cut nose",
+        "definition": ": adj. with cut nose"
+      }
+    ]
+  },
+  {
+    "headword": "sai o v. (1)sai - Great festival. sairi",
+    "copticWord": "ϣⲁⲓ ⲟ ⲫ. (1)ϣⲁⲓ - Ⲅⲣⲉⲁⲧ Ϥⲉϣⲧⲓⲫⲁⲗ. ϣⲁⲓⲣⲓ",
+    "englishTransliteration": "shai o f. (1)shai - Great Feshtifal. shairi",
+    "reference": "584a",
+    "partOfSpeech": "f",
+    "gloss": "Couch, cohabitation,",
+    "definition": "Couch, cohabitation,",
+    "senses": [
+      {
+        "gloss": "sheepfold",
+        "definition": "sheepfold"
+      },
+      {
+        "label": "metsairi",
+        "partOfSpeech": "f",
+        "gloss": "Concubitus",
+        "definition": "Concubitus"
+      },
+      {
+        "label": "er sairi",
+        "partOfSpeech": "vb",
+        "gloss": "To lie down",
+        "definition": "To lie down"
+      },
+      {
+        "label": "[i",
+        "gloss": "sairi: vb. To take rest. sairi v. (1)sari - To smite. sairi v. siri - Small (f). saiwou(Q) v. (1)sai - To be shined. saiwou v. (2)sai - Hook-nosed. sal: (557b)",
+        "definition": "m. Myrrh."
+      }
+    ]
+  }
+]

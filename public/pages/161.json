@@ -1,0 +1,94 @@
+[
+  {
+    "headword": "mf. Covering",
+    "copticWord": "ⲙϤ. Ⲥⲟⲫⲉⲣⲓⲛⲅ",
+    "englishTransliteration": "mF. Sofering",
+    "variants": [
+      {
+        "word": "garment; Linen; athbwc",
+        "copticWord": "ⲅⲁⲣⲙⲉⲛⲧⲑ Ⲗⲓⲛⲉⲛⲑ ⲁⲧϩⲃⲱⲥ",
+        "englishTransliteration": "garmentth Linenth athvōs"
+      }
+    ],
+    "partOfSpeech": "adj",
+    "gloss": "Without clothing",
+    "definition": "[ihboc, -hbwc: m. Clothing; hebcw: f. Garment."
+  },
+  {
+    "headword": "hwimi",
+    "copticWord": "ϩⲱⲓⲙⲓ",
+    "englishTransliteration": "hōimi",
+    "reference": "674a",
+    "partOfSpeech": "m",
+    "gloss": "Wave",
+    "definition": "Wave"
+  },
+  {
+    "headword": "erhwimi",
+    "copticWord": "ⲉⲣϩⲱⲓⲙⲓ",
+    "englishTransliteration": "erhōimi",
+    "variants": [
+      {
+        "word": "oi nhwimi",
+        "copticWord": "ⲟⲓ ⲛϩⲱⲓⲙⲓ",
+        "englishTransliteration": "oi nhōimi"
+      }
+    ],
+    "partOfSpeech": "vb",
+    "gloss": "To be covered with waves, be agitated",
+    "definition": "fihwimi: vb. To throw up waves."
+  },
+  {
+    "headword": "hwiri",
+    "copticWord": "ϩⲱⲓⲣⲓ",
+    "englishTransliteration": "hōiri",
+    "reference": "697b",
+    "partOfSpeech": "f",
+    "gloss": "Dung (human or animal. hwi]: (720b)",
+    "definition": "f. Hyena."
+  },
+  {
+    "headword": "hwki",
+    "copticWord": "ϩⲱⲕⲓ",
+    "englishTransliteration": "hōki",
+    "variants": [
+      {
+        "word": "qwki",
+        "copticWord": "ϧⲱⲕⲓ",
+        "englishTransliteration": "khōki"
+      },
+      {
+        "word": "qwk",
+        "copticWord": "ϧⲱⲕ",
+        "englishTransliteration": "khōk"
+      },
+      {
+        "word": "qek",
+        "copticWord": "ϧⲉⲕ",
+        "englishTransliteration": "khek"
+      },
+      {
+        "word": "qok=",
+        "copticWord": "ϧⲟⲕ=",
+        "englishTransliteration": "khok="
+      },
+      {
+        "word": "(Q) q/k",
+        "copticWord": "(Ϧ) ϧ/ⲕ",
+        "englishTransliteration": "(Kh) kh/k"
+      }
+    ],
+    "reference": "662b",
+    "partOfSpeech": "vb",
+    "gloss": "To scrape, scratch",
+    "definition": "To scrape, scratch"
+  },
+  {
+    "headword": "hokc",
+    "copticWord": "ϩⲟⲕⲥ",
+    "englishTransliteration": "hoks",
+    "partOfSpeech": "m",
+    "gloss": "Scraper",
+    "definition": "Scraper"
+  }
+]

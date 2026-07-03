@@ -1,0 +1,98 @@
+[
+  {
+    "headword": "atcebi",
+    "copticWord": "ⲁⲧⲥⲉⲃⲓ",
+    "englishTransliteration": "atsevi",
+    "partOfSpeech": "adj",
+    "gloss": "Uncircumcised",
+    "definition": "metatcebi: f. Uncircumcisedness; oi natcebi: vb. To be uncircumcised; coub/t, coub/out: adj. Well-looking, decent, peculiar."
+  },
+  {
+    "headword": "cebi v. c/bi - Reed. cebte- v. cob] - To prepare. cebtwt= v. cob] - To prepare. cebtwt (Q) v. cob] - Ready. ceybaiou v. cybaih - Tools. ceir/noc",
+    "copticWord": "ⲥⲉⲃⲓ ⲫ. ⲥ/ⲃⲓ - Ⲣⲉⲉⲇ. ⲥⲉⲃⲧⲉ- ⲫ. ⲥⲟⲃϯ - Ⲧⲟ ⲡⲣⲉⲡⲁⲣⲉ. ⲥⲉⲃⲧⲱⲧ= ⲫ. ⲥⲟⲃϯ - Ⲧⲟ ⲡⲣⲉⲡⲁⲣⲉ. ⲥⲉⲃⲧⲱⲧ (Ϧ) ⲫ. ⲥⲟⲃϯ - Ⲣⲉⲁⲇⲏ. ⲥⲉⲏⲃⲁⲓⲟⲩ ⲫ. ⲥⲏⲃⲁⲓϩ - Ⲧⲟⲟⲗϣ. ⲥⲉⲓⲣ/ⲛⲟⲥ",
+    "englishTransliteration": "sevi f. s/vi - Reed. sevte- f. sovti - To prepare. sevtōt= f. sovti - To prepare. sevtōt (Kh) f. sovti - Readi. seeebaiou f. seebaih - Toolsh. sir/nos",
+    "variants": [
+      {
+        "word": "cir/noc",
+        "copticWord": "ⲥⲓⲣ/ⲛⲟⲥ",
+        "englishTransliteration": "sir/nos"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "f",
+    "isGreek": true,
+    "gloss": "Siren (a Greek mythological creature)",
+    "definition": "Siren (a Greek mythological creature)"
+  },
+  {
+    "headword": "ceiwouni v. ciwouni - Bath. cek- v. cwk - To flow. cekeh",
+    "copticWord": "ⲥⲉⲓⲱⲟⲩⲛⲓ ⲫ. ⲥⲓⲱⲟⲩⲛⲓ - Ⲃⲁⲧϩ. ⲥⲉⲕ- ⲫ. ⲥⲱⲕ - Ⲧⲟ Ϥⲗⲟⲱ. ⲥⲉⲕⲉϩ",
+    "englishTransliteration": "siōouni f. siōouni - Vath. sek- f. sōk - To Floō. sekeh",
+    "reference": "330a",
+    "gloss": "vt. To clear out (a house). cekloc: (Gk?)",
+    "definition": "m. A vessel. cekcek- v. cokcek - To pull. cekcik: (330a); nn. Sunny place, room. celcel- v. (2)colcel - To comfort. celcil v. (1)colcel - Orderly. celcil v. (2)colcel - Consolation. celcwl= v. (1)colcel - To adorn. celcwl (Q) v. (1)colcel - To be adorned."
+  },
+  {
+    "headword": "celcwl= v. (2)colcel - To comfort. celoupin",
+    "copticWord": "ⲥⲉⲗⲥⲱⲗ= ⲫ. (2)ⲥⲟⲗⲥⲉⲗ - Ⲧⲟ ⲥⲟⲙϤⲟⲣⲧ. ⲥⲉⲗⲟⲩⲡⲓⲛ",
+    "englishTransliteration": "selsōl= f. (2)solsel - To somFort. seloupin",
+    "reference": "331b",
+    "partOfSpeech": "n",
+    "gloss": "little finger celho, calho: (333b)",
+    "definition": "n. Warm water. celj- v. cwlj - To smear."
+  },
+  {
+    "headword": "cemi",
+    "copticWord": "ⲥⲉⲙⲓ",
+    "englishTransliteration": "semi",
+    "reference": "336b",
+    "gloss": "vi. To appeal, make application",
+    "definition": "vi. To appeal, make application",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To appeal against, accuse",
+        "definition": "To appeal against, accuse"
+      },
+      {
+        "label": "qa",
+        "partOfSpeech": "vb",
+        "gloss": "To appeal concerning, for",
+        "definition": "To appeal concerning, for"
+      },
+      {
+        "label": "ejen",
+        "gloss": "Same meaning",
+        "definition": "Same meaning"
+      },
+      {
+        "label": "eybe",
+        "gloss": "Same meaning",
+        "definition": "Same meaning"
+      },
+      {
+        "label": "oube",
+        "partOfSpeech": "vb",
+        "gloss": "To appeal against",
+        "definition": "---: m. Petition, accusation;"
+      },
+      {
+        "label": "refcemi",
+        "partOfSpeech": "m",
+        "gloss": "Advocate, accuser",
+        "definition": "Advocate, accuser"
+      }
+    ]
+  },
+  {
+    "headword": "cemidalion",
+    "copticWord": "ⲥⲉⲙⲓⲇⲁⲗⲓⲟⲛ",
+    "englishTransliteration": "semidalion",
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "The finest wheaten flour, flour",
+    "definition": "The finest wheaten flour, flour"
+  }
+]

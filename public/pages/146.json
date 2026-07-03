@@ -1,0 +1,276 @@
+[
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "swt, sw], set-, sat-, sat=, (Q) s/t",
+    "definition": "p.c. sat-, sot-: (590b); vb. To cut, slay; --- e-: vb. To slay for;",
+    "senses": [
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To cut, cut off",
+        "definition": "--- ejen: vb. To decide upon, condemn;"
+      },
+      {
+        "label": "ebol n",
+        "partOfSpeech": "vb",
+        "gloss": "To cut from",
+        "definition": "To cut from"
+      },
+      {
+        "label": "ebol hi",
+        "partOfSpeech": "vb",
+        "gloss": "To cut from",
+        "definition": "--- ebol qen: vb. To cut from; p.c. He who, that which cuts, is cut; ---: m. Thing cut (esp. Sacrifices);"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "m",
+        "gloss": "Cutting out, off",
+        "definition": "excommunication;"
+      },
+      {
+        "label": "qen ouswt ebol",
+        "partOfSpeech": "adv",
+        "gloss": "sharply, shortly",
+        "definition": "sharply, shortly"
+      },
+      {
+        "label": "refswt",
+        "partOfSpeech": "m",
+        "gloss": "Cutter",
+        "definition": "jinswt ebol: m. Cutting off, slay-ing;"
+      },
+      {
+        "label": "vi",
+        "gloss": "To be cut short, want, lack",
+        "definition": "To be cut short, want, lack"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To lack for",
+        "definition": "vi. To lack for"
+      },
+      {
+        "label": "qen",
+        "gloss": "vi. To be lacking in, in need for",
+        "definition": "saten: prep. Short of, excepting, minus;"
+      },
+      {
+        "label": "kekouji",
+        "gloss": "excepting a little more, almost",
+        "definition": "satc: f. Cutting, ditch;"
+      },
+      {
+        "label": "hisatc",
+        "partOfSpeech": "vb",
+        "gloss": "To make cutting, breach",
+        "definition": "To make cutting, breach"
+      },
+      {
+        "label": "athisatc",
+        "partOfSpeech": "adj",
+        "gloss": "Without breech",
+        "definition": "refhisatc: m. Cutter."
+      }
+    ]
+  },
+  {
+    "headword": "swt v. (1)si] - To demand. swtem",
+    "copticWord": "ϣⲱⲧ ⲫ. (1)ϣⲓϯ - Ⲧⲟ ⲇⲉⲙⲁⲛⲇ. ϣⲱⲧⲉⲙ",
+    "englishTransliteration": "shōt f. (1)shiti - To demand. shōtem",
+    "variants": [
+      {
+        "word": "(Q) sotem",
+        "copticWord": "(Ϧ) ϣⲟⲧⲉⲙ",
+        "englishTransliteration": "(Kh) shotem"
+      }
+    ],
+    "reference": "595b",
+    "gloss": "vi. To",
+    "definition": "vi. To",
+    "senses": [
+      {
+        "label": "shut",
+        "gloss": "vi. To shut",
+        "definition": "masyam: imperat. form;"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To shut upon, against",
+        "definition": "vi. To shut upon, against"
+      },
+      {
+        "label": "eron",
+        "gloss": "vi. To shut upon",
+        "definition": "vi. To shut upon"
+      },
+      {
+        "label": "ehren",
+        "gloss": "vi. To shut upon",
+        "definition": "vi. To shut upon"
+      },
+      {
+        "label": "ejen",
+        "gloss": "vi. To shut upon",
+        "definition": "vi. To shut upon"
+      },
+      {
+        "label": "nahren",
+        "gloss": "vi. To shut before",
+        "definition": "vi. To shut before"
+      },
+      {
+        "label": "ebol ha",
+        "gloss": "vi. To shut against",
+        "definition": "--- eqoun qa: vi. To shut against; jinsyam: m. Closing; syom: m. Thing shutting or shut, gate."
+      }
+    ]
+  },
+  {
+    "headword": "swoui; (Q) souwou",
+    "copticWord": "ϣⲱⲟⲩⲓⲑ (Ϧ) ϣⲟⲩⲱⲟⲩ",
+    "englishTransliteration": "shōouith (Kh) shouōou",
+    "variants": [
+      {
+        "word": "swou",
+        "copticWord": "ϣⲱⲟⲩ",
+        "englishTransliteration": "shōou"
+      }
+    ],
+    "reference": "601b",
+    "senses": [
+      {
+        "label": "vi",
+        "gloss": "To be dry",
+        "definition": "To be dry"
+      },
+      {
+        "label": "pwtsouwou",
+        "partOfSpeech": "m",
+        "gloss": "What is dry",
+        "definition": "What is dry"
+      },
+      {
+        "label": "Q",
+        "gloss": "dry, stale",
+        "definition": "dry, stale"
+      },
+      {
+        "label": "oi nswoui",
+        "partOfSpeech": "vb",
+        "gloss": "To be dry",
+        "definition": "jinswoui: m. Dryness, withering; souie: m. dryness, what is dry."
+      }
+    ]
+  },
+  {
+    "headword": "swousi v. souswousi - Sacrifice. swf",
+    "copticWord": "ϣⲱⲟⲩϣⲓ ⲫ. ϣⲟⲩϣⲱⲟⲩϣⲓ - ϢⲁⲥⲣⲓϤⲓⲥⲉ. ϣⲱϤ",
+    "englishTransliteration": "shōoushi f. shoushōoushi - ShasriFise. shōF",
+    "variants": [
+      {
+        "word": "sof=",
+        "copticWord": "ϣⲟϤ=",
+        "englishTransliteration": "shoF="
+      },
+      {
+        "word": "(Q) s/f",
+        "copticWord": "(Ϧ) ϣ/Ϥ",
+        "englishTransliteration": "(Kh) sh/F"
+      }
+    ],
+    "reference": "609b",
+    "gloss": "vi. To",
+    "definition": "vi. To",
+    "senses": [
+      {
+        "label": "be desert",
+        "partOfSpeech": "m",
+        "gloss": "Devastation, destruction",
+        "definition": "jinswf: m. Desolation;"
+      },
+      {
+        "label": "safe",
+        "partOfSpeech": "m",
+        "gloss": "Desert",
+        "definition": "Desert"
+      },
+      {
+        "label": "refpswf",
+        "partOfSpeech": "m",
+        "gloss": "Eremite",
+        "definition": "Eremite"
+      }
+    ]
+  },
+  {
+    "headword": "swfy",
+    "copticWord": "ϣⲱϤⲏ",
+    "englishTransliteration": "shōFi",
+    "reference": "611b",
+    "partOfSpeech": "m",
+    "gloss": "Hollow of hand, handful. swft, (Q) soft: (611a)",
+    "definition": "vi. to stumble,",
+    "senses": [
+      {
+        "gloss": "err",
+        "definition": "vt. to commit error, err;"
+      },
+      {
+        "label": "e",
+        "gloss": "vi. To err in, as to",
+        "definition": "vi. To err in, as to"
+      },
+      {
+        "label": "qen",
+        "gloss": "vi. To err in",
+        "definition": "--, soft: m. Error, fault;"
+      },
+      {
+        "label": "atswft",
+        "partOfSpeech": "adj",
+        "gloss": "Unerring",
+        "definition": "Unerring"
+      },
+      {
+        "label": "refswft",
+        "partOfSpeech": "m",
+        "gloss": "Erring person",
+        "definition": "saft, saf], safy: m. Iniquitous, impious person or thing."
+      }
+    ]
+  },
+  {
+    "headword": "swhep v. swbh - To be scorched. swhp v. swbh - To be scorched. (1)sw]",
+    "copticWord": "ϣⲱϩⲉⲡ ⲫ. ϣⲱⲃϩ - Ⲧⲟ ⲃⲉ ϣⲥⲟⲣⲥϩⲉⲇ. ϣⲱϩⲡ ⲫ. ϣⲱⲃϩ - Ⲧⲟ ⲃⲉ ϣⲥⲟⲣⲥϩⲉⲇ. (1)ϣⲱϯ",
+    "englishTransliteration": "shōhep f. shōvh - To ve shsorshed. shōhp f. shōvh - To ve shsorshed. (1)shōti",
+    "reference": "595a",
+    "partOfSpeech": "f",
+    "gloss": "Well, cistern, pit",
+    "definition": "Well, cistern, pit"
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "sw]: (595a)",
+    "definition": "m. Flour, dough."
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "sws, ses-, sas-, sos=, (Q) s/s, p.c. sas-: (375a)",
+    "definition": "vi. To be despised, humbled; vt. To despise; ---: m. Shame, contempt, scorn; refsws: m. scorner;",
+    "senses": [
+      {
+        "label": "]sws",
+        "partOfSpeech": "vb",
+        "gloss": "To despise, scorn",
+        "definition": "ref]sws: m. Scorner; [isws: vb. To be scorned;"
+      }
+    ]
+  }
+]

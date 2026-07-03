@@ -1,0 +1,158 @@
+[
+  {
+    "headword": "h/ppe",
+    "copticWord": "ϩ/ⲡⲡⲉ",
+    "englishTransliteration": "h/ppe",
+    "variants": [
+      {
+        "word": "h//pe ic",
+        "copticWord": "ϩ//ⲡⲉ ⲓⲥ",
+        "englishTransliteration": "h//pe is"
+      }
+    ],
+    "gloss": "Same meaning (w/pron, vb)",
+    "definition": "Same meaning (w/pron, vb)"
+  },
+  {
+    "headword": "ic",
+    "copticWord": "ⲓⲥ",
+    "englishTransliteration": "is",
+    "variants": [
+      {
+        "word": "uroc",
+        "copticWord": "ⲩⲣⲟⲥ",
+        "englishTransliteration": "yros"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "gloss": "Strong, powerful, forcible, violent, severe, vigorous, mighty",
+    "definition": "Strong, powerful, forcible, violent, severe, vigorous, mighty"
+  },
+  {
+    "headword": "icje",
+    "copticWord": "ⲓⲥϫⲉ",
+    "englishTransliteration": "isje",
+    "variants": [
+      {
+        "word": "icjek",
+        "copticWord": "ⲓⲥϫⲉⲕ",
+        "englishTransliteration": "isjek"
+      }
+    ],
+    "reference": "63b",
+    "gloss": "conj. If, as if, as it were. icjek v. icje - If",
+    "definition": "conj. If, as if, as it were. icjek v. icje - If"
+  },
+  {
+    "headword": "icjen",
+    "copticWord": "ⲓⲥϫⲉⲛ",
+    "englishTransliteration": "isjen",
+    "reference": "772b",
+    "gloss": "prep. From, since",
+    "definition": "prep. From, since"
+  },
+  {
+    "headword": "iten",
+    "copticWord": "ⲓⲧⲉⲛ",
+    "englishTransliteration": "iten",
+    "reference": "87b",
+    "partOfSpeech": "m",
+    "gloss": "Ground, earth, dust, rubbish. ioulioc: (Lat)",
+    "definition": "n. The month July."
+  },
+  {
+    "headword": "iounioc",
+    "copticWord": "ⲓⲟⲩⲛⲓⲟⲥ",
+    "englishTransliteration": "iounios",
+    "gloss": "(Lat?)",
+    "definition": "n. The month June."
+  },
+  {
+    "headword": "iwi",
+    "copticWord": "ⲓⲱⲓ",
+    "englishTransliteration": "iōi",
+    "variants": [
+      {
+        "word": "iw",
+        "copticWord": "ⲓⲱ",
+        "englishTransliteration": "iō"
+      },
+      {
+        "word": "ia",
+        "copticWord": "ⲓⲁ",
+        "englishTransliteration": "ia"
+      },
+      {
+        "word": "ia=",
+        "copticWord": "ⲓⲁ=",
+        "englishTransliteration": "ia="
+      },
+      {
+        "word": "iwou",
+        "note": "Q",
+        "copticWord": "ⲓⲱⲟⲩ",
+        "englishTransliteration": "iōou"
+      }
+    ],
+    "reference": "75a",
+    "gloss": "vi. &",
+    "definition": "vi. &"
+  },
+  {
+    "headword": "ebol",
+    "copticWord": "ⲉⲃⲟⲗ",
+    "englishTransliteration": "evol",
+    "gloss": "Same meaning",
+    "definition": "ayiwou: adj. Unwashed; eiw ebol: m. Washing; iatot= nca-: vb. To despair of, renounce."
+  },
+  {
+    "headword": "iwrem",
+    "copticWord": "ⲓⲱⲣⲉⲙ",
+    "englishTransliteration": "iōrem",
+    "variants": [
+      {
+        "word": "iorem",
+        "note": "Q",
+        "copticWord": "ⲓⲟⲣⲉⲙ",
+        "englishTransliteration": "iorem"
+      }
+    ],
+    "reference": "84b",
+    "gloss": "vi. To stare, be astonished, dumbfounded",
+    "definition": "vi. To stare, be astonished, dumbfounded",
+    "senses": [
+      {
+        "label": "nca",
+        "partOfSpeech": "vb",
+        "gloss": "To stare after",
+        "definition": "To stare after"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To wonder, expect",
+        "definition": "To wonder, expect"
+      },
+      {
+        "label": "eqoun",
+        "partOfSpeech": "vb",
+        "gloss": "To look intently",
+        "definition": "To look intently"
+      },
+      {
+        "label": "ehr/i",
+        "partOfSpeech": "vb",
+        "gloss": "To look intently",
+        "definition": "---: n. Look."
+      },
+      {
+        "label": "iwc",
+        "reference": "86a",
+        "gloss": "vi. To hasten, be urgent",
+        "definition": "refi/c: m. One that hastens; iwc, i/c: m. Speed, diligence. qen oui/c: adv. Diligently, hurriedly. iwrh: (84b); vi. To see, perceive; --: m. Sight, vision; metiorh: f. Sagacity; jiniwrh: n. Vision, power to see."
+      }
+    ]
+  }
+]

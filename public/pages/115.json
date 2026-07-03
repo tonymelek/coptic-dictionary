@@ -1,0 +1,141 @@
+[
+  {
+    "headword": "ou",
+    "copticWord": "ⲟⲩ",
+    "englishTransliteration": "ou",
+    "reference": "467b",
+    "gloss": "Interr. pron. mf. sg & pl. What, who?",
+    "definition": "Interr. pron. mf. sg & pl. What, who?",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "What (profit) to me, &c?",
+        "definition": "What (profit) to me, &c?"
+      },
+      {
+        "label": "n",
+        "gloss": "Who of?",
+        "definition": "Who of?"
+      },
+      {
+        "label": "er ou",
+        "gloss": "Do what?",
+        "definition": "Do what?"
+      },
+      {
+        "label": "eybe ou",
+        "gloss": "Because of what, why? ou mnou: This & that",
+        "definition": "Because of what, why? ou mnou: This & that"
+      }
+    ]
+  },
+  {
+    "headword": "oua",
+    "copticWord": "ⲟⲩⲁ",
+    "englishTransliteration": "oua",
+    "reference": "468b",
+    "partOfSpeech": "m",
+    "gloss": "Blasphemy",
+    "definition": "jeoua: vb. To speak blasphemy; --- e-: vb. To speak blasphemy against;",
+    "senses": [
+      {
+        "label": "refjeoua",
+        "partOfSpeech": "m",
+        "gloss": "Speaker of blasphemy",
+        "definition": "Speaker of blasphemy"
+      }
+    ]
+  },
+  {
+    "headword": "ouab (Q)",
+    "copticWord": "ⲟⲩⲁⲃ (Ϧ)",
+    "englishTransliteration": "ouav (Kh)",
+    "reference": "487b",
+    "gloss": "vi. To be pure, holy",
+    "definition": "--- e-: To be pure from, innocent of; ou/b: m. Priest;",
+    "senses": [
+      {
+        "label": "erou/b",
+        "partOfSpeech": "vb",
+        "gloss": "To be priest",
+        "definition": "metou/b: f. Priesthood."
+      }
+    ]
+  },
+  {
+    "headword": "ouai",
+    "copticWord": "ⲟⲩⲁⲓ",
+    "englishTransliteration": "ouai",
+    "variants": [
+      {
+        "type": "f.",
+        "word": "oui",
+        "copticWord": "ⲟⲩⲓ",
+        "englishTransliteration": "oui"
+      }
+    ],
+    "reference": "469a",
+    "partOfSpeech": "n",
+    "gloss": "One, someone",
+    "definition": "One, someone",
+    "senses": [
+      {
+        "label": "nouai ouai",
+        "gloss": "One by one, one after another",
+        "definition": "piouai piouai: Each one; keoua: Another one; metouai: f. Unity; erouai: vb. To be, make one; ou-: Indefinite article; a."
+      }
+    ]
+  },
+  {
+    "headword": "ouam- v. ouwm - Eater (p.c.) ouame] v. ouwm - Cancer. ouan",
+    "copticWord": "ⲟⲩⲁⲙ- ⲫ. ⲟⲩⲱⲙ - Ⲉⲁⲧⲉⲣ (ⲡ.ⲥ.) ⲟⲩⲁⲙⲉϯ ⲫ. ⲟⲩⲱⲙ - Ⲥⲁⲛⲥⲉⲣ. ⲟⲩⲁⲛ",
+    "englishTransliteration": "ouam- f. ouōm - Eater (p.s.) ouameti f. ouōm - Sanser. ouan",
+    "reference": "480a",
+    "partOfSpeech": "m",
+    "gloss": "Dyke",
+    "definition": "Dyke"
+  },
+  {
+    "headword": "ouas= v. ouws - To desire. ouah",
+    "copticWord": "ⲟⲩⲁϣ= ⲫ. ⲟⲩⲱϣ - Ⲧⲟ ⲇⲉϣⲓⲣⲉ. ⲟⲩⲁϩ",
+    "englishTransliteration": "ouash= f. ouōsh - To deshire. ouah",
+    "variants": [
+      {
+        "word": "bah",
+        "copticWord": "ⲃⲁϩ",
+        "englishTransliteration": "vah"
+      }
+    ],
+    "reference": "508b",
+    "partOfSpeech": "n",
+    "gloss": "Oasis. ouah v. ouwh - To add to. ouah- v. ouwh - To add to ouah= v. ouwh - To add up. ouahbef, ouahf: (509a)",
+    "definition": "vi. To bark, growl (of dogs). ouahem- v. ouwhem - To repeat. ouahem= v. ouwhem - To repeat. ouahem- p.c. v. ouwhem - Repeater of. ouaho = (2)aho - Dwelling. ouahcahni v. cahni - To lay a command. ouahcoi v. coi - Addition of beams. ouahf v. ouahbef - To bark. oubas, ouas, ouobs (Q): (476b); vi. To become, be white; ---: m. Whiteness; ouwbs: adj. White (w/ pref. n-); erouwbs: vb. To be white. oube-, eoube, oub/=: (476a); prep. Opposite, toward, against. oub/= v. oube- - Against. ouei, ou/ou (Q): (470a); vi. To be distant, far reaching; ouac= v. ouici - To saw. ouat=: (470a); adj. Alone, self. ouateb v. ouwteb - To change. ouathi v. wth - wrap (nn). ouas v. oubas - To be white. ouas- v. ouws - To desire.",
+    "senses": [
+      {
+        "label": "e",
+        "gloss": "vi. To be far from",
+        "definition": "vi. To be far from"
+      },
+      {
+        "label": "n",
+        "gloss": "vi. To far from",
+        "definition": "vi. To far from"
+      },
+      {
+        "label": "ebol ha",
+        "gloss": "vi. To be far from",
+        "definition": "vi. To be far from"
+      },
+      {
+        "label": "ebol qen",
+        "gloss": "vi. To be far from",
+        "definition": "vi. To be far from"
+      },
+      {
+        "label": "ebol",
+        "gloss": "vi. To be far off",
+        "definition": "vi. To be far off"
+      }
+    ]
+  }
+]

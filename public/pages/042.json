@@ -1,0 +1,237 @@
+[
+  {
+    "headword": "ieratik/ v. ieratikoc - Priestly. ieratikoc",
+    "copticWord": "ⲓⲉⲣⲁⲧⲓⲕ/ ⲫ. ⲓⲉⲣⲁⲧⲓⲕⲟⲥ - Ⲡⲣⲓⲉϣⲧⲗⲏ. ⲓⲉⲣⲁⲧⲓⲕⲟⲥ",
+    "englishTransliteration": "ieratik/ f. ieratikos - Prieshtli. ieratikos",
+    "variants": [
+      {
+        "word": "hieratikoc",
+        "copticWord": "ϩⲓⲉⲣⲁⲧⲓⲕⲟⲥ",
+        "englishTransliteration": "hieratikos"
+      },
+      {
+        "type": "f.",
+        "word": "-/",
+        "copticWord": "-/",
+        "englishTransliteration": "-/"
+      }
+    ],
+    "reference": "Gk",
+    "partOfSpeech": "m",
+    "isGreek": true,
+    "senses": [
+      {
+        "gloss": "Priestly, sacerdotal",
+        "definition": "Priestly, sacerdotal"
+      }
+    ]
+  },
+  {
+    "headword": "i/b",
+    "copticWord": "ⲓ/ⲃ",
+    "englishTransliteration": "i/v",
+    "gloss": "v. ieb - Claw",
+    "definition": "v. ieb - Claw"
+  },
+  {
+    "headword": "i/b",
+    "copticWord": "ⲓ/ⲃ",
+    "englishTransliteration": "i/v",
+    "gloss": "v. iop/ - Craft",
+    "definition": "v. iop/ - Craft"
+  },
+  {
+    "headword": "i/c",
+    "copticWord": "ⲓ/ⲥ",
+    "englishTransliteration": "i/s",
+    "gloss": "(Q) v. iwc - To hasten",
+    "definition": "(Q) v. iwc - To hasten"
+  },
+  {
+    "headword": "(1)",
+    "copticWord": "(1)",
+    "englishTransliteration": "(1)",
+    "gloss": "ini, en-, en=",
+    "definition": "imperat. anioui, anit=: (78b); vt. To bring bear;",
+    "senses": [
+      {
+        "label": "e",
+        "partOfSpeech": "vb",
+        "gloss": "To bring to, bring for",
+        "definition": "To bring to, bring for"
+      },
+      {
+        "label": "erat=",
+        "partOfSpeech": "vb",
+        "gloss": "To bring to, bring before",
+        "definition": "To bring to, bring before"
+      },
+      {
+        "label": "ejen",
+        "partOfSpeech": "vb",
+        "gloss": "To bring upon",
+        "definition": "liken to, cmpare with;"
+      },
+      {
+        "label": "n",
+        "partOfSpeech": "vb",
+        "gloss": "To bring to (of persons)",
+        "definition": "To bring to (of persons)"
+      },
+      {
+        "label": "nahren",
+        "partOfSpeech": "vb",
+        "gloss": "To bring before",
+        "definition": "To bring before"
+      },
+      {
+        "label": "sa",
+        "partOfSpeech": "vb",
+        "gloss": "To bring to",
+        "definition": "To bring to"
+      },
+      {
+        "label": "ha",
+        "partOfSpeech": "vb",
+        "gloss": "To bring to (of persons",
+        "definition": "To bring to (of persons"
+      },
+      {
+        "label": "hijen",
+        "partOfSpeech": "vb",
+        "gloss": "To bring upon, carry upon",
+        "definition": "To bring upon, carry upon"
+      },
+      {
+        "label": "ebol",
+        "partOfSpeech": "vb",
+        "gloss": "To bring out, put out, publish",
+        "definition": "To bring out, put out, publish"
+      },
+      {
+        "label": "eym/]",
+        "partOfSpeech": "vb",
+        "gloss": "To bring into midst, recall",
+        "definition": "To bring into midst, recall"
+      },
+      {
+        "label": "epec/t",
+        "partOfSpeech": "vb",
+        "gloss": "To bring down",
+        "definition": "To bring down"
+      },
+      {
+        "label": "epswi",
+        "partOfSpeech": "vb",
+        "gloss": "To bring up, raise up",
+        "definition": "To bring up, raise up"
+      },
+      {
+        "label": "evahou",
+        "partOfSpeech": "vb",
+        "gloss": "To bring back",
+        "definition": "To bring back"
+      },
+      {
+        "label": "eqr/i",
+        "partOfSpeech": "vb",
+        "gloss": "To bring down",
+        "definition": "To bring down"
+      },
+      {
+        "label": "eqoun",
+        "partOfSpeech": "vb",
+        "gloss": "To bring in, put in",
+        "definition": "---: m. Reception, reciept;"
+      },
+      {
+        "label": "ehr/i",
+        "partOfSpeech": "vb",
+        "gloss": "To bring up",
+        "definition": "To bring up"
+      },
+      {
+        "label": "hith/",
+        "partOfSpeech": "vb",
+        "gloss": "To bring forward",
+        "definition": "jinini, jinen=: mf. Bringing;"
+      }
+    ]
+  },
+  {
+    "headword": "(2)",
+    "copticWord": "(2)",
+    "englishTransliteration": "(2)",
+    "gloss": "ini, oni (Q): (80b)",
+    "definition": "vt. To resemble, be like;",
+    "senses": [
+      {
+        "partOfSpeech": "m",
+        "gloss": "Likeness, aspect",
+        "definition": "Likeness, aspect"
+      }
+    ]
+  },
+  {
+    "headword": "(3)",
+    "copticWord": "(3)",
+    "englishTransliteration": "(3)",
+    "gloss": "ini: (81a)",
+    "definition": "f. Thumb; great toe."
+  },
+  {
+    "headword": "(4)",
+    "copticWord": "(4)",
+    "englishTransliteration": "(4)",
+    "gloss": "ini: (81a)",
+    "definition": "f. Carpenter's axe, adze."
+  },
+  {
+    "headword": "iop/",
+    "copticWord": "ⲓⲟⲡ/",
+    "englishTransliteration": "iop/",
+    "variants": [
+      {
+        "word": "iopi",
+        "copticWord": "ⲓⲟⲡⲓ",
+        "englishTransliteration": "iopi"
+      },
+      {
+        "word": "ieb",
+        "copticWord": "ⲓⲉⲃ",
+        "englishTransliteration": "iev"
+      },
+      {
+        "word": "i/b",
+        "copticWord": "ⲓ/ⲃ",
+        "englishTransliteration": "i/v"
+      },
+      {
+        "word": "iep",
+        "copticWord": "ⲓⲉⲡ",
+        "englishTransliteration": "iep"
+      },
+      {
+        "word": "iev",
+        "copticWord": "ⲓⲉⲫ",
+        "englishTransliteration": "ief"
+      },
+      {
+        "word": "ieb",
+        "copticWord": "ⲓⲉⲃ",
+        "englishTransliteration": "iev"
+      }
+    ],
+    "partOfSpeech": "f",
+    "gloss": "Craft, art, occupation",
+    "definition": "iebswt: f. Trade, merchandize; eriebswt: vb. To trade; metiebswt: f. Trading, merchandize; ievouwi: f. Tillage, tilled land; produce of tillage; erieb, eri/b (hi/b): vb. To spin. iopi v. iop/ - Craft. ior: (82a); m. Canal; iom, pl. amaiou: (77a); m. Sea; trench, conduit; wine press."
+  },
+  {
+    "headword": "qaior",
+    "copticWord": "ϧⲁⲓⲟⲣ",
+    "englishTransliteration": "khaior",
+    "partOfSpeech": "m",
+    "gloss": "Canal bank",
+    "definition": "Canal bank"
+  }
+]
